@@ -3,7 +3,7 @@
 import sys
 from pathlib import Path
 
-sys.path.append(str(Path(__file__).resolve().parent.parent))
+#sys.path.append(str(Path(__file__).resolve().parent.parent))
 
 """
 BERTopic Analysis for Research Compass
@@ -26,7 +26,7 @@ import json
 from typing import Dict, List, Tuple, Optional
 
 # Config
-from src.config_manager import ConfigManager 
+from config_manager import ConfigManager 
 
 import numpy as np
 import pandas as pd
@@ -104,7 +104,7 @@ def parse_arguments():
     parser.add_argument(
         "--custom-csv",
         type=str,
-        default="data/cleaned/cs_arxiv_snapshot.csv",
+        default="data/cleaned/AG_arxiv_disambiguated.csv",
         help="Path to the CSV file with pre-cleaned arXiv math data"
     )
     parser.add_argument(
