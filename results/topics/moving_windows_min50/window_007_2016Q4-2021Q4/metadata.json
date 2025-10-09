@@ -1,0 +1,13 @@
+{
+  "window_id": 7,
+  "window_label": "2016Q4-2021Q4",
+  "start_date": "2016-10-01",
+  "end_date": "2021-10-01",
+  "num_documents": 14437,
+  "num_topics": 78,
+  "outlier_percentage": 11.144974717739142,
+  "date_range": {
+    "min": "2016-10-03",
+    "max": "2021-09-30"
+  }
+}

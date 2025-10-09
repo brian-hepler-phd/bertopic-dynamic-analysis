@@ -1,0 +1,13 @@
+{
+  "window_id": 9,
+  "window_label": "2017Q2-2022Q2",
+  "start_date": "2017-04-01",
+  "end_date": "2022-04-01",
+  "num_documents": 14844,
+  "num_topics": 86,
+  "outlier_percentage": 7.504715710051199,
+  "date_range": {
+    "min": "2017-04-03",
+    "max": "2022-03-31"
+  }
+}

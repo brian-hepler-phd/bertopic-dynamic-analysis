@@ -4,8 +4,8 @@
   "start_date": "2015-10-01",
   "end_date": "2020-10-01",
   "num_documents": 13946,
-  "num_topics": 188,
-  "outlier_percentage": 14.097232181270616,
+  "num_topics": 144,
+  "outlier_percentage": 13.272622974329556,
   "date_range": {
     "min": "2015-10-01",
     "max": "2020-09-30"

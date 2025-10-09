@@ -1,0 +1,13 @@
+{
+  "window_id": 3,
+  "window_label": "2015Q4-2020Q4",
+  "start_date": "2015-10-01",
+  "end_date": "2020-10-01",
+  "num_documents": 13946,
+  "num_topics": 188,
+  "outlier_percentage": 14.097232181270616,
+  "date_range": {
+    "min": "2015-10-01",
+    "max": "2020-09-30"
+  }
+}
