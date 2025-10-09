@@ -1,9 +1,5 @@
 static_inputs:
-  cleaned_snapshot: data/clean/ml-arxiv-snapshot.csv
+  cleaned_snapshot: data/cleaned/AG_arxiv.csv
 pipeline_outputs:
-  author_network_path: data/clean/author_networks.csv
-  disambiguated_authors_path: data/clean/author_networks_disambiguated.csv
-  merged_metadata_path: data/clean/author_networks_with_metadata.csv
-  topic_classifications_path: results/collaboration_analysis/topic_classifications_20250914_201258.csv
-  author_profiles_path: results/author_profiles/author_profiles_20251004_152622.json
-  temporal_events_path: results/temporal_network/temporal_events_20251004_185643.json
+  disambiguated_authors_path: data/cleaned/AG_arxiv_disambiguated.csv
+  cleaned_snapshot: data/cleaned/AG_arxiv.csv

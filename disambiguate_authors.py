@@ -789,7 +789,7 @@ def main():
     args = parser.parse_args()
 
     config = ConfigManager()
-    input_path = config.get_path('author_network_path')
+    input_path = config.get_path('cleaned_snapshot')
     
     disambiguator = AuthorDisambiguator(input_path)
     
