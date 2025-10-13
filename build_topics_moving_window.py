@@ -15,7 +15,7 @@ This script performs topic modeling analysis on arXiv papers using a moving wind
 6. Saves topic modeling results for downstream analysis
 
 Usage:
-    python build_topics_moving_window.py --custom-csv data/cleaned/AG_arxiv_snapshot.csv
+    python build_topics_moving_window.py --custom-csv data/cleaned/AG_arxiv_disambiguated.csv
 """
 
 import os
@@ -121,7 +121,7 @@ def parse_arguments():
     parser.add_argument(
         "--start-year", 
         type=int, 
-        default=2015,
+        default=2007,
         help="Start year for analysis"
     )
     parser.add_argument(
@@ -133,13 +133,13 @@ def parse_arguments():
     parser.add_argument(
         "--window-years", 
         type=int, 
-        default=5,
+        default=3,
         help="Window size in years"
     )
     parser.add_argument(
         "--step-months", 
         type=int, 
-        default=3,
+        default=6,
         help="Step size in months (3 = quarterly)"
     )
     parser.add_argument(

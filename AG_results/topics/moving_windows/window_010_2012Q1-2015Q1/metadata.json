@@ -1,0 +1,13 @@
+{
+  "window_id": 10,
+  "window_label": "2012Q1-2015Q1",
+  "start_date": "2012-01-01",
+  "end_date": "2015-01-01",
+  "num_documents": 5840,
+  "num_topics": 87,
+  "outlier_percentage": 11.01027397260274,
+  "date_range": {
+    "min": "2012-01-04",
+    "max": "2014-12-31"
+  }
+}

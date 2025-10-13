@@ -1,0 +1,13 @@
+{
+  "window_id": 5,
+  "window_label": "2009Q3-2012Q3",
+  "start_date": "2009-07-01",
+  "end_date": "2012-07-01",
+  "num_documents": 5354,
+  "num_topics": 87,
+  "outlier_percentage": 10.590212924915951,
+  "date_range": {
+    "min": "2009-07-01",
+    "max": "2012-06-29"
+  }
+}

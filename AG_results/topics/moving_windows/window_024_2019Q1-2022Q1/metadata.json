@@ -1,0 +1,13 @@
+{
+  "window_id": 24,
+  "window_label": "2019Q1-2022Q1",
+  "start_date": "2019-01-01",
+  "end_date": "2022-01-01",
+  "num_documents": 9346,
+  "num_topics": 150,
+  "outlier_percentage": 13.941793280547829,
+  "date_range": {
+    "min": "2019-01-01",
+    "max": "2021-12-30"
+  }
+}

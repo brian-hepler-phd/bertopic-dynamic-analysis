@@ -1,0 +1,6428 @@
+{
+  "0": [
+    [
+      "sample complexity",
+      0.49233654141426086
+    ],
+    [
+      "estimation",
+      0.44533205032348633
+    ],
+    [
+      "adaptive",
+      0.35370588302612305
+    ],
+    [
+      "estimators",
+      0.3512642979621887
+    ],
+    [
+      "empirical",
+      0.33780160546302795
+    ],
+    [
+      "optimal",
+      0.3332133889198303
+    ],
+    [
+      "complexity",
+      0.3248993456363678
+    ],
+    [
+      "algorithms",
+      0.3140665888786316
+    ],
+    [
+      "empirical risk",
+      0.30808496475219727
+    ],
+    [
+      "lower bounds",
+      0.3073466122150421
+    ]
+  ],
+  "1": [
+    [
+      "stochastic gradient descent",
+      0.7414649724960327
+    ],
+    [
+      "gradient descent",
+      0.611350953578949
+    ],
+    [
+      "stochastic gradient",
+      0.6093096137046814
+    ],
+    [
+      "empirical risk minimization",
+      0.4434014856815338
+    ],
+    [
+      "strongly convex problems",
+      0.43477195501327515
+    ],
+    [
+      "strongly convex",
+      0.4343290627002716
+    ],
+    [
+      "coordinate descent",
+      0.4225781261920929
+    ],
+    [
+      "variance reduction",
+      0.4097890853881836
+    ],
+    [
+      "hessian",
+      0.40441420674324036
+    ],
+    [
+      "stochastic variance",
+      0.40015771985054016
+    ]
+  ],
+  "2": [
+    [
+      "deep neural networks",
+      0.509300172328949
+    ],
+    [
+      "deep neural",
+      0.502336323261261
+    ],
+    [
+      "cnn",
+      0.4484364986419678
+    ],
+    [
+      "cnns",
+      0.44397684931755066
+    ],
+    [
+      "convolutional neural networks",
+      0.4412948787212372
+    ],
+    [
+      "tensorflow",
+      0.4203104078769684
+    ],
+    [
+      "convolutional neural",
+      0.414872944355011
+    ],
+    [
+      "neural networks",
+      0.41048839688301086
+    ],
+    [
+      "neural",
+      0.3857458531856537
+    ],
+    [
+      "weights activations",
+      0.37227725982666016
+    ]
+  ],
+  "3": [
+    [
+      "deep reinforcement",
+      0.6724432706832886
+    ],
+    [
+      "policy gradient",
+      0.6197776794433594
+    ],
+    [
+      "reinforcement rl",
+      0.5343348979949951
+    ],
+    [
+      "reinforcement",
+      0.49055472016334534
+    ],
+    [
+      "critic",
+      0.3735572397708893
+    ],
+    [
+      "reward",
+      0.36900559067726135
+    ],
+    [
+      "learned",
+      0.36741581559181213
+    ],
+    [
+      "actor critic",
+      0.35434967279434204
+    ],
+    [
+      "deep",
+      0.35309720039367676
+    ],
+    [
+      "rewards",
+      0.3479076027870178
+    ]
+  ],
+  "4": [
+    [
+      "classifiers",
+      0.5953258275985718
+    ],
+    [
+      "classifier",
+      0.5677319169044495
+    ],
+    [
+      "boosting algorithms",
+      0.5527912974357605
+    ],
+    [
+      "boosting",
+      0.4717320203781128
+    ],
+    [
+      "ensembles",
+      0.44913026690483093
+    ],
+    [
+      "ensemble",
+      0.4438609778881073
+    ],
+    [
+      "multiclass",
+      0.3852526843547821
+    ],
+    [
+      "multi class",
+      0.3654371500015259
+    ],
+    [
+      "surrogate loss",
+      0.3542279005050659
+    ],
+    [
+      "classes",
+      0.3497036397457123
+    ]
+  ],
+  "5": [
+    [
+      "cross media retrieval",
+      0.5511033535003662
+    ],
+    [
+      "visual question answering",
+      0.5083354711532593
+    ],
+    [
+      "multimodal",
+      0.47122886776924133
+    ],
+    [
+      "media retrieval",
+      0.4589271545410156
+    ],
+    [
+      "image captioning",
+      0.4487113952636719
+    ],
+    [
+      "cnn",
+      0.43020275235176086
+    ],
+    [
+      "captioning",
+      0.39661866426467896
+    ],
+    [
+      "captions",
+      0.3838401436805725
+    ],
+    [
+      "attention",
+      0.38359561562538147
+    ],
+    [
+      "image text",
+      0.37614497542381287
+    ]
+  ],
+  "6": [
+    [
+      "convnets",
+      0.5778617858886719
+    ],
+    [
+      "convolutional networks",
+      0.5605124235153198
+    ],
+    [
+      "deep networks",
+      0.5551165342330933
+    ],
+    [
+      "deep convolutional",
+      0.5544491410255432
+    ],
+    [
+      "deep neural",
+      0.5465763807296753
+    ],
+    [
+      "image representations",
+      0.5416897535324097
+    ],
+    [
+      "convolutional neural networks",
+      0.5384183526039124
+    ],
+    [
+      "cnns",
+      0.5362386703491211
+    ],
+    [
+      "convolutional neural",
+      0.5310376882553101
+    ],
+    [
+      "cnn",
+      0.5214868783950806
+    ]
+  ],
+  "7": [
+    [
+      "approximate differential privacy",
+      0.7883186340332031
+    ],
+    [
+      "differentially private algorithms",
+      0.7743026614189148
+    ],
+    [
+      "differential privacy",
+      0.7373610138893127
+    ],
+    [
+      "private algorithms",
+      0.6842553615570068
+    ],
+    [
+      "differentially private",
+      0.6706812381744385
+    ],
+    [
+      "delta differential privacy",
+      0.6113336682319641
+    ],
+    [
+      "privacy preserving",
+      0.6002965569496155
+    ],
+    [
+      "privacy utility",
+      0.5979195833206177
+    ],
+    [
+      "privacy guarantees",
+      0.5891510844230652
+    ],
+    [
+      "privacy",
+      0.5811153054237366
+    ]
+  ],
+  "8": [
+    [
+      "rank matrix completion",
+      0.7966148853302002
+    ],
+    [
+      "matrix completion",
+      0.7766717672348022
+    ],
+    [
+      "rank matrix recovery",
+      0.7665418386459351
+    ],
+    [
+      "matrix recovery",
+      0.6947150826454163
+    ],
+    [
+      "low rank matrices",
+      0.6633396744728088
+    ],
+    [
+      "low rank matrix",
+      0.6440788507461548
+    ],
+    [
+      "low rank sparse",
+      0.6275689601898193
+    ],
+    [
+      "low rank approximation",
+      0.6261802315711975
+    ],
+    [
+      "rank sparse",
+      0.6031295657157898
+    ],
+    [
+      "matrix rank",
+      0.5530344247817993
+    ]
+  ],
+  "9": [
+    [
+      "risk prediction",
+      0.40099969506263733
+    ],
+    [
+      "electronic health records",
+      0.3809702396392822
+    ],
+    [
+      "intensive care",
+      0.3707480728626251
+    ],
+    [
+      "predictive models",
+      0.3554811179637909
+    ],
+    [
+      "icu mortality",
+      0.350839227437973
+    ],
+    [
+      "prognosis",
+      0.3505840599536896
+    ],
+    [
+      "health records",
+      0.3421196937561035
+    ],
+    [
+      "electronic health",
+      0.3357406556606293
+    ],
+    [
+      "medical records",
+      0.33243125677108765
+    ],
+    [
+      "predicting",
+      0.3286108076572418
+    ]
+  ],
+  "10": [
+    [
+      "continuous speech recognition",
+      0.589301347732544
+    ],
+    [
+      "speech recognition",
+      0.5739114284515381
+    ],
+    [
+      "automatic speech",
+      0.5175446271896362
+    ],
+    [
+      "phoneme recognition",
+      0.5039730668067932
+    ],
+    [
+      "automatic speech recognition",
+      0.5012389421463013
+    ],
+    [
+      "deep neural",
+      0.4868212044239044
+    ],
+    [
+      "speaker recognition",
+      0.46635785698890686
+    ],
+    [
+      "lstm",
+      0.4584973454475403
+    ],
+    [
+      "rnns",
+      0.4412156939506531
+    ],
+    [
+      "recurrent neural",
+      0.42823106050491333
+    ]
+  ],
+  "11": [
+    [
+      "stochastic variational inference",
+      0.6652272939682007
+    ],
+    [
+      "variational inference",
+      0.6593471169471741
+    ],
+    [
+      "approximate inference",
+      0.5997679233551025
+    ],
+    [
+      "stochastic variational",
+      0.5092083215713501
+    ],
+    [
+      "gibbs sampling",
+      0.503137469291687
+    ],
+    [
+      "bayesian inference",
+      0.4859035909175873
+    ],
+    [
+      "approximate posterior",
+      0.47023168206214905
+    ],
+    [
+      "monte carlo mcmc",
+      0.45898401737213135
+    ],
+    [
+      "variational",
+      0.42549365758895874
+    ],
+    [
+      "markov chain monte",
+      0.3921833336353302
+    ]
+  ],
+  "12": [
+    [
+      "multi label classifier",
+      0.6644501090049744
+    ],
+    [
+      "multi label",
+      0.5885031223297119
+    ],
+    [
+      "multiclass multilabel",
+      0.5866915583610535
+    ],
+    [
+      "multilabel",
+      0.580744743347168
+    ],
+    [
+      "multi label multi",
+      0.5802855491638184
+    ],
+    [
+      "label multi label",
+      0.5664910078048706
+    ],
+    [
+      "label classifier",
+      0.560386598110199
+    ],
+    [
+      "multi label problems",
+      0.5436869263648987
+    ],
+    [
+      "label multi",
+      0.5431684851646423
+    ],
+    [
+      "label embeddings",
+      0.542342483997345
+    ]
+  ],
+  "13": [
+    [
+      "neural policies",
+      0.5932232141494751
+    ],
+    [
+      "deep reinforcement",
+      0.5515831708908081
+    ],
+    [
+      "guided policy search",
+      0.5432836413383484
+    ],
+    [
+      "predictive control",
+      0.4906071424484253
+    ],
+    [
+      "learns",
+      0.46643760800361633
+    ],
+    [
+      "guided policy",
+      0.4559585750102997
+    ],
+    [
+      "inverse reinforcement",
+      0.4497074782848358
+    ],
+    [
+      "policy search",
+      0.43998318910598755
+    ],
+    [
+      "control policies",
+      0.435795396566391
+    ],
+    [
+      "control policy",
+      0.4311528205871582
+    ]
+  ],
+  "14": [
+    [
+      "deep structured",
+      0.5688276886940002
+    ],
+    [
+      "cnn",
+      0.5639984607696533
+    ],
+    [
+      "cnns",
+      0.5300807952880859
+    ],
+    [
+      "attentionnet",
+      0.5160599946975708
+    ],
+    [
+      "semantic image segmentation",
+      0.5157274007797241
+    ],
+    [
+      "fully convolutional",
+      0.5007362365722656
+    ],
+    [
+      "semantic segmentation",
+      0.4886210262775421
+    ],
+    [
+      "semantic image",
+      0.47689229249954224
+    ],
+    [
+      "convolutional neural",
+      0.4653507471084595
+    ],
+    [
+      "convolutional neural networks",
+      0.4535956382751465
+    ]
+  ],
+  "15": [
+    [
+      "rank tensor completion",
+      0.7669278383255005
+    ],
+    [
+      "tensor completion",
+      0.7586432695388794
+    ],
+    [
+      "tensor decompositions",
+      0.7126190662384033
+    ],
+    [
+      "low rank tensor",
+      0.6998764276504517
+    ],
+    [
+      "tensor decomposition",
+      0.694802463054657
+    ],
+    [
+      "tensor factorization",
+      0.6682714819908142
+    ],
+    [
+      "rank tensor",
+      0.6392251253128052
+    ],
+    [
+      "tensors",
+      0.6182721257209778
+    ],
+    [
+      "tensor",
+      0.6018120050430298
+    ],
+    [
+      "order tensors",
+      0.5931508541107178
+    ]
+  ],
+  "16": [
+    [
+      "gaussian graphical models",
+      0.6114275455474854
+    ],
+    [
+      "graphical models",
+      0.5848238468170166
+    ],
+    [
+      "bayesian networks",
+      0.5410749316215515
+    ],
+    [
+      "graphical lasso",
+      0.49644213914871216
+    ],
+    [
+      "sum product networks",
+      0.4506642818450928
+    ],
+    [
+      "product networks",
+      0.41061195731163025
+    ],
+    [
+      "belief propagation",
+      0.4017792344093323
+    ],
+    [
+      "probabilistic",
+      0.3995288014411926
+    ],
+    [
+      "graph structure",
+      0.3994045853614807
+    ],
+    [
+      "graphs",
+      0.39582934975624084
+    ]
+  ],
+  "17": [
+    [
+      "sparse representation",
+      0.7628635168075562
+    ],
+    [
+      "sparse coding",
+      0.7383990287780762
+    ],
+    [
+      "compressed sensing",
+      0.6663182377815247
+    ],
+    [
+      "based sparse",
+      0.6461272239685059
+    ],
+    [
+      "sparse codes",
+      0.584964394569397
+    ],
+    [
+      "sparse",
+      0.5820184350013733
+    ],
+    [
+      "compressive",
+      0.5144477486610413
+    ],
+    [
+      "image denoising",
+      0.43707823753356934
+    ],
+    [
+      "minimization",
+      0.40759435296058655
+    ],
+    [
+      "denoising",
+      0.38189786672592163
+    ]
+  ],
+  "18": [
+    [
+      "classifiers",
+      0.4646000266075134
+    ],
+    [
+      "neural networks",
+      0.4468470513820648
+    ],
+    [
+      "reservoir computing",
+      0.4454456865787506
+    ],
+    [
+      "seismic attributes",
+      0.442271888256073
+    ],
+    [
+      "artificial neural",
+      0.40456128120422363
+    ],
+    [
+      "svm",
+      0.383109986782074
+    ],
+    [
+      "echo state networks",
+      0.34995245933532715
+    ],
+    [
+      "neural",
+      0.33290910720825195
+    ],
+    [
+      "recurrent neural networks",
+      0.3147525191307068
+    ],
+    [
+      "prediction",
+      0.3130718171596527
+    ]
+  ],
+  "19": [
+    [
+      "sentiment analysis",
+      0.591295599937439
+    ],
+    [
+      "aspect based sentiment",
+      0.5519800186157227
+    ],
+    [
+      "sentiment",
+      0.5006909370422363
+    ],
+    [
+      "based sentiment analysis",
+      0.47437921166419983
+    ],
+    [
+      "based sentiment",
+      0.45314595103263855
+    ],
+    [
+      "tweets",
+      0.37353435158729553
+    ],
+    [
+      "twitter",
+      0.34973597526550293
+    ],
+    [
+      "social media",
+      0.3055642545223236
+    ],
+    [
+      "ratings",
+      0.299076646566391
+    ],
+    [
+      "lexicon",
+      0.26950013637542725
+    ]
+  ],
+  "20": [
+    [
+      "top ranked items",
+      0.643417477607727
+    ],
+    [
+      "ranking",
+      0.635399341583252
+    ],
+    [
+      "top ranking",
+      0.6330522298812866
+    ],
+    [
+      "ranked items",
+      0.6295361518859863
+    ],
+    [
+      "rank aggregation",
+      0.5830311179161072
+    ],
+    [
+      "rankings",
+      0.5778118371963501
+    ],
+    [
+      "rank lists",
+      0.5516933798789978
+    ],
+    [
+      "top ranked",
+      0.5373337268829346
+    ],
+    [
+      "ranked",
+      0.5075627565383911
+    ],
+    [
+      "rankers",
+      0.4883321523666382
+    ]
+  ],
+  "21": [
+    [
+      "sparse group lasso",
+      0.7801419496536255
+    ],
+    [
+      "group lasso",
+      0.6974593997001648
+    ],
+    [
+      "lasso",
+      0.6422958970069885
+    ],
+    [
+      "lasso problems",
+      0.634114682674408
+    ],
+    [
+      "sparse group",
+      0.5391014218330383
+    ],
+    [
+      "sparse additive",
+      0.5308756232261658
+    ],
+    [
+      "sparse",
+      0.5021493434906006
+    ],
+    [
+      "regularization",
+      0.41577014327049255
+    ],
+    [
+      "regularized",
+      0.3631869852542877
+    ],
+    [
+      "coordinate descent",
+      0.3307175636291504
+    ]
+  ],
+  "22": [
+    [
+      "markov decision processes",
+      0.5899904370307922
+    ],
+    [
+      "markov decision process",
+      0.5669158697128296
+    ],
+    [
+      "posterior sampling reinforcement",
+      0.5655608773231506
+    ],
+    [
+      "optimal policy",
+      0.5493758916854858
+    ],
+    [
+      "optimal policies",
+      0.5475452542304993
+    ],
+    [
+      "markov decision",
+      0.53123539686203
+    ],
+    [
+      "sampling reinforcement",
+      0.5219576358795166
+    ],
+    [
+      "sequential decision making",
+      0.49638888239860535
+    ],
+    [
+      "reinforcement rl",
+      0.48641109466552734
+    ],
+    [
+      "sequential decision",
+      0.4753043055534363
+    ]
+  ],
+  "23": [
+    [
+      "music information retrieval",
+      0.6427754759788513
+    ],
+    [
+      "music transcription",
+      0.6166905164718628
+    ],
+    [
+      "automatic music",
+      0.5410550236701965
+    ],
+    [
+      "music information",
+      0.5402317643165588
+    ],
+    [
+      "polyphonic music",
+      0.5332735180854797
+    ],
+    [
+      "networks music",
+      0.5047392845153809
+    ],
+    [
+      "deep neural",
+      0.4902544617652893
+    ],
+    [
+      "sheet music",
+      0.4884616434574127
+    ],
+    [
+      "deep convolutional neural",
+      0.4647698700428009
+    ],
+    [
+      "chord recognition",
+      0.46269527077674866
+    ]
+  ],
+  "24": [
+    [
+      "collaborative filtering",
+      0.6483353972434998
+    ],
+    [
+      "recommendation systems",
+      0.6158224940299988
+    ],
+    [
+      "recommender systems",
+      0.5851598381996155
+    ],
+    [
+      "collaborative ranking",
+      0.5818344950675964
+    ],
+    [
+      "recommender",
+      0.5197079181671143
+    ],
+    [
+      "rating prediction",
+      0.5096093416213989
+    ],
+    [
+      "factorization machines",
+      0.47819215059280396
+    ],
+    [
+      "matrix factorization",
+      0.4750039577484131
+    ],
+    [
+      "factorization models",
+      0.46349918842315674
+    ],
+    [
+      "recommendation",
+      0.391114205121994
+    ]
+  ],
+  "25": [
+    [
+      "dynamic time warping",
+      0.5293101668357849
+    ],
+    [
+      "time series motifs",
+      0.5268226861953735
+    ],
+    [
+      "time series analysis",
+      0.48497286438941956
+    ],
+    [
+      "time series",
+      0.48477235436439514
+    ],
+    [
+      "time warping",
+      0.4761294722557068
+    ],
+    [
+      "multivariate time series",
+      0.4647209048271179
+    ],
+    [
+      "early time series",
+      0.4607740342617035
+    ],
+    [
+      "time warping dtw",
+      0.45684078335762024
+    ],
+    [
+      "time series time",
+      0.4560202658176422
+    ],
+    [
+      "series time series",
+      0.43879157304763794
+    ]
+  ],
+  "26": [
+    [
+      "adversarial networks generative",
+      0.757109522819519
+    ],
+    [
+      "networks gan",
+      0.7467139363288879
+    ],
+    [
+      "generative adversarial networks",
+      0.7426995038986206
+    ],
+    [
+      "generative adversarial nets",
+      0.7381666898727417
+    ],
+    [
+      "generative adversarial",
+      0.7347770929336548
+    ],
+    [
+      "networks gans",
+      0.7240925431251526
+    ],
+    [
+      "adversarial networks gan",
+      0.7225658297538757
+    ],
+    [
+      "adversarial networks gans",
+      0.7041938304901123
+    ],
+    [
+      "gans",
+      0.6748278141021729
+    ],
+    [
+      "gan",
+      0.6351665258407593
+    ]
+  ],
+  "27": [
+    [
+      "metric algorithms",
+      0.5413863062858582
+    ],
+    [
+      "distance metrics",
+      0.49283578991889954
+    ],
+    [
+      "nearest neighbor",
+      0.4740088880062103
+    ],
+    [
+      "distance metric",
+      0.4739842712879181
+    ],
+    [
+      "semi supervised",
+      0.4699351191520691
+    ],
+    [
+      "similarity measure",
+      0.44176530838012695
+    ],
+    [
+      "metric",
+      0.4398421347141266
+    ],
+    [
+      "metrics",
+      0.4271809756755829
+    ],
+    [
+      "classifiers",
+      0.39936506748199463
+    ],
+    [
+      "supervised",
+      0.3982630968093872
+    ]
+  ],
+  "28": [
+    [
+      "clustering community detection",
+      0.6615216732025146
+    ],
+    [
+      "community detection clustering",
+      0.6587746739387512
+    ],
+    [
+      "community detection",
+      0.630094587802887
+    ],
+    [
+      "spectral clustering",
+      0.6200277805328369
+    ],
+    [
+      "clustering community",
+      0.6118096113204956
+    ],
+    [
+      "graph clustering",
+      0.5936954021453857
+    ],
+    [
+      "clustering methods",
+      0.5211218595504761
+    ],
+    [
+      "clustering",
+      0.5051925778388977
+    ],
+    [
+      "cluster",
+      0.498279333114624
+    ],
+    [
+      "clusters",
+      0.4832756221294403
+    ]
+  ],
+  "29": [
+    [
+      "causal discovery",
+      0.7683479189872742
+    ],
+    [
+      "causal inference",
+      0.6343169212341309
+    ],
+    [
+      "causal models",
+      0.601690411567688
+    ],
+    [
+      "causal relationships",
+      0.5936092734336853
+    ],
+    [
+      "causal relations",
+      0.5668030977249146
+    ],
+    [
+      "causal analysis",
+      0.5625334978103638
+    ],
+    [
+      "causal interaction models",
+      0.5603745579719543
+    ],
+    [
+      "causal structure",
+      0.5532453656196594
+    ],
+    [
+      "causal",
+      0.5469393730163574
+    ],
+    [
+      "causality",
+      0.5345103740692139
+    ]
+  ],
+  "30": [
+    [
+      "tree ensembles",
+      0.6541470885276794
+    ],
+    [
+      "random forest",
+      0.6528159976005554
+    ],
+    [
+      "decision trees",
+      0.6244532465934753
+    ],
+    [
+      "random forests",
+      0.6208330392837524
+    ],
+    [
+      "tree boosting",
+      0.6073600053787231
+    ],
+    [
+      "decision tree",
+      0.5687328577041626
+    ],
+    [
+      "decision tree induction",
+      0.539100170135498
+    ],
+    [
+      "decision tree algorithms",
+      0.5282077789306641
+    ],
+    [
+      "ensemble techniques",
+      0.516402542591095
+    ],
+    [
+      "forest",
+      0.5136004686355591
+    ]
+  ],
+  "31": [
+    [
+      "active learner",
+      0.5754205584526062
+    ],
+    [
+      "active algorithms",
+      0.502407968044281
+    ],
+    [
+      "active methods",
+      0.4337592124938965
+    ],
+    [
+      "active sampler",
+      0.42334216833114624
+    ],
+    [
+      "label complexity",
+      0.4178597629070282
+    ],
+    [
+      "classifier",
+      0.3907928466796875
+    ],
+    [
+      "labeled",
+      0.37748023867607117
+    ],
+    [
+      "graph based active",
+      0.3722308874130249
+    ],
+    [
+      "activeclean",
+      0.3373885750770569
+    ],
+    [
+      "labels",
+      0.335279256105423
+    ]
+  ],
+  "32": [
+    [
+      "manipulation tasks",
+      0.4989260733127594
+    ],
+    [
+      "robotic",
+      0.46051666140556335
+    ],
+    [
+      "robot",
+      0.4451902508735657
+    ],
+    [
+      "learns",
+      0.4312213957309723
+    ],
+    [
+      "robots",
+      0.42214226722717285
+    ],
+    [
+      "multimodal",
+      0.41594475507736206
+    ],
+    [
+      "grasping",
+      0.37980297207832336
+    ],
+    [
+      "actions",
+      0.37401342391967773
+    ],
+    [
+      "objects",
+      0.3690434992313385
+    ],
+    [
+      "deep",
+      0.3548581302165985
+    ]
+  ],
+  "33": [
+    [
+      "gradient descent",
+      0.5819237232208252
+    ],
+    [
+      "non convex loss",
+      0.5477951765060425
+    ],
+    [
+      "deep neural",
+      0.5018641352653503
+    ],
+    [
+      "layer neural networks",
+      0.4948981702327728
+    ],
+    [
+      "deep neural networks",
+      0.49489274621009827
+    ],
+    [
+      "layer neural",
+      0.4919775724411011
+    ],
+    [
+      "neural networks",
+      0.4691725969314575
+    ],
+    [
+      "networks",
+      0.42227205634117126
+    ],
+    [
+      "loss surface",
+      0.4127610921859741
+    ],
+    [
+      "neural",
+      0.40851327776908875
+    ]
+  ],
+  "34": [
+    [
+      "semantic embedding",
+      0.5781041383743286
+    ],
+    [
+      "distributional semantics",
+      0.520944356918335
+    ],
+    [
+      "word representations",
+      0.4734801948070526
+    ],
+    [
+      "sequence labeling",
+      0.441032737493515
+    ],
+    [
+      "semantic",
+      0.431689590215683
+    ],
+    [
+      "embeddings",
+      0.4148106873035431
+    ],
+    [
+      "discourse relations",
+      0.4143681824207306
+    ],
+    [
+      "semantics",
+      0.41258949041366577
+    ],
+    [
+      "linguistic",
+      0.4011690318584442
+    ],
+    [
+      "language models",
+      0.39986366033554077
+    ]
+  ],
+  "35": [
+    [
+      "energy forecasting",
+      0.6334845423698425
+    ],
+    [
+      "smart grid",
+      0.6006254553794861
+    ],
+    [
+      "power grid",
+      0.5173254609107971
+    ],
+    [
+      "smart meter",
+      0.45871448516845703
+    ],
+    [
+      "energy disaggregation",
+      0.4444001615047455
+    ],
+    [
+      "power systems",
+      0.4089992642402649
+    ],
+    [
+      "solar power",
+      0.3686363399028778
+    ],
+    [
+      "electricity",
+      0.3315054476261139
+    ],
+    [
+      "appliance",
+      0.3160896301269531
+    ],
+    [
+      "distribution networks",
+      0.3157406449317932
+    ]
+  ],
+  "36": [
+    [
+      "compressed sensing",
+      0.7788293957710266
+    ],
+    [
+      "sparse recovery",
+      0.7314782738685608
+    ],
+    [
+      "sparse signals",
+      0.695244312286377
+    ],
+    [
+      "sparse signal",
+      0.6934869289398193
+    ],
+    [
+      "recovery sparse",
+      0.6544061899185181
+    ],
+    [
+      "signal recovery",
+      0.5430380702018738
+    ],
+    [
+      "sparse",
+      0.5100389719009399
+    ],
+    [
+      "matching pursuit",
+      0.4405120611190796
+    ],
+    [
+      "least squares",
+      0.4109780192375183
+    ],
+    [
+      "compressed",
+      0.3934842050075531
+    ]
+  ],
+  "37": [
+    [
+      "relational networks",
+      0.5684263110160828
+    ],
+    [
+      "graph structured",
+      0.5336191654205322
+    ],
+    [
+      "graph structure",
+      0.5312678813934326
+    ],
+    [
+      "graph based semi",
+      0.505673348903656
+    ],
+    [
+      "graphs",
+      0.4994702637195587
+    ],
+    [
+      "graph based",
+      0.49872830510139465
+    ],
+    [
+      "semi supervised",
+      0.49679625034332275
+    ],
+    [
+      "graph convolutional",
+      0.4886298179626465
+    ],
+    [
+      "neighborhood graph",
+      0.4861847460269928
+    ],
+    [
+      "link prediction",
+      0.48542872071266174
+    ]
+  ],
+  "38": [
+    [
+      "program synthesis",
+      0.6634153127670288
+    ],
+    [
+      "programming",
+      0.44476112723350525
+    ],
+    [
+      "program",
+      0.41021451354026794
+    ],
+    [
+      "interpreter",
+      0.3961823582649231
+    ],
+    [
+      "inductive synthesis",
+      0.38247567415237427
+    ],
+    [
+      "programs",
+      0.3795809745788574
+    ],
+    [
+      "input output examples",
+      0.37428393959999084
+    ],
+    [
+      "output examples",
+      0.370105504989624
+    ],
+    [
+      "compilation",
+      0.3605807423591614
+    ],
+    [
+      "synthesis",
+      0.3471877872943878
+    ]
+  ],
+  "39": [
+    [
+      "support vector machines",
+      0.6782028079032898
+    ],
+    [
+      "robust svm",
+      0.672693133354187
+    ],
+    [
+      "vector machines svms",
+      0.6665723323822021
+    ],
+    [
+      "support vector machine",
+      0.6647968888282776
+    ],
+    [
+      "svm classifier",
+      0.6589983105659485
+    ],
+    [
+      "machines svms",
+      0.6562014222145081
+    ],
+    [
+      "vector machine svm",
+      0.6483328342437744
+    ],
+    [
+      "machine svm",
+      0.6301412582397461
+    ],
+    [
+      "hyperplane classifier",
+      0.629703164100647
+    ],
+    [
+      "svm",
+      0.6032782196998596
+    ]
+  ],
+  "40": [
+    [
+      "deep architectures",
+      0.6184787750244141
+    ],
+    [
+      "deep neural",
+      0.6022098660469055
+    ],
+    [
+      "deep nets",
+      0.5914693474769592
+    ],
+    [
+      "deep networks",
+      0.5759430527687073
+    ],
+    [
+      "deep neural networks",
+      0.5565248131752014
+    ],
+    [
+      "neural",
+      0.46814224123954773
+    ],
+    [
+      "networks",
+      0.45751142501831055
+    ],
+    [
+      "neural networks",
+      0.4541980028152466
+    ],
+    [
+      "deep",
+      0.3936530649662018
+    ],
+    [
+      "higher order representations",
+      0.37800028920173645
+    ]
+  ],
+  "41": [
+    [
+      "recurrent neural networks",
+      0.6165720820426941
+    ],
+    [
+      "short term memory",
+      0.6141068935394287
+    ],
+    [
+      "neural language models",
+      0.6010505557060242
+    ],
+    [
+      "lstm",
+      0.5512488484382629
+    ],
+    [
+      "recurrent neural",
+      0.5470795035362244
+    ],
+    [
+      "treebank",
+      0.5047429800033569
+    ],
+    [
+      "attention networks",
+      0.5018945336341858
+    ],
+    [
+      "term memory",
+      0.498115599155426
+    ],
+    [
+      "structured attention networks",
+      0.497435599565506
+    ],
+    [
+      "neural language",
+      0.48156437277793884
+    ]
+  ],
+  "42": [
+    [
+      "nonlinear kernels",
+      0.6407164931297302
+    ],
+    [
+      "kernel methods",
+      0.6143350601196289
+    ],
+    [
+      "kernel approximation",
+      0.5964105725288391
+    ],
+    [
+      "random fourier features",
+      0.5870110988616943
+    ],
+    [
+      "valued kernels",
+      0.5774549841880798
+    ],
+    [
+      "kernel functions",
+      0.5683329701423645
+    ],
+    [
+      "reproducing kernel",
+      0.5511073470115662
+    ],
+    [
+      "reproducing kernel hilbert",
+      0.5335962772369385
+    ],
+    [
+      "kernel based",
+      0.5313336849212646
+    ],
+    [
+      "kernel hilbert space",
+      0.5218275189399719
+    ]
+  ],
+  "43": [
+    [
+      "anomaly detectors",
+      0.7340748906135559
+    ],
+    [
+      "anomaly detection algorithms",
+      0.7025831341743469
+    ],
+    [
+      "anomaly detection",
+      0.6968446373939514
+    ],
+    [
+      "unsupervised anomaly detection",
+      0.6745980381965637
+    ],
+    [
+      "based anomaly detection",
+      0.6392554640769958
+    ],
+    [
+      "outlier detection",
+      0.5790395140647888
+    ],
+    [
+      "novelty detection",
+      0.575539767742157
+    ],
+    [
+      "unsupervised anomaly",
+      0.5561906099319458
+    ],
+    [
+      "based outlier detection",
+      0.547421395778656
+    ],
+    [
+      "anomaly",
+      0.5342115759849548
+    ]
+  ],
+  "44": [
+    [
+      "online convex",
+      0.5759203433990479
+    ],
+    [
+      "optimal regret",
+      0.5559141635894775
+    ],
+    [
+      "regret bounds",
+      0.5444641709327698
+    ],
+    [
+      "online algorithms",
+      0.5336284041404724
+    ],
+    [
+      "online prediction",
+      0.5195966958999634
+    ],
+    [
+      "regret bound",
+      0.4973479211330414
+    ],
+    [
+      "online stochastic",
+      0.4894789159297943
+    ],
+    [
+      "adaptive online",
+      0.463774710893631
+    ],
+    [
+      "adaptive algorithms",
+      0.45620471239089966
+    ],
+    [
+      "optimal",
+      0.4502904713153839
+    ]
+  ],
+  "45": [
+    [
+      "sparse pca",
+      0.7031466960906982
+    ],
+    [
+      "robust pca",
+      0.6507654190063477
+    ],
+    [
+      "sparse principal",
+      0.6340901851654053
+    ],
+    [
+      "pca algorithms",
+      0.6023945808410645
+    ],
+    [
+      "principal component analysis",
+      0.5811415314674377
+    ],
+    [
+      "component analysis pca",
+      0.5301704406738281
+    ],
+    [
+      "pca",
+      0.47368916869163513
+    ],
+    [
+      "streaming pca",
+      0.4675097167491913
+    ],
+    [
+      "analysis pca",
+      0.4673648774623871
+    ],
+    [
+      "principal components",
+      0.46639201045036316
+    ]
+  ],
+  "46": [
+    [
+      "distributed algorithms",
+      0.5692929029464722
+    ],
+    [
+      "efficient distributed",
+      0.5523216128349304
+    ],
+    [
+      "communication efficient distributed",
+      0.5507668852806091
+    ],
+    [
+      "distributed methods",
+      0.5357347130775452
+    ],
+    [
+      "distributed stochastic",
+      0.5024296641349792
+    ],
+    [
+      "distributed",
+      0.400699645280838
+    ],
+    [
+      "distributed admm",
+      0.3817252516746521
+    ],
+    [
+      "communication efficient",
+      0.36658844351768494
+    ],
+    [
+      "asynchronous distributed admm",
+      0.3580051064491272
+    ],
+    [
+      "communication overhead",
+      0.33688539266586304
+    ]
+  ],
+  "47": [
+    [
+      "clustering means",
+      0.6423717737197876
+    ],
+    [
+      "means clustering",
+      0.6310877203941345
+    ],
+    [
+      "clustering algorithms",
+      0.5737460255622864
+    ],
+    [
+      "clustering",
+      0.557417094707489
+    ],
+    [
+      "cluster",
+      0.5532017946243286
+    ],
+    [
+      "scale clustering",
+      0.5496401786804199
+    ],
+    [
+      "clusters",
+      0.5234903693199158
+    ],
+    [
+      "clustering problems",
+      0.5146272778511047
+    ],
+    [
+      "based clustering",
+      0.4996612071990967
+    ],
+    [
+      "cluster centers",
+      0.4654654264450073
+    ]
+  ],
+  "48": [
+    [
+      "deep generative",
+      0.742379903793335
+    ],
+    [
+      "deep generative models",
+      0.7414358854293823
+    ],
+    [
+      "variational autoencoders",
+      0.6581522226333618
+    ],
+    [
+      "variational autoencoder",
+      0.6488503217697144
+    ],
+    [
+      "generative convnet",
+      0.6473076939582825
+    ],
+    [
+      "generative models",
+      0.6410325169563293
+    ],
+    [
+      "variational autoencoders vaes",
+      0.6144206523895264
+    ],
+    [
+      "autoencoders",
+      0.5877665877342224
+    ],
+    [
+      "generative",
+      0.5823808908462524
+    ],
+    [
+      "autoencoders vaes",
+      0.5445118546485901
+    ]
+  ],
+  "49": [
+    [
+      "gene modules",
+      0.3927985429763794
+    ],
+    [
+      "gene expression",
+      0.3854232132434845
+    ],
+    [
+      "genes",
+      0.3680455982685089
+    ],
+    [
+      "clustering",
+      0.36101606488227844
+    ],
+    [
+      "semi supervised",
+      0.3601353168487549
+    ],
+    [
+      "genome",
+      0.35593289136886597
+    ],
+    [
+      "microarray",
+      0.3525930345058441
+    ],
+    [
+      "supervised",
+      0.3520665764808655
+    ],
+    [
+      "genomic",
+      0.3484669029712677
+    ],
+    [
+      "datasets",
+      0.3466898500919342
+    ]
+  ],
+  "50": [
+    [
+      "recurrent neural networks",
+      0.6347144246101379
+    ],
+    [
+      "recurrent networks",
+      0.6140499711036682
+    ],
+    [
+      "networks rnns",
+      0.6028494834899902
+    ],
+    [
+      "neural networks rnns",
+      0.6011462211608887
+    ],
+    [
+      "recurrent neural",
+      0.5768393874168396
+    ],
+    [
+      "neural turing machines",
+      0.5608465075492859
+    ],
+    [
+      "rnns",
+      0.5456013083457947
+    ],
+    [
+      "neural turing machine",
+      0.5403985977172852
+    ],
+    [
+      "neural turing",
+      0.5207958817481995
+    ],
+    [
+      "memory augmented neural",
+      0.4836439788341522
+    ]
+  ],
+  "51": [
+    [
+      "allocation crowdsourcing",
+      0.6252852082252502
+    ],
+    [
+      "crowdsourcing",
+      0.5991590619087219
+    ],
+    [
+      "heterogeneous crowdsourcing",
+      0.5953488349914551
+    ],
+    [
+      "crowdsourced",
+      0.585061252117157
+    ],
+    [
+      "crowdsourcing crowdsourcing",
+      0.5631557703018188
+    ],
+    [
+      "crowds",
+      0.4602045714855194
+    ],
+    [
+      "weighted majority voting",
+      0.44304293394088745
+    ],
+    [
+      "supervised",
+      0.4382767379283905
+    ],
+    [
+      "collective inference",
+      0.4353502094745636
+    ],
+    [
+      "human computation",
+      0.4249696731567383
+    ]
+  ],
+  "52": [
+    [
+      "online feature selection",
+      0.7229455709457397
+    ],
+    [
+      "streaming feature selection",
+      0.6690382361412048
+    ],
+    [
+      "challenges feature selection",
+      0.6003801226615906
+    ],
+    [
+      "feature selection",
+      0.5981544852256775
+    ],
+    [
+      "feature selection methods",
+      0.5927941203117371
+    ],
+    [
+      "online feature",
+      0.4649694561958313
+    ],
+    [
+      "feature",
+      0.44951000809669495
+    ],
+    [
+      "svm",
+      0.43394777178764343
+    ],
+    [
+      "features",
+      0.4335111975669861
+    ],
+    [
+      "selection methods",
+      0.41796448826789856
+    ]
+  ],
+  "53": [
+    [
+      "gaussian mixture models",
+      0.5910014510154724
+    ],
+    [
+      "mixture models",
+      0.5718178153038025
+    ],
+    [
+      "mixture modelling",
+      0.4937676787376404
+    ],
+    [
+      "mixture experts",
+      0.4914073646068573
+    ],
+    [
+      "gaussian mixture",
+      0.47215548157691956
+    ],
+    [
+      "mixture gaussians",
+      0.45521730184555054
+    ],
+    [
+      "finite mixture",
+      0.4103904366493225
+    ],
+    [
+      "nonparametric models",
+      0.39750921726226807
+    ],
+    [
+      "bayesian nonparametric",
+      0.38412976264953613
+    ],
+    [
+      "mixture",
+      0.36933544278144836
+    ]
+  ],
+  "54": [
+    [
+      "clustering methods",
+      0.6646559238433838
+    ],
+    [
+      "supervised clustering methods",
+      0.6470553874969482
+    ],
+    [
+      "clustering technique",
+      0.6450191736221313
+    ],
+    [
+      "clustering",
+      0.6401433348655701
+    ],
+    [
+      "clustering algorithms",
+      0.6320200562477112
+    ],
+    [
+      "cluster ensemble",
+      0.6315107941627502
+    ],
+    [
+      "based fuzzy clustering",
+      0.6132902503013611
+    ],
+    [
+      "hybrid clustering",
+      0.6116234064102173
+    ],
+    [
+      "fuzzy clustering",
+      0.6108044981956482
+    ],
+    [
+      "clustering results",
+      0.603909969329834
+    ]
+  ],
+  "55": [
+    [
+      "restricted boltzmann machine",
+      0.7730301022529602
+    ],
+    [
+      "restricted boltzmann machines",
+      0.7569459676742554
+    ],
+    [
+      "deep boltzmann machines",
+      0.7502892017364502
+    ],
+    [
+      "restricted boltzmann",
+      0.7433264851570129
+    ],
+    [
+      "boltzmann machines rbms",
+      0.7363682389259338
+    ],
+    [
+      "boltzmann machines rbm",
+      0.7329423427581787
+    ],
+    [
+      "deep boltzmann",
+      0.7303209900856018
+    ],
+    [
+      "boltzmann machines",
+      0.723420262336731
+    ],
+    [
+      "boltzmann machine rbm",
+      0.6950313448905945
+    ],
+    [
+      "boltzmann machine",
+      0.684249758720398
+    ]
+  ],
+  "56": [
+    [
+      "distributed adaptive",
+      0.6152899861335754
+    ],
+    [
+      "asynchronous networks",
+      0.5875973105430603
+    ],
+    [
+      "adaptive networks",
+      0.4997686445713043
+    ],
+    [
+      "distributed estimation",
+      0.489520400762558
+    ],
+    [
+      "distributed online",
+      0.4194054901599884
+    ],
+    [
+      "distributed",
+      0.39296042919158936
+    ],
+    [
+      "asynchronous",
+      0.39051759243011475
+    ],
+    [
+      "networks",
+      0.384259968996048
+    ],
+    [
+      "mirror descent",
+      0.3550648093223572
+    ],
+    [
+      "stochastic problems",
+      0.345366507768631
+    ]
+  ],
+  "57": [
+    [
+      "topic models",
+      0.769900381565094
+    ],
+    [
+      "topic modeling",
+      0.7559958100318909
+    ],
+    [
+      "topic modelling",
+      0.7532883286476135
+    ],
+    [
+      "latent dirichlet allocation",
+      0.7377375960350037
+    ],
+    [
+      "relational topic models",
+      0.7192625403404236
+    ],
+    [
+      "clustering topic modeling",
+      0.6879028677940369
+    ],
+    [
+      "dirichlet allocation",
+      0.6016865372657776
+    ],
+    [
+      "latent dirichlet",
+      0.5825788974761963
+    ],
+    [
+      "dirichlet allocation lda",
+      0.5805558562278748
+    ],
+    [
+      "topics",
+      0.5752980709075928
+    ]
+  ],
+  "58": [
+    [
+      "convolutional rectifier networks",
+      0.6434779763221741
+    ],
+    [
+      "deep neural",
+      0.5942128300666809
+    ],
+    [
+      "deep networks",
+      0.582734227180481
+    ],
+    [
+      "deep neural networks",
+      0.5736646056175232
+    ],
+    [
+      "rectifier networks",
+      0.5325320959091187
+    ],
+    [
+      "residual networks",
+      0.5276655554771423
+    ],
+    [
+      "convnets",
+      0.5181426405906677
+    ],
+    [
+      "neural",
+      0.5151903033256531
+    ],
+    [
+      "neural networks",
+      0.5067222118377686
+    ],
+    [
+      "backpropagation",
+      0.49101686477661133
+    ]
+  ],
+  "59": [
+    [
+      "supervised hashing",
+      0.7715956568717957
+    ],
+    [
+      "feature hashing",
+      0.7120562195777893
+    ],
+    [
+      "locality sensitive hashing",
+      0.6877059936523438
+    ],
+    [
+      "binary hashing",
+      0.6376550793647766
+    ],
+    [
+      "state art hashing",
+      0.6351121664047241
+    ],
+    [
+      "hash codes",
+      0.6316401362419128
+    ],
+    [
+      "hashing",
+      0.625061571598053
+    ],
+    [
+      "hashing algorithms",
+      0.6212273240089417
+    ],
+    [
+      "minwise hashing",
+      0.6093069314956665
+    ],
+    [
+      "hashing methods",
+      0.6059058904647827
+    ]
+  ],
+  "60": [
+    [
+      "domain adaptation",
+      0.7122063636779785
+    ],
+    [
+      "unsupervised domain adaptation",
+      0.7113370299339294
+    ],
+    [
+      "domain adaptation domain",
+      0.6668534874916077
+    ],
+    [
+      "domain adaptation algorithms",
+      0.6428146362304688
+    ],
+    [
+      "adaptation domain",
+      0.5792729258537292
+    ],
+    [
+      "domain generalization",
+      0.4614121615886688
+    ],
+    [
+      "unsupervised domain",
+      0.41385987401008606
+    ],
+    [
+      "samples target domain",
+      0.40705135464668274
+    ],
+    [
+      "supervised",
+      0.3895585238933563
+    ],
+    [
+      "domain shift",
+      0.38002511858940125
+    ]
+  ],
+  "61": [
+    [
+      "supervised manifold",
+      0.7024708390235901
+    ],
+    [
+      "manifold algorithms",
+      0.6871588230133057
+    ],
+    [
+      "supervised dimensionality reduction",
+      0.6128934025764465
+    ],
+    [
+      "supervised dimensionality",
+      0.5967025756835938
+    ],
+    [
+      "dimensionality reduction",
+      0.5743764042854309
+    ],
+    [
+      "manifolds",
+      0.5606923699378967
+    ],
+    [
+      "manifold",
+      0.5431331396102905
+    ],
+    [
+      "low dimensional features",
+      0.5069305300712585
+    ],
+    [
+      "dimensional features",
+      0.49131664633750916
+    ],
+    [
+      "dimension reduction",
+      0.4668559432029724
+    ]
+  ],
+  "62": [
+    [
+      "shallow networks",
+      0.5761737823486328
+    ],
+    [
+      "relu networks",
+      0.5738666653633118
+    ],
+    [
+      "deep neural",
+      0.5578789114952087
+    ],
+    [
+      "deep neural networks",
+      0.5321230292320251
+    ],
+    [
+      "deep networks",
+      0.5298275351524353
+    ],
+    [
+      "functions deep",
+      0.5152477622032166
+    ],
+    [
+      "networks relu",
+      0.5070061683654785
+    ],
+    [
+      "backpropagation",
+      0.48467665910720825
+    ],
+    [
+      "neural networks",
+      0.47804880142211914
+    ],
+    [
+      "feedforward neural networks",
+      0.47786110639572144
+    ]
+  ],
+  "63": [
+    [
+      "adversarial perturbations",
+      0.751263439655304
+    ],
+    [
+      "adversarial perturbation",
+      0.7362660765647888
+    ],
+    [
+      "robustness adversarial",
+      0.7318316698074341
+    ],
+    [
+      "adversarial examples",
+      0.7239106297492981
+    ],
+    [
+      "examples adversarial",
+      0.7156373858451843
+    ],
+    [
+      "classifiers adversarial",
+      0.7039406895637512
+    ],
+    [
+      "adversarial",
+      0.7014257311820984
+    ],
+    [
+      "robust adversarial",
+      0.700951099395752
+    ],
+    [
+      "vulnerable adversarial",
+      0.6910519003868103
+    ],
+    [
+      "phenomenon adversarial",
+      0.6685484051704407
+    ]
+  ],
+  "64": [
+    [
+      "constrained contextual bandits",
+      0.7699752449989319
+    ],
+    [
+      "bandit algorithms",
+      0.7639837861061096
+    ],
+    [
+      "contextual bandits",
+      0.7437220811843872
+    ],
+    [
+      "contextual bandit",
+      0.7185320854187012
+    ],
+    [
+      "bandit problems",
+      0.6737421751022339
+    ],
+    [
+      "linear bandits",
+      0.6618282198905945
+    ],
+    [
+      "linear bandit",
+      0.6377810835838318
+    ],
+    [
+      "bandits knapsacks",
+      0.6347930431365967
+    ],
+    [
+      "multi armed bandits",
+      0.620002269744873
+    ],
+    [
+      "bandit feedback",
+      0.6135256290435791
+    ]
+  ],
+  "65": [
+    [
+      "recurrent neural networks",
+      0.5478596091270447
+    ],
+    [
+      "recurrent neural",
+      0.5306552052497864
+    ],
+    [
+      "rnn",
+      0.43251606822013855
+    ],
+    [
+      "inference gradients",
+      0.41702455282211304
+    ],
+    [
+      "event sequences",
+      0.39964616298675537
+    ],
+    [
+      "temporal sigmoid belief",
+      0.3942806124687195
+    ],
+    [
+      "neural",
+      0.3840068578720093
+    ],
+    [
+      "sigmoid belief networks",
+      0.3791547119617462
+    ],
+    [
+      "state space models",
+      0.3701697587966919
+    ],
+    [
+      "recurrent",
+      0.36685723066329956
+    ]
+  ],
+  "66": [
+    [
+      "deep multi",
+      0.5076871514320374
+    ],
+    [
+      "deep multi instance",
+      0.5069035887718201
+    ],
+    [
+      "cnn",
+      0.4726700782775879
+    ],
+    [
+      "deep convolutional",
+      0.4685973823070526
+    ],
+    [
+      "deep convolutional neural",
+      0.46454882621765137
+    ],
+    [
+      "instance networks",
+      0.43804270029067993
+    ],
+    [
+      "ct images",
+      0.4323577880859375
+    ],
+    [
+      "mammogram",
+      0.431473970413208
+    ],
+    [
+      "medical image",
+      0.4226546883583069
+    ],
+    [
+      "whole mammogram",
+      0.42174604535102844
+    ]
+  ],
+  "67": [
+    [
+      "softmax",
+      0.6056243181228638
+    ],
+    [
+      "softmax loss",
+      0.5959497094154358
+    ],
+    [
+      "deep semi supervised",
+      0.5769373774528503
+    ],
+    [
+      "semi supervised deep",
+      0.5701423287391663
+    ],
+    [
+      "log softmax loss",
+      0.5559200644493103
+    ],
+    [
+      "deep neural",
+      0.5458107590675354
+    ],
+    [
+      "deep metric",
+      0.53737872838974
+    ],
+    [
+      "log softmax",
+      0.5139921307563782
+    ],
+    [
+      "semi supervised",
+      0.4724040627479553
+    ],
+    [
+      "deep neural networks",
+      0.4631612002849579
+    ]
+  ],
+  "68": [
+    [
+      "bayesian optimisation",
+      0.6311095356941223
+    ],
+    [
+      "gaussian process surrogate",
+      0.4874691069126129
+    ],
+    [
+      "batch bayesian",
+      0.41922304034233093
+    ],
+    [
+      "process surrogate",
+      0.3993545472621918
+    ],
+    [
+      "black box functions",
+      0.3926120400428772
+    ],
+    [
+      "optimisation",
+      0.3907991945743561
+    ],
+    [
+      "objective functions",
+      0.3687843978404999
+    ],
+    [
+      "bayesian methods",
+      0.36640435457229614
+    ],
+    [
+      "bandit",
+      0.3287979066371918
+    ],
+    [
+      "bayesian bo",
+      0.3264009356498718
+    ]
+  ],
+  "69": [
+    [
+      "speech synthesis",
+      0.6040793061256409
+    ],
+    [
+      "based speech enhancement",
+      0.5896686315536499
+    ],
+    [
+      "parametric speech synthesis",
+      0.5884067416191101
+    ],
+    [
+      "speech enhancement",
+      0.5882179737091064
+    ],
+    [
+      "synthesized speech",
+      0.5867568850517273
+    ],
+    [
+      "based speech synthesis",
+      0.585342526435852
+    ],
+    [
+      "synthetic speech",
+      0.5654556751251221
+    ],
+    [
+      "distant speech recognition",
+      0.5632327795028687
+    ],
+    [
+      "speech parameters",
+      0.5225093364715576
+    ],
+    [
+      "voice conversion",
+      0.5207230448722839
+    ]
+  ],
+  "70": [
+    [
+      "asynchronous sgd",
+      0.6574822664260864
+    ],
+    [
+      "stochastic gradient descent",
+      0.6296725869178772
+    ],
+    [
+      "gradient descent sgd",
+      0.6193268299102783
+    ],
+    [
+      "synchronous sgd",
+      0.5885089635848999
+    ],
+    [
+      "distributed deep",
+      0.5840597748756409
+    ],
+    [
+      "parallelizing stochastic",
+      0.5696030855178833
+    ],
+    [
+      "parallel sgd",
+      0.5585610866546631
+    ],
+    [
+      "asynchronous proximal stochastic",
+      0.5155677795410156
+    ],
+    [
+      "asynchronous stochastic",
+      0.5137614607810974
+    ],
+    [
+      "gradient descent",
+      0.500789225101471
+    ]
+  ],
+  "71": [
+    [
+      "learns",
+      0.5178275108337402
+    ],
+    [
+      "denoising autoencoders",
+      0.4230210781097412
+    ],
+    [
+      "denoising auto encoders",
+      0.4103011190891266
+    ],
+    [
+      "autoencoders",
+      0.40928977727890015
+    ],
+    [
+      "online courses",
+      0.4082845449447632
+    ],
+    [
+      "course sequence",
+      0.4027390778064728
+    ],
+    [
+      "courses",
+      0.4023810625076294
+    ],
+    [
+      "supervised",
+      0.399883896112442
+    ],
+    [
+      "stacked denoising",
+      0.39757561683654785
+    ],
+    [
+      "online courses moocs",
+      0.39527708292007446
+    ]
+  ],
+  "72": [
+    [
+      "graph signal processing",
+      0.7365485429763794
+    ],
+    [
+      "graph signals",
+      0.7157842516899109
+    ],
+    [
+      "signal processing graphs",
+      0.7016691565513611
+    ],
+    [
+      "signals graphs",
+      0.6697338819503784
+    ],
+    [
+      "graph signal",
+      0.6620306372642517
+    ],
+    [
+      "graph kernels",
+      0.6532691121101379
+    ],
+    [
+      "graph kernel",
+      0.6358388066291809
+    ],
+    [
+      "kernels graphs",
+      0.5760710835456848
+    ],
+    [
+      "graph fourier",
+      0.5542283654212952
+    ],
+    [
+      "processing graphs",
+      0.5267779231071472
+    ]
+  ],
+  "73": [
+    [
+      "traffic forecasting",
+      0.6830703020095825
+    ],
+    [
+      "traffic prediction",
+      0.6768574714660645
+    ],
+    [
+      "traffic",
+      0.5175477862358093
+    ],
+    [
+      "mobile traffic",
+      0.5056138038635254
+    ],
+    [
+      "wide traffic",
+      0.4675242006778717
+    ],
+    [
+      "gps trajectories",
+      0.3898506462574005
+    ],
+    [
+      "transportation",
+      0.3796214163303375
+    ],
+    [
+      "trajectories",
+      0.35183048248291016
+    ],
+    [
+      "forecasting",
+      0.3500073552131653
+    ],
+    [
+      "prediction",
+      0.34732773900032043
+    ]
+  ],
+  "74": [
+    [
+      "genetic programming",
+      0.48213207721710205
+    ],
+    [
+      "stochastic configuration networks",
+      0.40542733669281006
+    ],
+    [
+      "inductive constraint programming",
+      0.39458832144737244
+    ],
+    [
+      "stochastic computation graphs",
+      0.3851366341114044
+    ],
+    [
+      "hyperparameters",
+      0.3836895823478699
+    ],
+    [
+      "grid search",
+      0.3824903666973114
+    ],
+    [
+      "neural networks",
+      0.3736221492290497
+    ],
+    [
+      "algorithms",
+      0.36396369338035583
+    ],
+    [
+      "hyperparameter",
+      0.3533499240875244
+    ],
+    [
+      "analytic pipelines",
+      0.3336092531681061
+    ]
+  ],
+  "75": [
+    [
+      "nonnegative matrix factorization",
+      0.8111711740493774
+    ],
+    [
+      "matrix factorization nonnegative",
+      0.795017421245575
+    ],
+    [
+      "factorization nonnegative matrix",
+      0.7748062610626221
+    ],
+    [
+      "negative matrix factorization",
+      0.6860254406929016
+    ],
+    [
+      "matrix factorization nmf",
+      0.665517270565033
+    ],
+    [
+      "factorization nonnegative",
+      0.6434975862503052
+    ],
+    [
+      "nonnegative matrix",
+      0.617216169834137
+    ],
+    [
+      "matrix factorization",
+      0.6167418956756592
+    ],
+    [
+      "symmetric nonnegative matrix",
+      0.5436308979988098
+    ],
+    [
+      "factorization nmf",
+      0.5432496070861816
+    ]
+  ],
+  "76": [
+    [
+      "stochastic bandit",
+      0.7686102390289307
+    ],
+    [
+      "bandit variation",
+      0.7308922410011292
+    ],
+    [
+      "linear bandit",
+      0.7105509042739868
+    ],
+    [
+      "dueling bandit variation",
+      0.7032495737075806
+    ],
+    [
+      "optimal regret",
+      0.6145809292793274
+    ],
+    [
+      "bandit setting",
+      0.5997986793518066
+    ],
+    [
+      "dueling bandit",
+      0.5952989459037781
+    ],
+    [
+      "regret bounds",
+      0.5919811129570007
+    ],
+    [
+      "multi armed bandit",
+      0.5865498781204224
+    ],
+    [
+      "dueling bandits",
+      0.5769442319869995
+    ]
+  ],
+  "77": [
+    [
+      "machine pipelines",
+      0.4569620192050934
+    ],
+    [
+      "tree based pipeline",
+      0.4567579925060272
+    ],
+    [
+      "machine pipeline",
+      0.44708558917045593
+    ],
+    [
+      "pipelines",
+      0.43540310859680176
+    ],
+    [
+      "based pipeline tool",
+      0.4222618341445923
+    ],
+    [
+      "pipeline tool",
+      0.42197901010513306
+    ],
+    [
+      "pipeline",
+      0.4146842956542969
+    ],
+    [
+      "based pipeline",
+      0.40046426653862
+    ],
+    [
+      "automated",
+      0.380500853061676
+    ],
+    [
+      "ai",
+      0.3709234595298767
+    ]
+  ],
+  "78": [
+    [
+      "principal component analysis",
+      0.6481021642684937
+    ],
+    [
+      "component analysis pca",
+      0.63263338804245
+    ],
+    [
+      "component analysis ica",
+      0.6051867008209229
+    ],
+    [
+      "independent component analysis",
+      0.6040712594985962
+    ],
+    [
+      "analysis pca",
+      0.5484934449195862
+    ],
+    [
+      "multilinear pca",
+      0.5390611886978149
+    ],
+    [
+      "based pca",
+      0.5378908514976501
+    ],
+    [
+      "pca",
+      0.523658812046051
+    ],
+    [
+      "component analysis",
+      0.5080468058586121
+    ],
+    [
+      "principal component",
+      0.4572197496891022
+    ]
+  ],
+  "79": [
+    [
+      "quantum classifiers",
+      0.7436485886573792
+    ],
+    [
+      "supervised quantum",
+      0.6973386406898499
+    ],
+    [
+      "quantum sample complexity",
+      0.6557114124298096
+    ],
+    [
+      "quantum information science",
+      0.6345865726470947
+    ],
+    [
+      "quantum algorithms",
+      0.6326020956039429
+    ],
+    [
+      "quantum information",
+      0.6258745193481445
+    ],
+    [
+      "quantum measurements",
+      0.5674046874046326
+    ],
+    [
+      "quantum machine",
+      0.5619362592697144
+    ],
+    [
+      "quantum entropy",
+      0.5609546303749084
+    ],
+    [
+      "quantum sample",
+      0.5590773820877075
+    ]
+  ],
+  "80": [
+    [
+      "submodular minimization",
+      0.7250280380249023
+    ],
+    [
+      "submodular maximization",
+      0.6881247758865356
+    ],
+    [
+      "distributed submodular maximization",
+      0.6632111072540283
+    ],
+    [
+      "decomposable submodular functions",
+      0.6558645963668823
+    ],
+    [
+      "minimizing submodular",
+      0.6546579599380493
+    ],
+    [
+      "monotone submodular functions",
+      0.6386266350746155
+    ],
+    [
+      "submodular functions",
+      0.6344782710075378
+    ],
+    [
+      "constrained submodular",
+      0.5782982707023621
+    ],
+    [
+      "monotone submodular",
+      0.5656411647796631
+    ],
+    [
+      "dierence submodular functions",
+      0.5572967529296875
+    ]
+  ],
+  "81": [
+    [
+      "question answering",
+      0.6303399205207825
+    ],
+    [
+      "community question answering",
+      0.5380151867866516
+    ],
+    [
+      "question answering qa",
+      0.5054926872253418
+    ],
+    [
+      "memory networks",
+      0.4832218885421753
+    ],
+    [
+      "machine comprehension",
+      0.4695415794849396
+    ],
+    [
+      "text comprehension",
+      0.42317330837249756
+    ],
+    [
+      "neural",
+      0.40860819816589355
+    ],
+    [
+      "answer selection",
+      0.40645530819892883
+    ],
+    [
+      "natural language",
+      0.3992640972137451
+    ],
+    [
+      "answering",
+      0.3969956934452057
+    ]
+  ],
+  "82": [
+    [
+      "video sequences",
+      0.5189081430435181
+    ],
+    [
+      "video sequence",
+      0.5021491646766663
+    ],
+    [
+      "action recognition",
+      0.4835227429866791
+    ],
+    [
+      "videos",
+      0.4594883918762207
+    ],
+    [
+      "video recognition",
+      0.45232072472572327
+    ],
+    [
+      "human action recognition",
+      0.4477946162223816
+    ],
+    [
+      "recurrent neural networks",
+      0.4381905198097229
+    ],
+    [
+      "recurrent neural",
+      0.4302578866481781
+    ],
+    [
+      "video frames",
+      0.4047524631023407
+    ],
+    [
+      "frames video",
+      0.4038425087928772
+    ]
+  ],
+  "83": [
+    [
+      "small cell networks",
+      0.4458819627761841
+    ],
+    [
+      "power allocation",
+      0.4269736409187317
+    ],
+    [
+      "energy harvesting",
+      0.42364734411239624
+    ],
+    [
+      "cell networks",
+      0.39926064014434814
+    ],
+    [
+      "resource allocation",
+      0.3703305721282959
+    ],
+    [
+      "delay optimal",
+      0.3592362701892853
+    ],
+    [
+      "cellular",
+      0.33187276124954224
+    ],
+    [
+      "energy efficient",
+      0.32720085978507996
+    ],
+    [
+      "energy",
+      0.31246253848075867
+    ],
+    [
+      "5g",
+      0.30803629755973816
+    ]
+  ],
+  "84": [
+    [
+      "topic modeling",
+      0.7298138737678528
+    ],
+    [
+      "topic models",
+      0.7224197387695312
+    ],
+    [
+      "latent dirichlet allocation",
+      0.6969417333602905
+    ],
+    [
+      "topic distributions",
+      0.6657125949859619
+    ],
+    [
+      "latent topics",
+      0.6103982925415039
+    ],
+    [
+      "topics document",
+      0.5461916923522949
+    ],
+    [
+      "topics",
+      0.5398696064949036
+    ],
+    [
+      "latent dirichlet",
+      0.5355443358421326
+    ],
+    [
+      "latent topic",
+      0.5298102498054504
+    ],
+    [
+      "dirichlet allocation",
+      0.5140067338943481
+    ]
+  ],
+  "85": [
+    [
+      "sparse subspace clustering",
+      0.8129246830940247
+    ],
+    [
+      "subspace clustering methods",
+      0.7597102522850037
+    ],
+    [
+      "subspace clustering algorithms",
+      0.7499327659606934
+    ],
+    [
+      "clustering subspace clustering",
+      0.7442900538444519
+    ],
+    [
+      "subspace clustering",
+      0.7386282682418823
+    ],
+    [
+      "robust subspace clustering",
+      0.7224957942962646
+    ],
+    [
+      "clustering subspace",
+      0.7215189933776855
+    ],
+    [
+      "subspace clustering subspace",
+      0.7128855586051941
+    ],
+    [
+      "clustering sparse",
+      0.6816773414611816
+    ],
+    [
+      "sparse subspace",
+      0.6510317325592041
+    ]
+  ],
+  "86": [
+    [
+      "dialogue systems",
+      0.6704040765762329
+    ],
+    [
+      "dialogue response generation",
+      0.6679235100746155
+    ],
+    [
+      "spoken dialogue systems",
+      0.6591667532920837
+    ],
+    [
+      "personalized dialogue",
+      0.6361590027809143
+    ],
+    [
+      "neural dialogue",
+      0.6324006915092468
+    ],
+    [
+      "dialog systems",
+      0.6027876734733582
+    ],
+    [
+      "dialogue agents",
+      0.5883760452270508
+    ],
+    [
+      "dialogue response",
+      0.584533154964447
+    ],
+    [
+      "dialog state tracking",
+      0.5644749402999878
+    ],
+    [
+      "spoken dialogue",
+      0.55454421043396
+    ]
+  ],
+  "87": [
+    [
+      "concept drift",
+      0.7494146227836609
+    ],
+    [
+      "concept drifts",
+      0.744845986366272
+    ],
+    [
+      "drift detection",
+      0.5712671279907227
+    ],
+    [
+      "drift",
+      0.5112478137016296
+    ],
+    [
+      "classifier",
+      0.4795584976673126
+    ],
+    [
+      "classifiers",
+      0.4676552712917328
+    ],
+    [
+      "drifts",
+      0.464881032705307
+    ],
+    [
+      "ensemble",
+      0.3809736371040344
+    ],
+    [
+      "stream mining",
+      0.3696683347225189
+    ],
+    [
+      "emerging new classes",
+      0.3660699129104614
+    ]
+  ],
+  "88": [
+    [
+      "hidden markov models",
+      0.6498950719833374
+    ],
+    [
+      "inference hidden markov",
+      0.6323555707931519
+    ],
+    [
+      "bayesian nonparametric",
+      0.5763036608695984
+    ],
+    [
+      "hidden markov",
+      0.5730435848236084
+    ],
+    [
+      "models hmms",
+      0.5655325055122375
+    ],
+    [
+      "hidden markov hmm",
+      0.5494925379753113
+    ],
+    [
+      "markov models",
+      0.5452008843421936
+    ],
+    [
+      "variational inference",
+      0.49688318371772766
+    ],
+    [
+      "markov hmm",
+      0.48453444242477417
+    ],
+    [
+      "bayesian additive",
+      0.4405859112739563
+    ]
+  ],
+  "89": [
+    [
+      "stock prediction",
+      0.6853012442588806
+    ],
+    [
+      "predict stock",
+      0.6776544451713562
+    ],
+    [
+      "market prediction",
+      0.620736837387085
+    ],
+    [
+      "stock trading",
+      0.5447906851768494
+    ],
+    [
+      "stock market",
+      0.5424326062202454
+    ],
+    [
+      "stock prices",
+      0.5292256474494934
+    ],
+    [
+      "forecasting",
+      0.5124871730804443
+    ],
+    [
+      "stock price",
+      0.4940466284751892
+    ],
+    [
+      "stocks",
+      0.4701383709907532
+    ],
+    [
+      "predicting",
+      0.46433690190315247
+    ]
+  ],
+  "90": [
+    [
+      "deep generative models",
+      0.6324896216392517
+    ],
+    [
+      "generative stochastic networks",
+      0.6272643804550171
+    ],
+    [
+      "learned latent distribution",
+      0.6254866123199463
+    ],
+    [
+      "deep generative",
+      0.6104303598403931
+    ],
+    [
+      "generative autoencoders",
+      0.607270359992981
+    ],
+    [
+      "variational autoencoders",
+      0.605384886264801
+    ],
+    [
+      "generative models",
+      0.6048553586006165
+    ],
+    [
+      "generative stochastic",
+      0.6040512919425964
+    ],
+    [
+      "autoencoders variational",
+      0.5992797017097473
+    ],
+    [
+      "inference deep",
+      0.5911877751350403
+    ]
+  ],
+  "91": [
+    [
+      "influence maximization",
+      0.6414065957069397
+    ],
+    [
+      "influence maximization task",
+      0.6128577589988708
+    ],
+    [
+      "influence probabilities",
+      0.550123929977417
+    ],
+    [
+      "social networks",
+      0.521248459815979
+    ],
+    [
+      "influence spread",
+      0.5018451809883118
+    ],
+    [
+      "information diffusion",
+      0.5011297464370728
+    ],
+    [
+      "link prediction",
+      0.45850858092308044
+    ],
+    [
+      "information cascades",
+      0.457377552986145
+    ],
+    [
+      "networks dynamic",
+      0.4267358183860779
+    ],
+    [
+      "dynamic networks",
+      0.3998512625694275
+    ]
+  ],
+  "92": [
+    [
+      "gaussian processes gp",
+      0.6134121417999268
+    ],
+    [
+      "gaussian process regression",
+      0.6078081130981445
+    ],
+    [
+      "gaussian process models",
+      0.590879499912262
+    ],
+    [
+      "gaussian process gp",
+      0.5729854702949524
+    ],
+    [
+      "gaussian processes gps",
+      0.5610554814338684
+    ],
+    [
+      "scalable gaussian",
+      0.5356379747390747
+    ],
+    [
+      "sparse gaussian",
+      0.5304805040359497
+    ],
+    [
+      "gaussian processes",
+      0.5288152694702148
+    ],
+    [
+      "gaussian process",
+      0.46964114904403687
+    ],
+    [
+      "sparse gp",
+      0.4654074013233185
+    ]
+  ],
+  "93": [
+    [
+      "regularized least squares",
+      0.6400652527809143
+    ],
+    [
+      "kernel ridge regression",
+      0.6224134564399719
+    ],
+    [
+      "regularized least",
+      0.5504205226898193
+    ],
+    [
+      "regularization",
+      0.5349588990211487
+    ],
+    [
+      "kernel methods",
+      0.49577388167381287
+    ],
+    [
+      "gradient descent",
+      0.4925554394721985
+    ],
+    [
+      "ridge regression",
+      0.49032652378082275
+    ],
+    [
+      "kernel ridge",
+      0.4884445071220398
+    ],
+    [
+      "lasso",
+      0.47527876496315
+    ],
+    [
+      "regularized",
+      0.46041300892829895
+    ]
+  ],
+  "94": [
+    [
+      "knowledge tracing",
+      0.5000391006469727
+    ],
+    [
+      "knowledge base",
+      0.4974958896636963
+    ],
+    [
+      "information retrieval",
+      0.43734779953956604
+    ],
+    [
+      "retrieval systems",
+      0.42938393354415894
+    ],
+    [
+      "concept based queries",
+      0.42773887515068054
+    ],
+    [
+      "knowledge",
+      0.41507312655448914
+    ],
+    [
+      "topic modelling",
+      0.4118742346763611
+    ],
+    [
+      "knowledge concepts",
+      0.4079580008983612
+    ],
+    [
+      "learner",
+      0.3981766700744629
+    ],
+    [
+      "neural enquirer",
+      0.3880777060985565
+    ]
+  ],
+  "95": [
+    [
+      "transferable adversarial examples",
+      0.7492504119873047
+    ],
+    [
+      "adversarial samples",
+      0.737999677658081
+    ],
+    [
+      "transferable adversarial",
+      0.7376846671104431
+    ],
+    [
+      "adversarial sample",
+      0.7276076078414917
+    ],
+    [
+      "adversarial examples inputs",
+      0.7245102524757385
+    ],
+    [
+      "vulnerable adversarial examples",
+      0.7232406139373779
+    ],
+    [
+      "adversarial examples",
+      0.7202003002166748
+    ],
+    [
+      "vulnerable adversarial",
+      0.7071408629417419
+    ],
+    [
+      "targeted adversarial examples",
+      0.7023798823356628
+    ],
+    [
+      "generating adversarial",
+      0.6854730248451233
+    ]
+  ],
+  "96": [
+    [
+      "word embedding",
+      0.6728355288505554
+    ],
+    [
+      "word embeddings",
+      0.6726775765419006
+    ],
+    [
+      "embeddings word",
+      0.6191701292991638
+    ],
+    [
+      "distributed word representations",
+      0.6190373301506042
+    ],
+    [
+      "word representations",
+      0.6188847422599792
+    ],
+    [
+      "predictive text embedding",
+      0.5296478271484375
+    ],
+    [
+      "word similarity",
+      0.5202744007110596
+    ],
+    [
+      "word2vec",
+      0.4852459132671356
+    ],
+    [
+      "sentence embedding",
+      0.48232752084732056
+    ],
+    [
+      "text embedding",
+      0.48088520765304565
+    ]
+  ],
+  "97": [
+    [
+      "drug discovery",
+      0.5129450559616089
+    ],
+    [
+      "protein ligand",
+      0.4740418493747711
+    ],
+    [
+      "cheminformatics",
+      0.46447914838790894
+    ],
+    [
+      "molecular",
+      0.43867793679237366
+    ],
+    [
+      "ligand",
+      0.4307270050048828
+    ],
+    [
+      "drug design",
+      0.42579349875450134
+    ],
+    [
+      "molecule",
+      0.4222445785999298
+    ],
+    [
+      "toxicity prediction",
+      0.40886619687080383
+    ],
+    [
+      "molecules",
+      0.3800504505634308
+    ],
+    [
+      "binding affinity",
+      0.3624550402164459
+    ]
+  ],
+  "98": [
+    [
+      "multitask representation",
+      0.5575947761535645
+    ],
+    [
+      "state art multitask",
+      0.5314363241195679
+    ],
+    [
+      "multitask methods",
+      0.5113775730133057
+    ],
+    [
+      "multi task mtl",
+      0.5079012513160706
+    ],
+    [
+      "multitask feature",
+      0.5015468597412109
+    ],
+    [
+      "multitask",
+      0.4934227466583252
+    ],
+    [
+      "multi task",
+      0.48148584365844727
+    ],
+    [
+      "task mtl",
+      0.438615620136261
+    ],
+    [
+      "task feature",
+      0.4373249113559723
+    ],
+    [
+      "art multitask methods",
+      0.424920916557312
+    ]
+  ],
+  "99": [
+    [
+      "deep activity recognition",
+      0.6301093697547913
+    ],
+    [
+      "activity recognition models",
+      0.6214553713798523
+    ],
+    [
+      "activity recognition",
+      0.6087263226509094
+    ],
+    [
+      "human activity recognition",
+      0.5995814800262451
+    ],
+    [
+      "activity recognition har",
+      0.5660231709480286
+    ],
+    [
+      "physical activity",
+      0.4651793837547302
+    ],
+    [
+      "wearable sensors",
+      0.41591519117355347
+    ],
+    [
+      "human activities",
+      0.39882564544677734
+    ],
+    [
+      "wearable devices",
+      0.39268460869789124
+    ],
+    [
+      "human activity",
+      0.37709757685661316
+    ]
+  ],
+  "100": [
+    [
+      "autonomous driving",
+      0.5519106984138489
+    ],
+    [
+      "deep reinforcement",
+      0.5075758099555969
+    ],
+    [
+      "self driving",
+      0.5056852102279663
+    ],
+    [
+      "autonomous",
+      0.4457298815250397
+    ],
+    [
+      "driving",
+      0.4204654097557068
+    ],
+    [
+      "road course",
+      0.40987610816955566
+    ],
+    [
+      "vehicles",
+      0.4007849097251892
+    ],
+    [
+      "driver behaviors",
+      0.3998681902885437
+    ],
+    [
+      "racing",
+      0.3970640301704407
+    ],
+    [
+      "learns",
+      0.3929867744445801
+    ]
+  ],
+  "101": [
+    [
+      "alzheimer disease ad",
+      0.45242375135421753
+    ],
+    [
+      "alzheimer disease",
+      0.4248507022857666
+    ],
+    [
+      "3d convolutional neural",
+      0.4190567135810852
+    ],
+    [
+      "brain predicted age",
+      0.412302166223526
+    ],
+    [
+      "3d cnn",
+      0.4108334183692932
+    ],
+    [
+      "alzheimer",
+      0.40808314085006714
+    ],
+    [
+      "convolutional neural",
+      0.3679015338420868
+    ],
+    [
+      "brain predicted",
+      0.3623782992362976
+    ],
+    [
+      "cnn",
+      0.345283567905426
+    ],
+    [
+      "predicted age",
+      0.3321447968482971
+    ]
+  ],
+  "102": [
+    [
+      "feature selection algorithms",
+      0.6840247511863708
+    ],
+    [
+      "feature subset selection",
+      0.6766325831413269
+    ],
+    [
+      "feature selection methods",
+      0.6542389988899231
+    ],
+    [
+      "based feature selection",
+      0.6539539098739624
+    ],
+    [
+      "feature selection approaches",
+      0.6472132802009583
+    ],
+    [
+      "feature selection",
+      0.6464453339576721
+    ],
+    [
+      "theoretic feature selection",
+      0.6460269689559937
+    ],
+    [
+      "selection feature selection",
+      0.6414580941200256
+    ],
+    [
+      "feature selection based",
+      0.6355642676353455
+    ],
+    [
+      "feature selection feature",
+      0.6349868178367615
+    ]
+  ],
+  "103": [
+    [
+      "explaining predictions",
+      0.5644487142562866
+    ],
+    [
+      "interpretability machine",
+      0.5070772767066956
+    ],
+    [
+      "interpretable machine",
+      0.4706331789493561
+    ],
+    [
+      "interpretability",
+      0.4501713514328003
+    ],
+    [
+      "explanations",
+      0.42678746581077576
+    ],
+    [
+      "supervised",
+      0.4221060574054718
+    ],
+    [
+      "visual analytics",
+      0.4150508642196655
+    ],
+    [
+      "predictive",
+      0.4053524136543274
+    ],
+    [
+      "agnostic explanations",
+      0.4027983546257019
+    ],
+    [
+      "interpretable",
+      0.3969879448413849
+    ]
+  ],
+  "104": [
+    [
+      "recurrent neural networks",
+      0.7011937499046326
+    ],
+    [
+      "networks recurrent neural",
+      0.6972635388374329
+    ],
+    [
+      "recurrent networks",
+      0.6934173703193665
+    ],
+    [
+      "networks recurrent",
+      0.6869009137153625
+    ],
+    [
+      "term memory lstm",
+      0.6795259118080139
+    ],
+    [
+      "short term memory",
+      0.6566159129142761
+    ],
+    [
+      "memory lstm",
+      0.6494271755218506
+    ],
+    [
+      "lstm architecture",
+      0.6451539397239685
+    ],
+    [
+      "lstm networks",
+      0.6450167298316956
+    ],
+    [
+      "lstm",
+      0.6435981392860413
+    ]
+  ],
+  "105": [
+    [
+      "process mining",
+      0.560445249080658
+    ],
+    [
+      "process discovery",
+      0.5066613554954529
+    ],
+    [
+      "fraud detection",
+      0.4941563010215759
+    ],
+    [
+      "mining techniques",
+      0.4776724576950073
+    ],
+    [
+      "card fraud detection",
+      0.44954031705856323
+    ],
+    [
+      "event logs",
+      0.38281503319740295
+    ],
+    [
+      "logs",
+      0.35939648747444153
+    ],
+    [
+      "credit card fraud",
+      0.357605516910553
+    ],
+    [
+      "process models",
+      0.3501521646976471
+    ],
+    [
+      "churn prediction",
+      0.3496231436729431
+    ]
+  ],
+  "106": [
+    [
+      "clusterings",
+      0.6409746408462524
+    ],
+    [
+      "reduction means clustering",
+      0.6017451882362366
+    ],
+    [
+      "clustering",
+      0.5963504314422607
+    ],
+    [
+      "clustering algorithms",
+      0.5935333967208862
+    ],
+    [
+      "clustering objects",
+      0.5891643762588501
+    ],
+    [
+      "clustering semi supervised",
+      0.5805403590202332
+    ],
+    [
+      "agglomerative clustering",
+      0.575141191482544
+    ],
+    [
+      "means clustering",
+      0.5742167830467224
+    ],
+    [
+      "good clustering",
+      0.5694201588630676
+    ],
+    [
+      "clustering models",
+      0.5685315132141113
+    ]
+  ],
+  "107": [
+    [
+      "sparse neural",
+      0.5356016755104065
+    ],
+    [
+      "pruning",
+      0.4308965802192688
+    ],
+    [
+      "sparse",
+      0.42169228196144104
+    ],
+    [
+      "convolutional neural networks",
+      0.42168697714805603
+    ],
+    [
+      "deep neural networks",
+      0.42137327790260315
+    ],
+    [
+      "deep neural",
+      0.4209800958633423
+    ],
+    [
+      "cnns",
+      0.405965119600296
+    ],
+    [
+      "convolutional neural",
+      0.3934735953807831
+    ],
+    [
+      "compression recurrent",
+      0.3733742833137512
+    ],
+    [
+      "structured sparsity",
+      0.360802561044693
+    ]
+  ],
+  "108": [
+    [
+      "stochastic gradient descent",
+      0.7034556269645691
+    ],
+    [
+      "gradient descent sgd",
+      0.6857777833938599
+    ],
+    [
+      "stochastic gradient algorithms",
+      0.6447429060935974
+    ],
+    [
+      "stochastic gradient methods",
+      0.6234331130981445
+    ],
+    [
+      "stochastic gradient",
+      0.613929271697998
+    ],
+    [
+      "gradient descent",
+      0.5938999056816101
+    ],
+    [
+      "natural gradient descent",
+      0.5917761325836182
+    ],
+    [
+      "gradient descents",
+      0.5821594595909119
+    ],
+    [
+      "descent sgd",
+      0.5326962471008301
+    ],
+    [
+      "deep neural",
+      0.47723662853240967
+    ]
+  ],
+  "109": [
+    [
+      "object tracking",
+      0.6532983779907227
+    ],
+    [
+      "visual tracking",
+      0.6278338432312012
+    ],
+    [
+      "tracking",
+      0.5498180389404297
+    ],
+    [
+      "tracker",
+      0.470890074968338
+    ],
+    [
+      "trackers",
+      0.44929519295692444
+    ],
+    [
+      "silhouette tracking",
+      0.43965959548950195
+    ],
+    [
+      "track",
+      0.42702606320381165
+    ],
+    [
+      "cnn",
+      0.42356348037719727
+    ],
+    [
+      "videos",
+      0.3883785009384155
+    ],
+    [
+      "tracks",
+      0.3668937683105469
+    ]
+  ],
+  "110": [
+    [
+      "neural machine translation",
+      0.7153884768486023
+    ],
+    [
+      "machine translation neural",
+      0.7133875489234924
+    ],
+    [
+      "translation neural machine",
+      0.7115864753723145
+    ],
+    [
+      "translation neural",
+      0.6675536632537842
+    ],
+    [
+      "machine translation systems",
+      0.6267024278640747
+    ],
+    [
+      "translation models",
+      0.6141799688339233
+    ],
+    [
+      "machine translation",
+      0.6101405024528503
+    ],
+    [
+      "translation systems",
+      0.5695783495903015
+    ],
+    [
+      "statistical machine translation",
+      0.5598779916763306
+    ],
+    [
+      "machine translation nmt",
+      0.5393783450126648
+    ]
+  ],
+  "111": [
+    [
+      "deep reinforcement",
+      0.5055344700813293
+    ],
+    [
+      "move prediction",
+      0.47493690252304077
+    ],
+    [
+      "carlo tree search",
+      0.44377145171165466
+    ],
+    [
+      "games",
+      0.4350890815258026
+    ],
+    [
+      "monte carlo tree",
+      0.41764339804649353
+    ],
+    [
+      "chess",
+      0.4081308841705322
+    ],
+    [
+      "game go",
+      0.3964470326900482
+    ],
+    [
+      "agent reinforcement",
+      0.3901761472225189
+    ],
+    [
+      "agents learn",
+      0.3844681680202484
+    ],
+    [
+      "reinforcement",
+      0.3770689070224762
+    ]
+  ],
+  "112": [
+    [
+      "channel estimation",
+      0.5505469441413879
+    ],
+    [
+      "radio modulation recognition",
+      0.5452030897140503
+    ],
+    [
+      "channel equalization",
+      0.52907395362854
+    ],
+    [
+      "modulation recognition",
+      0.4729977250099182
+    ],
+    [
+      "multipath channel",
+      0.4495278596878052
+    ],
+    [
+      "radio modulation",
+      0.43821120262145996
+    ],
+    [
+      "cognitive radio",
+      0.41355687379837036
+    ],
+    [
+      "automatic modulation",
+      0.39263400435447693
+    ],
+    [
+      "nonlinear channel",
+      0.39136430621147156
+    ],
+    [
+      "acoustic channels",
+      0.3768019676208496
+    ]
+  ],
+  "113": [
+    [
+      "audio event recognition",
+      0.6869326233863831
+    ],
+    [
+      "audio event detection",
+      0.6483363509178162
+    ],
+    [
+      "sound event detection",
+      0.6280025243759155
+    ],
+    [
+      "audio events",
+      0.6111593842506409
+    ],
+    [
+      "audio event",
+      0.58069908618927
+    ],
+    [
+      "sound events",
+      0.5460662841796875
+    ],
+    [
+      "audio scene",
+      0.5293084383010864
+    ],
+    [
+      "polyphonic sound event",
+      0.5268162488937378
+    ],
+    [
+      "sound event",
+      0.5258204936981201
+    ],
+    [
+      "acoustic scenes",
+      0.5117441415786743
+    ]
+  ],
+  "114": [
+    [
+      "spiking deep networks",
+      0.7656274437904358
+    ],
+    [
+      "spiking neural networks",
+      0.7196972966194153
+    ],
+    [
+      "spiking networks",
+      0.7071083188056946
+    ],
+    [
+      "spiking neural",
+      0.6852185726165771
+    ],
+    [
+      "spiking deep",
+      0.6845768094062805
+    ],
+    [
+      "neuromorphic hardware",
+      0.5773729681968689
+    ],
+    [
+      "deep neural",
+      0.5715144872665405
+    ],
+    [
+      "neuron",
+      0.5702073574066162
+    ],
+    [
+      "neurons",
+      0.5437726378440857
+    ],
+    [
+      "spiking",
+      0.5410264134407043
+    ]
+  ],
+  "115": [
+    [
+      "remote sensing scene",
+      0.5526679754257202
+    ],
+    [
+      "remote sensing",
+      0.5254865288734436
+    ],
+    [
+      "sensing scene",
+      0.5008699297904968
+    ],
+    [
+      "satellite image",
+      0.4367470145225525
+    ],
+    [
+      "images",
+      0.4138650894165039
+    ],
+    [
+      "crop",
+      0.3904336094856262
+    ],
+    [
+      "satellite image sequences",
+      0.39030367136001587
+    ],
+    [
+      "image sequences",
+      0.3902885615825653
+    ],
+    [
+      "hyperspectral images",
+      0.3802414834499359
+    ],
+    [
+      "image compression",
+      0.37741726636886597
+    ]
+  ],
+  "116": [
+    [
+      "classifiers",
+      0.5445748567581177
+    ],
+    [
+      "classifier",
+      0.5156582593917847
+    ],
+    [
+      "decision trees",
+      0.5130290985107422
+    ],
+    [
+      "pattern mining",
+      0.492001473903656
+    ],
+    [
+      "knowledge representation",
+      0.4764053523540497
+    ],
+    [
+      "decision tree",
+      0.4563337564468384
+    ],
+    [
+      "decision lists",
+      0.4300602972507477
+    ],
+    [
+      "sequential pattern mining",
+      0.4038533568382263
+    ],
+    [
+      "softmax",
+      0.4024929404258728
+    ],
+    [
+      "feature importance",
+      0.39612793922424316
+    ]
+  ],
+  "117": [
+    [
+      "contextual bandits",
+      0.7386524081230164
+    ],
+    [
+      "contextual bandit",
+      0.7286902666091919
+    ],
+    [
+      "bandit feedback",
+      0.6310197710990906
+    ],
+    [
+      "clustering bandits",
+      0.5974291563034058
+    ],
+    [
+      "bandits latent",
+      0.5900439620018005
+    ],
+    [
+      "logged bandit feedback",
+      0.5543047189712524
+    ],
+    [
+      "bandits",
+      0.536742091178894
+    ],
+    [
+      "bandit based",
+      0.5346952080726624
+    ],
+    [
+      "bandit",
+      0.5219863057136536
+    ],
+    [
+      "multi armed bandit",
+      0.5137428641319275
+    ]
+  ],
+  "118": [
+    [
+      "multi view clustering",
+      0.7593622207641602
+    ],
+    [
+      "view clustering",
+      0.6558927893638611
+    ],
+    [
+      "large multi view",
+      0.5832171440124512
+    ],
+    [
+      "view constraint propagation",
+      0.5647779107093811
+    ],
+    [
+      "multi view feature",
+      0.5480190515518188
+    ],
+    [
+      "multi view",
+      0.520201563835144
+    ],
+    [
+      "view representation",
+      0.5069872736930847
+    ],
+    [
+      "multiple views",
+      0.5000938773155212
+    ],
+    [
+      "view constraint",
+      0.49286603927612305
+    ],
+    [
+      "inter view constraint",
+      0.4861656129360199
+    ]
+  ],
+  "119": [
+    [
+      "3d objects",
+      0.49633005261421204
+    ],
+    [
+      "depth estimation",
+      0.47310876846313477
+    ],
+    [
+      "3d",
+      0.47163623571395874
+    ],
+    [
+      "3d object",
+      0.4592403471469879
+    ],
+    [
+      "depth information",
+      0.42213132977485657
+    ],
+    [
+      "image depth estimation",
+      0.40850353240966797
+    ],
+    [
+      "image depth",
+      0.399253249168396
+    ],
+    [
+      "cnns",
+      0.39354047179222107
+    ],
+    [
+      "object recognition",
+      0.38824743032455444
+    ],
+    [
+      "object pose",
+      0.38079243898391724
+    ]
+  ],
+  "120": [
+    [
+      "relation extraction",
+      0.5580628514289856
+    ],
+    [
+      "entity mentions",
+      0.48846933245658875
+    ],
+    [
+      "knowledge bases",
+      0.467379629611969
+    ],
+    [
+      "sequence labeling",
+      0.44337764382362366
+    ],
+    [
+      "entities relations",
+      0.4348558485507965
+    ],
+    [
+      "entity typing",
+      0.43405428528785706
+    ],
+    [
+      "semantic relatedness",
+      0.4291151762008667
+    ],
+    [
+      "knowledge base",
+      0.422379732131958
+    ],
+    [
+      "text corpora",
+      0.3877201974391937
+    ],
+    [
+      "entity",
+      0.3646928668022156
+    ]
+  ],
+  "121": [
+    [
+      "attention based rnn",
+      0.6586710810661316
+    ],
+    [
+      "recurrent neural networks",
+      0.6393216252326965
+    ],
+    [
+      "recurrent neural language",
+      0.6009843349456787
+    ],
+    [
+      "neural language models",
+      0.5937815308570862
+    ],
+    [
+      "networks rnns",
+      0.5812401175498962
+    ],
+    [
+      "lstm hmm",
+      0.564655065536499
+    ],
+    [
+      "neural networks rnns",
+      0.5634744763374329
+    ],
+    [
+      "recurrent neural",
+      0.5400044322013855
+    ],
+    [
+      "lstm",
+      0.5365474224090576
+    ],
+    [
+      "linear attention",
+      0.5242837071418762
+    ]
+  ],
+  "122": [
+    [
+      "electroencephalogram eeg",
+      0.6193316578865051
+    ],
+    [
+      "eeg signals",
+      0.6023368835449219
+    ],
+    [
+      "eeg recordings",
+      0.5934119820594788
+    ],
+    [
+      "seizure detection",
+      0.5858994126319885
+    ],
+    [
+      "electroencephalogram",
+      0.5756189227104187
+    ],
+    [
+      "eeg signal",
+      0.5702528953552246
+    ],
+    [
+      "based eeg",
+      0.5223646759986877
+    ],
+    [
+      "brain computer interface",
+      0.5171363353729248
+    ],
+    [
+      "eeg bursts",
+      0.4982708990573883
+    ],
+    [
+      "eeg eog",
+      0.4907171428203583
+    ]
+  ],
+  "123": [
+    [
+      "protein structure prediction",
+      0.6521995663642883
+    ],
+    [
+      "protein sequences",
+      0.5269749164581299
+    ],
+    [
+      "protein sequence",
+      0.5221316814422607
+    ],
+    [
+      "protein family",
+      0.47085806727409363
+    ],
+    [
+      "structure prediction",
+      0.47067496180534363
+    ],
+    [
+      "secondary structure prediction",
+      0.46393001079559326
+    ],
+    [
+      "proteins",
+      0.44391143321990967
+    ],
+    [
+      "protein structure",
+      0.43829020857810974
+    ],
+    [
+      "contact prediction",
+      0.4381200075149536
+    ],
+    [
+      "protein protein",
+      0.4340531826019287
+    ]
+  ],
+  "124": [
+    [
+      "stochastic games",
+      0.6718701124191284
+    ],
+    [
+      "sum stochastic games",
+      0.6574340462684631
+    ],
+    [
+      "stochastic game",
+      0.6468462347984314
+    ],
+    [
+      "sum stochastic game",
+      0.6190050840377808
+    ],
+    [
+      "nash equilibrium",
+      0.5870447158813477
+    ],
+    [
+      "nash equilibria",
+      0.5554191470146179
+    ],
+    [
+      "game theory",
+      0.5488206148147583
+    ],
+    [
+      "regret algorithms",
+      0.5300492644309998
+    ],
+    [
+      "congestion games",
+      0.5172393321990967
+    ],
+    [
+      "game theoretic",
+      0.5105924606323242
+    ]
+  ],
+  "125": [
+    [
+      "complexity clustering",
+      0.6299800276756287
+    ],
+    [
+      "query complexity clustering",
+      0.627780020236969
+    ],
+    [
+      "hierarchical clustering",
+      0.6250417232513428
+    ],
+    [
+      "clusters optimal",
+      0.6163218021392822
+    ],
+    [
+      "based hierarchical clustering",
+      0.5858447551727295
+    ],
+    [
+      "hierarchical clustering based",
+      0.5818209648132324
+    ],
+    [
+      "hard clusters optimal",
+      0.5741747617721558
+    ],
+    [
+      "clustering algorithms",
+      0.5618261098861694
+    ],
+    [
+      "clustering",
+      0.5514400601387024
+    ],
+    [
+      "cluster queries",
+      0.5509914755821228
+    ]
+  ],
+  "126": [
+    [
+      "price auctions",
+      0.6945107579231262
+    ],
+    [
+      "simple auctions",
+      0.6773989796638489
+    ],
+    [
+      "combinatorial auction",
+      0.6618191003799438
+    ],
+    [
+      "auction",
+      0.6554605960845947
+    ],
+    [
+      "price auctions reserve",
+      0.6448042988777161
+    ],
+    [
+      "second price auctions",
+      0.6331211924552917
+    ],
+    [
+      "auctions",
+      0.6176319718360901
+    ],
+    [
+      "auctions reserve",
+      0.5927915573120117
+    ],
+    [
+      "auction classes",
+      0.588142991065979
+    ],
+    [
+      "auction formats",
+      0.5730316042900085
+    ]
+  ],
+  "127": [
+    [
+      "collaborative filtering cf",
+      0.6068181395530701
+    ],
+    [
+      "hybrid recommendation systems",
+      0.5996149182319641
+    ],
+    [
+      "neural based recommendation",
+      0.588123619556427
+    ],
+    [
+      "collaborative filtering",
+      0.5773005485534668
+    ],
+    [
+      "recommendation engines",
+      0.5760436654090881
+    ],
+    [
+      "based recommendation engine",
+      0.5690111517906189
+    ],
+    [
+      "recommendation systems",
+      0.5630518794059753
+    ],
+    [
+      "recommendation algorithms",
+      0.5472992062568665
+    ],
+    [
+      "hybrid recommendation",
+      0.5444567799568176
+    ],
+    [
+      "cf based recommendation",
+      0.5399966239929199
+    ]
+  ],
+  "128": [
+    [
+      "bayesian deep",
+      0.6549146175384521
+    ],
+    [
+      "bayesian neural networks",
+      0.6457767486572266
+    ],
+    [
+      "deep gaussian processes",
+      0.5845110416412354
+    ],
+    [
+      "bayesian neural",
+      0.5802748799324036
+    ],
+    [
+      "deep gaussian",
+      0.5790923833847046
+    ],
+    [
+      "probabilistic neural networks",
+      0.5456736087799072
+    ],
+    [
+      "uncertainty deep",
+      0.5149161219596863
+    ],
+    [
+      "bayesian dropout osba",
+      0.47346633672714233
+    ],
+    [
+      "approximate bayesian",
+      0.46473613381385803
+    ],
+    [
+      "neural networks",
+      0.44765666127204895
+    ]
+  ],
+  "129": [
+    [
+      "brain decoding",
+      0.6425337195396423
+    ],
+    [
+      "multivariate brain maps",
+      0.6113439202308655
+    ],
+    [
+      "brain maps",
+      0.6029479503631592
+    ],
+    [
+      "fmri",
+      0.568119466304779
+    ],
+    [
+      "multivariate brain",
+      0.5617861151695251
+    ],
+    [
+      "brain networks",
+      0.5476905107498169
+    ],
+    [
+      "multi subject fmri",
+      0.5346810817718506
+    ],
+    [
+      "subject fmri",
+      0.5285530090332031
+    ],
+    [
+      "interpretability multivariate brain",
+      0.5255035161972046
+    ],
+    [
+      "neuroimaging",
+      0.524422824382782
+    ]
+  ],
+  "130": [
+    [
+      "tweets",
+      0.5089505314826965
+    ],
+    [
+      "tweets relevant",
+      0.45392337441444397
+    ],
+    [
+      "twitter",
+      0.4534126818180084
+    ],
+    [
+      "social media social",
+      0.4502060115337372
+    ],
+    [
+      "social media",
+      0.43405455350875854
+    ],
+    [
+      "media social media",
+      0.42043691873550415
+    ],
+    [
+      "sentiment",
+      0.4198088049888611
+    ],
+    [
+      "media social",
+      0.4095747768878937
+    ],
+    [
+      "tweet",
+      0.39238622784614563
+    ],
+    [
+      "social media based",
+      0.3745824694633484
+    ]
+  ],
+  "131": [
+    [
+      "face verification",
+      0.5672889947891235
+    ],
+    [
+      "deep features",
+      0.5634232759475708
+    ],
+    [
+      "face recognition",
+      0.5414100885391235
+    ],
+    [
+      "person recognition",
+      0.4985581040382385
+    ],
+    [
+      "face alignment",
+      0.4829839766025543
+    ],
+    [
+      "recognition",
+      0.4425410330295563
+    ],
+    [
+      "human face",
+      0.44049185514450073
+    ],
+    [
+      "faces",
+      0.43338093161582947
+    ],
+    [
+      "based face recognition",
+      0.42110681533813477
+    ],
+    [
+      "cnn",
+      0.41975438594818115
+    ]
+  ],
+  "132": [
+    [
+      "session based recommendation",
+      0.5730069279670715
+    ],
+    [
+      "recommender systems",
+      0.5704169273376465
+    ],
+    [
+      "session based recommendations",
+      0.5597840547561646
+    ],
+    [
+      "recommendation task",
+      0.5507451891899109
+    ],
+    [
+      "based recommendation",
+      0.53127121925354
+    ],
+    [
+      "based recommendations",
+      0.5161559581756592
+    ],
+    [
+      "recommender",
+      0.5132057070732117
+    ],
+    [
+      "latent rankings",
+      0.43831080198287964
+    ],
+    [
+      "content aggregation",
+      0.42675068974494934
+    ],
+    [
+      "algorithms recommender",
+      0.4264381229877472
+    ]
+  ],
+  "133": [
+    [
+      "multimodal deep",
+      0.5333060026168823
+    ],
+    [
+      "facial expression recognition",
+      0.5328148603439331
+    ],
+    [
+      "affect recognition",
+      0.5126434564590454
+    ],
+    [
+      "emotion recognition",
+      0.5051954984664917
+    ],
+    [
+      "expression recognition",
+      0.47989147901535034
+    ],
+    [
+      "facial expressions",
+      0.47874337434768677
+    ],
+    [
+      "multimodal affect",
+      0.4632118344306946
+    ],
+    [
+      "audio emotion recognition",
+      0.45898672938346863
+    ],
+    [
+      "deep convolutional",
+      0.4585178792476654
+    ],
+    [
+      "facial expression",
+      0.456918329000473
+    ]
+  ],
+  "134": [
+    [
+      "optimal adversary",
+      0.5461028218269348
+    ],
+    [
+      "minimax regret",
+      0.5227580070495605
+    ],
+    [
+      "bandits",
+      0.5195685625076294
+    ],
+    [
+      "multi armed bandits",
+      0.5074231624603271
+    ],
+    [
+      "regret bound",
+      0.5067011713981628
+    ],
+    [
+      "mathcal armed bandits",
+      0.48834937810897827
+    ],
+    [
+      "bandit",
+      0.47506117820739746
+    ],
+    [
+      "multi armed bandit",
+      0.47261345386505127
+    ],
+    [
+      "online algorithms",
+      0.44685035943984985
+    ],
+    [
+      "armed bandits",
+      0.4181126356124878
+    ]
+  ],
+  "135": [
+    [
+      "deep bioinformatics",
+      0.5981011986732483
+    ],
+    [
+      "bioinformatics",
+      0.5488434433937073
+    ],
+    [
+      "metagenomics",
+      0.4340929687023163
+    ],
+    [
+      "genome",
+      0.39930087327957153
+    ],
+    [
+      "genomic",
+      0.3830955922603607
+    ],
+    [
+      "based genomic",
+      0.36980119347572327
+    ],
+    [
+      "gene expression",
+      0.35230234265327454
+    ],
+    [
+      "protein sequence",
+      0.3514684736728668
+    ],
+    [
+      "rnas",
+      0.35000476241111755
+    ],
+    [
+      "rna",
+      0.3445034623146057
+    ]
+  ],
+  "136": [
+    [
+      "policy gradient methods",
+      0.7142460942268372
+    ],
+    [
+      "policy gradient",
+      0.6695749163627625
+    ],
+    [
+      "policy reinforcement",
+      0.6577908396720886
+    ],
+    [
+      "policy algorithms",
+      0.6477162837982178
+    ],
+    [
+      "policy iteration",
+      0.6161838173866272
+    ],
+    [
+      "actor critic methods",
+      0.512208878993988
+    ],
+    [
+      "critic methods",
+      0.5054222941398621
+    ],
+    [
+      "action value gradients",
+      0.48738008737564087
+    ],
+    [
+      "temporal difference policy",
+      0.483897864818573
+    ],
+    [
+      "deterministic policy",
+      0.4759414792060852
+    ]
+  ],
+  "137": [
+    [
+      "structure bayesian",
+      0.6101534366607666
+    ],
+    [
+      "bayesian networks",
+      0.5932096838951111
+    ],
+    [
+      "bayesian structure",
+      0.5910506248474121
+    ],
+    [
+      "hybrid bayesian structure",
+      0.5884582996368408
+    ],
+    [
+      "gaussian bayesian networks",
+      0.5251359343528748
+    ],
+    [
+      "hybrid bayesian",
+      0.458516389131546
+    ],
+    [
+      "markov networks",
+      0.45590832829475403
+    ],
+    [
+      "bayesian scoring",
+      0.43819817900657654
+    ],
+    [
+      "possibilistic networks",
+      0.4188305735588074
+    ],
+    [
+      "massive hierarchical",
+      0.4145209491252899
+    ]
+  ],
+  "138": [
+    [
+      "android malware detection",
+      0.7092670202255249
+    ],
+    [
+      "malware classifiers",
+      0.6734736561775208
+    ],
+    [
+      "android malware",
+      0.6406043171882629
+    ],
+    [
+      "malware categorization",
+      0.6242780089378357
+    ],
+    [
+      "malware detection",
+      0.5756829380989075
+    ],
+    [
+      "malware detection algorithms",
+      0.5564120411872864
+    ],
+    [
+      "rnn based malware",
+      0.5544537305831909
+    ],
+    [
+      "malware samples",
+      0.5504202246665955
+    ],
+    [
+      "based malware detection",
+      0.5303398966789246
+    ],
+    [
+      "malware targeting",
+      0.5281704068183899
+    ]
+  ],
+  "139": [
+    [
+      "character level convolutional",
+      0.4899194836616516
+    ],
+    [
+      "text categorization",
+      0.48779410123825073
+    ],
+    [
+      "level cnn",
+      0.4862925112247467
+    ],
+    [
+      "cnn",
+      0.47150975465774536
+    ],
+    [
+      "cnns",
+      0.4555871784687042
+    ],
+    [
+      "shallow word level",
+      0.4306093752384186
+    ],
+    [
+      "deep character",
+      0.42718228697776794
+    ],
+    [
+      "lingual sentiment",
+      0.42692163586616516
+    ],
+    [
+      "deep character level",
+      0.4266302287578583
+    ],
+    [
+      "wordnet",
+      0.421336829662323
+    ]
+  ],
+  "140": [
+    [
+      "deep representations image",
+      0.5791512131690979
+    ],
+    [
+      "deep embedding",
+      0.565844714641571
+    ],
+    [
+      "deep embedding models",
+      0.5351965427398682
+    ],
+    [
+      "cluster aware generative",
+      0.5050544738769531
+    ],
+    [
+      "deep neural",
+      0.49543970823287964
+    ],
+    [
+      "feature representation",
+      0.48845478892326355
+    ],
+    [
+      "semi supervised",
+      0.483906626701355
+    ],
+    [
+      "semi supervised clustering",
+      0.4724012315273285
+    ],
+    [
+      "clustering generative",
+      0.4694623351097107
+    ],
+    [
+      "semi supervised maximum",
+      0.4598444998264313
+    ]
+  ],
+  "141": [
+    [
+      "knowledge graph embedding",
+      0.7713053822517395
+    ],
+    [
+      "large knowledge graphs",
+      0.6425714492797852
+    ],
+    [
+      "link prediction knowledge",
+      0.6366080641746521
+    ],
+    [
+      "knowledge graph",
+      0.625666618347168
+    ],
+    [
+      "knowledge graphs",
+      0.6158232688903809
+    ],
+    [
+      "probabilistic knowledge graph",
+      0.6001276969909668
+    ],
+    [
+      "knowledge base completion",
+      0.5763825178146362
+    ],
+    [
+      "completion knowledge bases",
+      0.5748327374458313
+    ],
+    [
+      "scale semantic knowledge",
+      0.5658472180366516
+    ],
+    [
+      "knowledge bases",
+      0.563370406627655
+    ]
+  ],
+  "142": [
+    [
+      "spectral graph embedding",
+      0.6290901899337769
+    ],
+    [
+      "laplacian regularization",
+      0.5672024488449097
+    ],
+    [
+      "graph embedding",
+      0.545113742351532
+    ],
+    [
+      "scalable semi supervised",
+      0.532816469669342
+    ],
+    [
+      "semi supervised",
+      0.5011028051376343
+    ],
+    [
+      "spectral graph",
+      0.48332834243774414
+    ],
+    [
+      "regularization",
+      0.4593106210231781
+    ],
+    [
+      "spectral sparsifier",
+      0.44567227363586426
+    ],
+    [
+      "resampling matching weights",
+      0.39666178822517395
+    ],
+    [
+      "vertex correspondence",
+      0.39529794454574585
+    ]
+  ],
+  "143": [
+    [
+      "automatic anomaly detection",
+      0.7200870513916016
+    ],
+    [
+      "anomaly detection",
+      0.691588282585144
+    ],
+    [
+      "automatic anomaly",
+      0.6434798240661621
+    ],
+    [
+      "detecting anomalies",
+      0.6279000639915466
+    ],
+    [
+      "detect anomalies",
+      0.6164424419403076
+    ],
+    [
+      "anomaly scores designed",
+      0.5865520238876343
+    ],
+    [
+      "anomaly scores",
+      0.5712448358535767
+    ],
+    [
+      "anomaly types observed",
+      0.5399105548858643
+    ],
+    [
+      "parametric anomaly scores",
+      0.531775176525116
+    ],
+    [
+      "anomaly types",
+      0.5290290713310242
+    ]
+  ],
+  "144": [
+    [
+      "search linkedin",
+      0.5580368041992188
+    ],
+    [
+      "searchers",
+      0.4832702875137329
+    ],
+    [
+      "searcher",
+      0.47101712226867676
+    ],
+    [
+      "linkedin",
+      0.45608803629875183
+    ],
+    [
+      "talent search",
+      0.4422977864742279
+    ],
+    [
+      "user modeling",
+      0.4360499978065491
+    ],
+    [
+      "federated search",
+      0.4155501425266266
+    ],
+    [
+      "personalized",
+      0.412556916475296
+    ],
+    [
+      "linkedin linkedin",
+      0.40406492352485657
+    ],
+    [
+      "search",
+      0.40175682306289673
+    ]
+  ],
+  "145": [
+    [
+      "software estimation",
+      0.5362107753753662
+    ],
+    [
+      "defect prediction",
+      0.4912864863872528
+    ],
+    [
+      "code generation",
+      0.4712156057357788
+    ],
+    [
+      "software projects",
+      0.470478892326355
+    ],
+    [
+      "software artifact retrieval",
+      0.461673378944397
+    ],
+    [
+      "program analysis",
+      0.43403613567352295
+    ],
+    [
+      "software engineering",
+      0.43278974294662476
+    ],
+    [
+      "program generation",
+      0.4294130802154541
+    ],
+    [
+      "syntax trees",
+      0.42925652861595154
+    ],
+    [
+      "programming language processing",
+      0.4262438416481018
+    ]
+  ],
+  "146": [
+    [
+      "temporal difference td",
+      0.49921250343322754
+    ],
+    [
+      "online td lambda",
+      0.47583362460136414
+    ],
+    [
+      "policy temporal difference",
+      0.4583747684955597
+    ],
+    [
+      "online td",
+      0.4472385048866272
+    ],
+    [
+      "true online td",
+      0.4299338161945343
+    ],
+    [
+      "markov reward",
+      0.4270777106285095
+    ],
+    [
+      "policy temporal",
+      0.4179539382457733
+    ],
+    [
+      "td lambda",
+      0.41544756293296814
+    ],
+    [
+      "difference td",
+      0.4017058312892914
+    ],
+    [
+      "online temporal difference",
+      0.3983575999736786
+    ]
+  ],
+  "147": [
+    [
+      "bandit convex",
+      0.7095474600791931
+    ],
+    [
+      "stochastic bandits",
+      0.6948767900466919
+    ],
+    [
+      "adversarial bandits",
+      0.6852423548698425
+    ],
+    [
+      "bandit problems",
+      0.6772311329841614
+    ],
+    [
+      "bandit feedback",
+      0.6283475160598755
+    ],
+    [
+      "bandit linear",
+      0.6090270280838013
+    ],
+    [
+      "regret bounds",
+      0.5862901210784912
+    ],
+    [
+      "dueling bandit",
+      0.5710833668708801
+    ],
+    [
+      "bandits",
+      0.5685844421386719
+    ],
+    [
+      "multi armed bandit",
+      0.5635830163955688
+    ]
+  ],
+  "148": [
+    [
+      "multi armed bandit",
+      0.5768803954124451
+    ],
+    [
+      "bandits",
+      0.511667013168335
+    ],
+    [
+      "bandit",
+      0.4981253147125244
+    ],
+    [
+      "good bandit",
+      0.48280850052833557
+    ],
+    [
+      "uncontrolled restless bandit",
+      0.48251813650131226
+    ],
+    [
+      "minimax regret",
+      0.47610607743263245
+    ],
+    [
+      "restless bandit",
+      0.4428196847438812
+    ],
+    [
+      "armed bandit",
+      0.4255255460739136
+    ],
+    [
+      "optimal",
+      0.41130080819129944
+    ],
+    [
+      "reward",
+      0.40102139115333557
+    ]
+  ],
+  "149": [
+    [
+      "similarity graph models",
+      0.5767476558685303
+    ],
+    [
+      "graph models",
+      0.5474089980125427
+    ],
+    [
+      "sparse graphs",
+      0.541665256023407
+    ],
+    [
+      "graphs",
+      0.5341103672981262
+    ],
+    [
+      "similarity graph",
+      0.5325649380683899
+    ],
+    [
+      "node similarity",
+      0.5203641057014465
+    ],
+    [
+      "graph datasets",
+      0.5200280547142029
+    ],
+    [
+      "graph based",
+      0.4996943175792694
+    ],
+    [
+      "graph node",
+      0.4984918534755707
+    ],
+    [
+      "spectral graph",
+      0.4847692549228668
+    ]
+  ],
+  "150": [
+    [
+      "dropout deep networks",
+      0.7794233560562134
+    ],
+    [
+      "dropout deep",
+      0.6299372911453247
+    ],
+    [
+      "dropout regularization",
+      0.5898616313934326
+    ],
+    [
+      "dropout stochastic",
+      0.5771155953407288
+    ],
+    [
+      "dropout equivalent randomly",
+      0.5753676891326904
+    ],
+    [
+      "pooling dropout",
+      0.5544705390930176
+    ],
+    [
+      "max pooling dropout",
+      0.547597348690033
+    ],
+    [
+      "dropout equivalent",
+      0.5309949517250061
+    ],
+    [
+      "deep neural",
+      0.5089368224143982
+    ],
+    [
+      "networks dropout",
+      0.5067381262779236
+    ]
+  ],
+  "151": [
+    [
+      "image synthesis",
+      0.5224679708480835
+    ],
+    [
+      "features paintings",
+      0.5224025845527649
+    ],
+    [
+      "style transfer",
+      0.521985650062561
+    ],
+    [
+      "style images",
+      0.5181598663330078
+    ],
+    [
+      "artistic style",
+      0.5053207874298096
+    ],
+    [
+      "painting styles",
+      0.49870607256889343
+    ],
+    [
+      "shot image manipulation",
+      0.47691604495048523
+    ],
+    [
+      "painting",
+      0.46794286370277405
+    ],
+    [
+      "deep visualization",
+      0.4650125801563263
+    ],
+    [
+      "paintings",
+      0.46035173535346985
+    ]
+  ],
+  "152": [
+    [
+      "hierarchical clustering asymmetric",
+      0.6729726195335388
+    ],
+    [
+      "hierarchical clustering methods",
+      0.6628190279006958
+    ],
+    [
+      "hierarchical clustering",
+      0.6496507525444031
+    ],
+    [
+      "clusterings",
+      0.6453230977058411
+    ],
+    [
+      "hierarchical clusters",
+      0.6415525674819946
+    ],
+    [
+      "clustering methods",
+      0.6049715876579285
+    ],
+    [
+      "construction hierarchical clustering",
+      0.6016058921813965
+    ],
+    [
+      "clustering asymmetric",
+      0.5946477651596069
+    ],
+    [
+      "nonreciprocal clustering",
+      0.5862953662872314
+    ],
+    [
+      "individual clustering",
+      0.5785276889801025
+    ]
+  ]
+}

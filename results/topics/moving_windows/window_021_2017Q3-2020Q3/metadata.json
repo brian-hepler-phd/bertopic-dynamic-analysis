@@ -1,0 +1,13 @@
+{
+  "window_id": 21,
+  "window_label": "2017Q3-2020Q3",
+  "start_date": "2017-07-01",
+  "end_date": "2020-07-01",
+  "num_documents": 37020,
+  "num_topics": 591,
+  "outlier_percentage": 16.961102106969207,
+  "date_range": {
+    "min": "2017-07-03",
+    "max": "2020-06-30"
+  }
+}

@@ -1,5 +1,5 @@
 static_inputs:
-  cleaned_snapshot: data/cleaned/AG_arxiv.csv
+  cleaned_snapshot: data/cleaned/ML_arxiv.csv
 pipeline_outputs:
-  disambiguated_authors_path: data/cleaned/AG_arxiv_disambiguated.csv
-  cleaned_snapshot: data/cleaned/AG_arxiv.csv
+  disambiguated_authors_path: data/cleaned/ML_arxiv_disambiguated.csv
+  cleaned_snapshot: data/cleaned/ML_arxiv.csv

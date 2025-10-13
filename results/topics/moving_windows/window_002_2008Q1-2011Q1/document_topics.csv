@@ -1,0 +1,709 @@
+id,title,topic,published_date,primary_category
+704.0954,"Sensor Networks with Random Links: Topology Design for Distributed
+  Consensus",9,2009-11-13,cs.IT cs.LG math.IT
+704.2092,A Note on the Inapproximability of Correlation Clustering,7,2009-03-23,cs.LG cs.DS
+705.2318,"Statistical Mechanics of Nonlinear On-line Learning for Ensemble
+  Teachers",1,2009-11-13,cs.LG cond-mat.dis-nn
+705.4485,Mixed membership stochastic blockmodels,7,2010-02-22,stat.ME cs.LG math.ST physics.soc-ph stat.ML stat.TH
+706.204,Getting started in probabilistic graphical models,0,2010-02-22,q-bio.QM cs.LG physics.soc-ph stat.ME stat.ML
+707.0701,"Clustering and Feature Selection using Sparse Principal Component
+  Analysis",-1,2008-10-08,cs.AI cs.LG cs.MS
+707.3087,Universal Reinforcement Learning,4,2009-07-22,cs.IT cs.LG math.IT
+707.339,Consistency of the group Lasso and multiple kernel learning,6,2008-01-28,cs.LG
+708.158,"Optimal Causal Inference: Estimating Stored Information and
+  Approximating Causal Architecture",0,2010-08-23,cs.IT cond-mat.stat-mech cs.LG math.IT math.ST stat.TH
+708.3226,A Dichotomy Theorem for General Minimum Cost Homomorphism Problem,6,2010-04-06,cs.LG cs.CC
+709.1516,On Universal Prediction and Bayesian Confirmation,3,2008-06-26,math.ST cs.IT cs.LG math.IT stat.ML stat.TH
+710.0485,Prediction with expert advice for the Brier game,8,2009-11-02,cs.LG
+712.0653,Equations of States in Singular Statistical Estimation,2,2009-05-11,cs.LG
+712.0938,"Automatic Pattern Classification by Unsupervised Learning Using
+  Dimensionality Reduction of Data with Mirroring Neural Networks",1,2008-12-15,cs.LG cs.AI cs.NE
+712.1402,"Reconstruction of Markov Random Fields from Samples: Some Easy
+  Observations and Algorithms",0,2010-03-09,cs.CC cs.LG
+801.039,Staring at Economic Aggregators through Information Lenses,3,2008-01-03,cs.IT cs.LG math.IT math.OC
+801.1988,Online variants of the cross-entropy method,3,2008-01-15,cs.LG
+801.2069,Factored Value Iteration Converges,4,2008-08-13,cs.AI cs.LG
+801.4061,The optimal assignment kernel is not positive definite,7,2008-01-29,cs.LG
+801.479,Information Width,2,2008-07-01,cs.DM cs.IT cs.LG math.IT
+801.4794,On the Complexity of Binary Samples,6,2008-02-01,cs.DM cs.AI cs.LG
+802.1002,New Estimation Procedures for PLS Path Modelling,0,2008-02-08,cs.LG
+802.1244,Learning Balanced Mixtures of Discrete Distributions with Small Sample,0,2008-02-21,cs.LG stat.ML
+802.1258,Bayesian Nonlinear Principal Component Analysis Using Random Fields,0,2008-02-12,cs.CV cs.LG
+802.143,"A New Approach to Collaborative Filtering: Operator Estimation with
+  Spectral Regularization",1,2008-12-19,cs.LG
+802.2015,Combining Expert Advice Efficiently,3,2008-02-15,cs.LG cs.DS cs.IT math.IT
+802.2158,"A Radar-Shaped Statistic for Testing and Visualizing Uniformity
+  Properties in Computer Experiments",5,2008-02-19,cs.LG math.ST stat.TH
+802.2305,Compressed Counting,6,2008-02-24,cs.IT cs.CC cs.DM cs.DS cs.LG math.IT
+802.2428,Sign Language Tutoring Tool,8,2008-09-11,cs.LG cs.HC
+802.2655,Pure Exploration for Multi-Armed Bandit Problems,3,2010-07-26,math.ST cs.LG stat.TH
+802.3789,Knowledge Technologies,1,2008-02-27,cs.CY cs.AI cs.LG cs.SE
+803.1555,"Privacy Preserving ID3 over Horizontally, Vertically and Grid
+  Partitioned Data",9,2008-12-18,cs.DB cs.LG
+803.2856,"Figuring out Actors in Text Streams: Using Collocations to establish
+  Incremental Mind-maps",1,2008-12-18,cs.CL cs.LG
+803.349,Robustness and Regularization of Support Vector Machines,2,2010-02-25,cs.LG cs.AI
+803.3838,Recorded Step Directional Mutation for Faster Convergence,3,2009-03-26,cs.NE cs.LG
+804.0188,Support Vector Machine Classification with Indefinite Kernels,2,2009-08-04,cs.LG cs.AI
+804.0924,"A Unified Semi-Supervised Dimensionality Reduction Framework for
+  Manifold Learning",5,2009-07-29,cs.LG cs.AI
+804.1302,Bolasso: model consistent Lasso estimation through the bootstrap,6,2008-12-18,cs.LG math.ST stat.ML stat.TH
+804.1441,On Kernelization of Supervised Mahalanobis Distance Learners,5,2009-01-30,cs.LG cs.AI
+804.3575,Isotropic PCA and Affine-Invariant Clustering,0,2008-08-04,cs.LG cs.CG
+804.3817,Multiple Random Oracles Are Better Than One,6,2008-04-25,cs.LG
+804.4682,Introduction to Relational Networks for Classification,0,2008-04-30,cs.LG
+804.4741,"The Effect of Structural Diversity of an Ensemble of Classifiers on
+  Classification Accuracy",2,2008-05-01,cs.LG
+804.4898,A Quadratic Loss Multi-Class SVM,2,2008-12-18,cs.LG
+805.0149,On Recovery of Sparse Signals via $\ell_1$ Minimization,-1,2008-05-05,cs.LG
+805.148,"On-line Learning of an Unlearnable True Teacher through Mobile Ensemble
+  Teachers",1,2009-11-13,cond-mat.dis-nn cs.LG
+805.2027,Rollout Sampling Approximate Policy Iteration,4,2008-07-06,cs.LG cs.AI cs.CC
+805.2362,An optimization problem on the sphere,6,2008-05-16,cs.LG cs.CG
+805.2368,A Kernel Method for the Two-Sample Problem,2,2008-05-16,cs.LG cs.AI
+805.2752,The Margitron: A Generalised Perceptron with Margin,2,2008-12-18,cs.LG
+805.2775,Sample Selection Bias Correction Theory,2,2008-12-18,cs.LG
+805.2891,Learning Low-Density Separators,2,2009-01-22,cs.LG cs.AI
+805.429,From Data Topology to a Modular Classifier,1,2008-12-18,cs.LG
+806.1156,"Utilisation des grammaires probabilistes dans les t\^aches de
+  segmentation et d'annotation prosodique",1,2008-12-18,cs.LG
+806.1199,Belief Propagation and Beyond for Particle Tracking,0,2008-06-09,cs.IT cond-mat.stat-mech cs.AI cs.LG math.IT physics.flu-dyn
+806.285,"Decoding Beta-Decay Systematics: A Global Statistical Model for Beta^-
+  Halflives",0,2009-11-06,nucl-th astro-ph cond-mat.dis-nn cs.LG stat.ML
+806.289,Learning Graph Matching,7,2008-06-19,cs.CV cs.LG
+806.3537,Statistical Learning of Arbitrary Computable Classifiers,2,2008-07-10,cs.LG
+806.421,Agnostically Learning Juntas from Random Walks,6,2008-06-27,cs.LG
+806.4341,On Sequences with Non-Learnable Subsequences,3,2008-06-27,cs.AI cs.LG
+806.4391,Prediction with Expert Advice in Games with Unbounded One-Step Gains,3,2008-06-30,cs.LG cs.AI
+806.4422,"Computationally Efficient Estimators for Dimension Reductions Using
+  Stable Random Projections",6,2008-12-18,cs.LG
+806.4423,On Approximating the Lp Distances for p>2,5,2008-12-18,cs.LG
+806.4484,On empirical meaning of randomness with respect to a real parameter,3,2009-06-25,cs.LG cs.AI
+806.4686,Sparse Online Learning via Truncated Gradient,6,2008-07-04,cs.LG cs.AI
+807.0093,Graph Kernels,7,2010-11-30,cs.LG
+807.1005,"Catching Up Faster by Switching Sooner: A Prequential Solution to the
+  AIC-BIC Dilemma",2,2008-09-17,math.ST cs.IT cs.LG math.IT stat.ME stat.ML stat.TH
+807.1997,Multi-Instance Learning by Treating Instances As Non-I.I.D. Samples,-1,2009-05-13,cs.LG cs.AI
+807.2677,Algorithms for Dynamic Spectrum Access with Learning for Cognitive Radio,-1,2010-02-06,cs.NI cs.LG
+807.2983,"On Probability Distributions for Trees: Representations, Inference and
+  Learning",1,2008-07-21,cs.LG
+807.3396,Universal Denoising of Discrete-time Continuous-Amplitude Signals,8,2008-07-23,cs.IT cs.LG math.IT math.ST stat.TH
+807.4198,"Positive factor networks: A graphical framework for modeling
+  non-negative sequential data",8,2009-07-16,cs.LG
+808.0845,Mutual information is copula entropy,2,2008-08-07,cs.IT cs.LG math.IT math.ST stat.TH
+808.2984,"Building an interpretable fuzzy rule base from data using Orthogonal
+  Least Squares Application to a depollution problem",0,2008-08-22,cs.LG cs.AI
+808.3746,A game-theoretic version of Oakes' example for randomized forecasting,3,2008-10-21,cs.LG cs.GT
+809.0032,"A Variational Inference Framework for Soft-In-Soft-Out Detection in
+  Multiple Access Channels",-1,2009-11-23,cs.IT cs.LG math.IT
+809.0124,"A Uniform Approach to Analogies, Synonyms, Antonyms, and Associations",1,2008-09-02,cs.CL cs.IR cs.LG
+809.1017,Entropy Concentration and the Empirical Coding Game,2,2008-09-17,cs.IT cs.LG math.IT math.ST stat.ME stat.TH
+809.127,Predictive Hypothesis Identification,2,2009-12-30,cs.LG math.ST stat.ML stat.TH
+809.1493,"Exploring Large Feature Spaces with Hierarchical Multiple Kernel
+  Learning",5,2008-09-10,cs.LG stat.ML
+809.2075,"Low congestion online routing and an improved mistake bound for online
+  prediction of graph labeling",7,2008-09-12,cs.DS cs.DM cs.LG
+809.2085,Clustered Multi-Task Learning: A Convex Formulation,1,2008-09-12,cs.LG
+809.2754,Algorithmic information theory,2,2008-09-17,cs.IT cs.LG math.IT math.ST stat.TH
+809.2792,Predicting Abnormal Returns From News Using Text Classification,0,2009-06-24,cs.LG cs.AI
+809.3352,"Generalized Prediction Intervals for Arbitrary Distributed
+  High-Dimensional Data",0,2008-09-22,cs.CV cs.AI cs.LG
+809.3618,"Robust Near-Isometric Matching via Structured Learning of Graphical
+  Models",8,2008-09-23,cs.CV cs.LG
+809.4632,Surrogate Learning - An Approach for Semi-Supervised Classification,-1,2008-09-29,cs.LG
+809.4882,Multi-Armed Bandits in Metric Spaces,3,2008-09-30,cs.DS cs.LG
+810.0877,"Bias-Variance Techniques for Monte Carlo Optimization: Cross-validation
+  for the CE Method",2,2008-10-07,cs.NA cs.LG
+810.143,Blind Cognitive MAC Protocols,-1,2008-10-09,cs.NI cs.LG
+810.1648,"A Gaussian Belief Propagation Solver for Large Scale Support Vector
+  Machines",2,2008-11-15,cs.LG cs.IT math.IT
+810.2434,Faster and better: a machine learning approach to corner detection,8,2010-07-09,cs.CV cs.LG
+810.2764,"A Simple Linear Ranking Algorithm Using Query Dependent Intercept
+  Variables",1,2008-10-16,cs.IR cs.LG
+810.3451,The many faces of optimism - Extended version,4,2008-10-21,cs.AI cs.CC cs.LG
+810.3525,The use of entropy to measure structural diversity,2,2008-10-21,cs.LG cs.AI q-bio.QM
+810.3605,A Minimum Relative Entropy Principle for Learning and Acting,4,2010-04-13,cs.AI cs.LG
+810.3828,Quantum reinforcement learning,-1,2008-10-22,quant-ph cs.AI cs.LG
+810.4401,Efficient Exact Inference in Planar Ising Models,0,2009-09-29,cs.LG cs.CV stat.ML
+810.4611,Learning Isometric Separation Maps,5,2009-09-29,cs.LG
+810.5484,A Novel Clustering Algorithm Based on a Modified Model of Random Walk,7,2008-10-31,cs.LG cs.AI cs.MA
+810.5573,"A branch-and-bound feature selection algorithm for U-shaped cost
+  functions",2,2008-11-03,cs.CV cs.DS cs.LG
+810.5631,Temporal Difference Updating without a Learning Rate,4,2008-11-03,cs.LG cs.AI
+810.5636,"On the Possibility of Learning in Reactive Environments with Arbitrary
+  Dependence",4,2009-12-30,cs.LG cs.AI cs.IT math.IT
+811.0139,"Entropy, Perception, and Relativity",1,2008-11-04,cs.LG
+811.0146,Effect of Tuned Parameters on a LSA MCQ Answering Model,1,2009-12-10,cs.LG cs.AI stat.ML
+811.125,Adaptive Base Class Boost for Multi-class Classification,2,2008-11-11,cs.LG cs.IR
+811.1629,Stability Bound for Stationary Phi-mixing and Beta-mixing Processes,3,2008-11-12,cs.LG
+811.179,Robust Regression and Lasso,6,2008-11-13,cs.IT cs.LG math.IT
+811.2016,Land Cover Mapping Using Ensemble Feature Selection Methods,2,2008-11-14,cs.LG
+811.4458,Learning Class-Level Bayes Nets for Relational Data,1,2009-10-20,cs.LG cs.AI
+812.0382,k-means requires exponentially many iterations even in the plane,7,2008-12-03,cs.CG cs.DS cs.LG
+812.0389,Approximation Algorithms for Bregman Co-clustering and Tensor Clustering,7,2009-11-09,cs.DS cs.LG
+812.0933,"Decision trees are PAC-learnable from most product distributions: a
+  smoothed analysis",2,2008-12-05,cs.LG cs.CC
+812.1029,"Uncovering protein interaction in abstracts and text using a novel
+  linear model and word proximity networks",0,2008-12-08,cs.IR cs.LG
+812.1244,"Decomposition Principles and Online Learning in Cross-Layer Optimization
+  for Delay-Sensitive Applications",-1,2008-12-09,cs.MM cs.LG
+812.1357,A Novel Clustering Algorithm Based on Quantum Random Walk,-1,2008-12-09,cs.LG
+812.1869,Convex Sparse Matrix Factorizations,-1,2008-12-11,cs.LG
+812.2574,Feature Selection By KDDA For SVM-Based MultiView Face Recognition,5,2008-12-16,cs.CV cs.LG
+812.2575,Face Detection Using Adaboosted SVM-Based Component Classifier,2,2008-12-16,cs.CV cs.LG
+812.3145,Binary Classification Based on Potentials,2,2008-12-17,cs.LG
+812.3147,"Comparison of Binary Classification Based on Signed Distance Functions
+  with Support Vector Machines",2,2008-12-17,cs.LG cs.CG
+812.3465,Linearly Parameterized Bandits,3,2010-02-24,cs.LG
+812.458,Feature Markov Decision Processes,4,2009-12-30,cs.AI cs.IT cs.LG math.IT
+812.4581,Feature Dynamic Bayesian Networks,4,2009-12-30,cs.AI cs.IT cs.LG math.IT
+812.4952,Importance Weighted Active Learning,-1,2009-05-20,cs.LG
+812.5032,A New Clustering Algorithm Based Upon Flocking On Complex Network,7,2008-12-31,cs.LG cs.AI cs.CV physics.soc-ph
+812.5064,A Novel Clustering Algorithm Based Upon Games on Evolving Network,7,2010-03-22,cs.LG cs.CV cs.GT nlin.AO
+901.0252,"MIMO decoding based on stochastic reconstruction from multiple
+  projections",-1,2009-01-05,cs.IT cs.LG math.IT
+901.0753,"Distributed Preemption Decisions: Probabilistic Graphical Model,
+  Algorithm and Near-Optimality",9,2009-01-08,cs.LG
+901.076,A Theoretical Analysis of Joint Manifolds,5,2009-12-09,cs.LG cs.CV
+901.1905,"Achievability results for statistical learning under communication
+  constraints",2,2009-04-30,cs.IT cs.LG math.IT
+901.2376,A Limit Theorem in Singular Regression Problem,6,2009-01-19,cs.LG
+901.315,Matrix Completion from a Few Entries,-1,2009-09-17,cs.LG stat.ML
+901.3202,Model-Consistent Sparse Estimation through the Bootstrap,6,2009-01-22,cs.LG stat.ML
+901.4137,Practical Robust Estimators for the Imprecise Dirichlet Model,6,2009-12-30,math.ST cs.LG stat.ML stat.TH
+901.4192,Fixing Convergence of Gaussian Belief Propagation,0,2010-03-23,cs.IT cs.LG math.IT stat.CO
+901.4876,"Non-Confluent NLC Graph Grammar Inference by Compressing Disjoint
+  Subgraphs",7,2009-02-02,cs.LG cs.DM
+902.1227,Discovering general partial orders in event streams,0,2009-12-11,cs.AI cs.LG
+902.1258,"Extraction de concepts sous contraintes dans des donn\'ees d'expression
+  de g\`enes",1,2009-02-10,cs.LG
+902.1259,Database Transposition for Constrained (Closed) Pattern Mining,0,2009-02-10,cs.LG
+902.1284,Multi-Label Prediction via Compressed Sensing,-1,2009-06-02,cs.LG
+902.2751,"Object Classification by means of Multi-Feature Concept Learning in a
+  Multi Expert-Agent System",4,2009-03-01,cs.MA cs.LG
+902.3176,Error-Correcting Tournaments,2,2010-02-03,cs.AI cs.LG
+902.3223,"An Exact Algorithm for the Stratification Problem with Proportional
+  Allocation",3,2009-02-24,cs.LG cs.DM cs.DS
+902.3373,Learning rules from multisource data for cardiac monitoring,1,2009-02-20,cs.LG
+902.3526,Online Multi-task Learning with Hard Constraints,3,2009-03-27,stat.ML cs.LG math.ST stat.TH
+902.3846,Uniqueness of Low-Rank Matrix Completion by Rigidity Theory,-1,2009-02-24,cs.LG
+902.4127,Prediction with expert evaluators' advice,3,2009-03-23,cs.LG
+902.4228,Multiplicative updates For Non-Negative Kernel SVM,2,2009-02-25,cs.LG
+903.0064,Manipulation Robustness of Collaborative Filtering Systems,1,2009-04-19,cs.LG cs.IT math.IT
+903.1125,Efficient Human Computation,-1,2009-03-09,cs.LG
+903.2282,Multiagent Learning in Large Anonymous Games,4,2009-03-16,cs.MA cs.GT cs.LG
+903.2851,A parameter-free hedging algorithm,3,2010-01-19,cs.LG cs.AI
+903.2862,Tracking using explanation-based modeling,0,2010-01-19,cs.LG cs.AI cs.CV
+903.287,On $p$-adic Classification,7,2009-12-01,cs.LG
+903.289,"Kalman Filtering with Intermittent Observations: Weak Convergence to a
+  Stationary Distribution",3,2010-05-31,cs.IT cs.LG math.IT math.ST stat.TH
+903.2972,Optimistic Simulated Exploration as an Incentive for Real Exploration,4,2009-05-20,cs.LG cs.AI
+903.3103,Efficiently Learning a Detection Cascade with Sparse Eigenvectors,5,2009-03-19,cs.MM cs.AI cs.LG
+903.3257,"A New Local Distance-Based Outlier Detection Approach for Scattered
+  Real-World Data",0,2009-12-30,cs.LG cs.IR
+903.3329,Optimal Policies Search for Sensor Management,4,2009-03-20,cs.LG stat.AP
+903.4217,Conditional Probability Tree Estimation Analysis and Algorithms,2,2009-06-04,cs.LG cs.AI
+903.4527,"Graph polynomials and approximation of partition functions with Loopy
+  Belief Propagation",0,2009-11-14,cs.DM cs.LG
+903.4856,A Combinatorial Algorithm to Compute Regularization Paths,6,2009-03-30,cs.LG cs.AI cs.CV
+903.493,"Time manipulation technique for speeding up reinforcement learning in
+  simulations",4,2009-03-31,cs.AI cs.LG cs.RO
+903.5328,A Stochastic View of Optimal Regret through Minimax Duality,3,2009-04-01,cs.LG stat.ML
+903.5342,Exact Non-Parametric Bayesian Inference on Infinite Trees,0,2009-12-30,math.PR cs.LG math.ST stat.TH
+904.0546,"Eligibility Propagation to Speed up Time Hopping for Reinforcement
+  Learning",4,2009-04-06,cs.AI cs.LG cs.RO
+904.0648,Evolvability need not imply learnability,2,2009-04-07,cs.LG cs.CC
+904.0776,"Induction of High-level Behaviors from Problem-solving Traces using
+  Machine Learning Tools",1,2009-04-07,stat.ML cs.LG
+904.0814,"Stability Analysis and Learning Bounds for Transductive Regression
+  Algorithms",2,2009-04-07,cs.LG
+904.1227,Learning convex bodies is hard,6,2009-04-09,cs.LG cs.CG
+904.1579,Online prediction of ovarian cancer,0,2009-04-10,cs.AI cs.LG
+904.1888,On Fodor on Darwin on Evolution,3,2009-09-30,cs.NE cs.LG
+904.2037,Boosting through Optimization of Margin Distributions,2,2010-01-06,cs.LG cs.CV
+904.216,Inferring Dynamic Bayesian Networks using Frequent Episode Mining,0,2009-04-15,cs.LG
+904.232,"Why Global Performance is a Poor Metric for Verifying Convergence of
+  Multi-agent Learning",4,2009-04-16,cs.MA cs.LG
+904.2595,A Methodology for Learning Players' Styles from Game Records,4,2009-04-20,cs.AI cs.LG
+904.2623,Exponential Family Graph Matching and Ranking,7,2009-06-05,cs.LG cs.AI
+904.3151,"Efficient Construction of Neighborhood Graphs by the Multiple Sorting
+  Method",5,2009-04-22,cs.DS cs.LG
+904.3352,"Optimistic Initialization and Greediness Lead to Polynomial Time
+  Learning in Factored MDPs - Extended Version",4,2009-04-23,cs.AI cs.LG
+904.3664,Introduction to Machine Learning: Class Notes 67577,1,2009-04-24,cs.LG
+904.3667,Considerations upon the Machine Learning Technologies,1,2009-04-24,cs.LG cs.AI
+904.4608,"Temporal data mining for root-cause analysis of machine faults in
+  automotive assembly lines",0,2009-04-30,cs.LG
+904.4774,"Dictionary Identification - Sparse Matrix-Factorisation via
+  $\ell_1$-Minimisation",-1,2010-03-01,cs.IT cs.LG math.IT
+905.1546,Fast and Near-Optimal Matrix Completion via Randomized Basis Pursuit,-1,2009-05-15,cs.IT cs.LG math.IT
+905.2347,Combining Supervised and Unsupervised Learning for GIS Classification,7,2009-05-15,cs.LG
+905.2639,"Information-theoretic limits of selecting binary graphical models in
+  high dimensions",0,2009-05-19,cs.IT cs.LG math.IT math.ST stat.TH
+905.2997,Average-Case Active Learning with Costs,-1,2009-05-20,cs.LG
+905.3347,Information Distance in Multiples,5,2009-05-21,cs.CV cs.LG
+905.3369,Learning Nonlinear Dynamic Models,0,2009-06-03,cs.AI cs.LG
+905.3428,"Finding Anomalous Periodic Time Series: An Application to Catalogs of
+  Periodic Variable Stars",0,2009-06-19,cs.LG astro-ph.IM physics.data-an
+905.3527,Quantum Annealing for Clustering,-1,2009-05-28,cond-mat.dis-nn cond-mat.stat-mech cs.LG quant-ph
+905.3528,Quantum Annealing for Variational Bayes Inference,-1,2009-05-28,cond-mat.dis-nn cond-mat.stat-mech cs.LG quant-ph
+905.364,"Coevolutionary Genetic Algorithms for Establishing Nash Equilibrium in
+  Symmetric Cournot Games",4,2010-05-13,cs.GT cs.LG
+905.4022,Transfer Learning Using Feature Selection,1,2009-05-26,cs.LG
+906.0052,A Minimum Description Length Approach to Multitask Feature Selection,1,2009-06-02,cs.LG cs.AI
+906.047,An optimal linear separator for the Sonar Signals Classification task,2,2009-06-03,cs.LG
+906.0861,Using Genetic Algorithms for Texts Classification Problems,1,2009-06-05,cs.LG cs.NE
+906.0872,Fast Weak Learner Based on Genetic Algorithm,2,2009-06-05,cs.LG cs.NE
+906.1713,Feature Reinforcement Learning: Part I: Unstructured MDPs,4,2009-12-30,cs.LG cs.AI cs.IT math.IT
+906.1814,Large-Margin kNN Classification Using a Deep Encoder Network,1,2009-06-11,cs.LG cs.AI
+906.2635,"Bayesian History Reconstruction of Complex Human Gene Clusters on a
+  Phylogeny",0,2010-01-25,cs.LG
+906.3923,Bayesian Forecasting of WWW Traffic on the Time Varying Poisson Model,8,2009-12-03,cs.NI cs.LG
+906.4032,Bayesian two-sample tests,0,2009-06-23,cs.LG
+906.4172,Rough Set Model for Discovering Hybrid Association Rules,0,2009-06-24,cs.DB cs.LG
+906.4539,Learning with Spectral Kernels and Heavy-Tailed Data,2,2010-05-11,cs.LG cs.DS
+906.4582,On landmark selection and sampling in high-dimensional data analysis,5,2010-04-20,stat.ML cs.CV cs.LG
+906.4663,"Acquiring Knowledge for Evaluation of Teachers Performance in Higher
+  Education using a Questionnaire",1,2009-06-26,cs.LG
+906.511,"Statistical Analysis of Privacy and Anonymity Guarantees in Randomized
+  Security Protocol Implementations",9,2009-06-30,cs.CR cs.LG
+906.5151,Unsupervised Search-based Structured Prediction,1,2009-06-30,cs.LG
+907.0229,A new model of artificial neuron: cyberneuron and its use,1,2009-07-02,cs.NE cs.LG
+907.0453,Random DFAs are Efficiently PAC Learnable,2,2009-07-20,cs.LG
+907.0746,Open Problems in Universal Induction & Intelligence,3,2010-12-30,cs.AI cs.IT cs.LG math.IT
+907.0783,Bayesian Multitask Learning with Latent Hierarchies,1,2009-07-07,cs.LG
+907.0784,Cross-Task Knowledge-Constrained Self Training,1,2009-07-07,cs.LG cs.CL
+907.0786,Search-based Structured Prediction,1,2009-07-07,cs.LG cs.CL
+907.0808,"A Bayesian Model for Supervised Clustering with the Dirichlet Process
+  Prior",0,2009-07-07,cs.LG
+907.0809,"Learning as Search Optimization: Approximate Large Margin Methods for
+  Structured Prediction",1,2009-07-07,cs.LG cs.CL
+907.1054,Learning Gaussian Mixtures with Arbitrary Separation,0,2010-05-14,cs.LG cs.DS
+907.1812,Fast search for Dirichlet process mixture models,0,2009-07-13,cs.LG
+907.1814,Bayesian Query-Focused Summarization,1,2009-07-13,cs.CL cs.IR cs.LG
+907.1815,Frustratingly Easy Domain Adaptation,1,2009-07-13,cs.LG cs.CL
+907.1916,Learning Equilibria in Games by Stochastic Distributed Algorithms,4,2009-07-14,cs.GT cs.LG
+907.2079,An Augmented Lagrangian Approach for Sparse Principal Component Analysis,-1,2009-07-14,math.OC cs.LG math.ST stat.AP stat.CO stat.ME stat.ML stat.TH
+908.005,Online Learning for Matrix Factorization and Sparse Coding,-1,2010-02-11,stat.ML cs.LG math.OC
+908.0319,Regret Bounds for Opportunistic Channel Access,3,2009-08-04,stat.ML cs.AI cs.LG cs.NI
+908.057,The Infinite Hierarchical Factor Regression Model,0,2009-08-06,cs.LG stat.ML
+908.0572,Streamed Learning: One-Pass SVMs,2,2009-08-06,cs.LG stat.ML
+908.0772,Online Learning of Assignments that Maximize Submodular Functions,3,2009-08-07,cs.LG cs.DS
+908.0939,Clustering for Improved Learning in Maze Traversal Problem,4,2009-08-07,cs.LG
+908.0984,"An Application of Bayesian classification to Interval Encoded Temporal
+  mining with prioritized items",0,2009-08-10,cs.DB cs.LG
+908.1769,Approximating the Permanent with Belief Propagation,0,2009-08-13,cs.LG cs.IT math.IT
+908.3265,Rate Constrained Random Access over a Fading Channel,-1,2009-08-25,cs.GT cs.LG cs.NI
+908.3706,"Uncovering delayed patterns in noisy and irregularly sampled time
+  series: an astronomy application",8,2009-08-27,astro-ph.CO astro-ph.IM cs.LG cs.NE
+908.4144,ABC-LogitBoost for Multi-class Classification,2,2009-08-31,cs.LG cs.AI
+909.04,Rare-Allele Detection Using Compressed Se(que)nsing,0,2009-09-03,q-bio.GN cs.IT cs.LG math.IT q-bio.QM stat.AP stat.ML
+909.0635,Advances in Feature Selection with Mutual Information,2,2009-09-04,cs.LG cs.IT math.IT
+909.0638,Median topographic maps for biomedical data sets,5,2009-09-04,cs.LG q-bio.QM
+909.0801,A Monte Carlo AIXI Approximation,4,2010-12-30,cs.AI cs.IT cs.LG math.IT
+909.0844,"High-Dimensional Non-Linear Variable Selection through Hierarchical
+  Kernel Learning",5,2009-09-08,cs.LG math.ST stat.TH
+909.1062,New Approximation Algorithms for Minimum Enclosing Convex Shapes,6,2010-09-16,cs.CG cs.DS cs.LG
+909.1334,Lower Bounds for BMRM and Faster Rates for Training SVMs,2,2009-09-09,cs.LG cs.AI cs.DS
+909.1776,"Sailing the Information Ocean with Awareness of Currents: Discovery and
+  Application of Source Dependence",1,2009-09-15,cs.DB cs.LG
+909.1933,"Chromatic PAC-Bayes Bounds for Non-IID Data: Applications to Ranking and
+  Stationary $\beta$-Mixing Processes",2,2010-06-09,cs.LG math.ST stat.ML stat.TH
+909.2194,Approximate Nearest Neighbor Search through Comparisons,5,2009-09-14,cs.DS cs.DB cs.LG
+909.2934,A Convergent Online Single Time Scale Actor Critic Algorithm,4,2009-09-17,cs.LG cs.AI
+909.3123,Median K-flats for hybrid linear modeling with many outliers,7,2010-05-10,cs.CV cs.LG
+909.3593,Exploiting Unlabeled Data to Enhance Ensemble Diversity,2,2010-09-28,cs.LG cs.AI
+909.3606,Extension of Path Probability Method to Approximate Inference over Time,8,2009-09-22,cs.LG cs.CV
+909.3609,Randomized Algorithms for Large scale SVMs,2,2009-09-22,cs.LG
+909.4588,Discrete MDL Predicts in Total Variation,3,2010-12-30,math.PR cs.IT cs.LG math.IT math.ST stat.ML stat.TH
+909.4603,Scalable Inference for Latent Dirichlet Allocation,1,2009-09-28,cs.LG
+909.5,Eignets for function approximation on manifolds,5,2009-09-29,cs.LG cs.NA cs.NE
+909.5457,Guaranteed Rank Minimization via Singular Value Projection,-1,2009-10-20,cs.LG cs.IT math.IT
+910.0112,Finding Associations and Computing Similarity via Biased Pair Sampling,0,2010-02-17,cs.DS cs.DB cs.LG
+910.0349,Post-Processing of Discovered Association Rules Using Ontologies,0,2009-10-05,cs.LG
+910.0483,Statistical Decision Making for Authentication and Intrusion Detection,9,2009-12-26,stat.ML cs.LG stat.AP
+910.061,Regularization Techniques for Learning with Matrices,5,2010-10-19,cs.LG stat.ML
+910.0668,"Variable sigma Gaussian processes: An expectation propagation
+  perspective",0,2010-02-23,cs.LG
+910.082,"Prediction of Zoonosis Incidence in Human using Seasonal Auto Regressive
+  Integrated Moving Average (SARIMA)",0,2009-10-08,cs.LG q-bio.QM
+910.0902,Reduced-Rank Hidden Markov Models,0,2009-12-23,cs.LG cs.AI
+910.0921,"Low-rank Matrix Completion with Noisy Observations: a Quantitative
+  Comparison",-1,2009-11-04,cs.LG cs.NA
+910.1273,"Adaboost with ""Keypoint Presence Features"" for Real-Time Vehicle Visual
+  Detection",8,2009-10-08,cs.CV cs.LG
+910.1293,Introducing New AdaBoost Features for Real-Time Vehicle Detection,8,2009-10-08,cs.CV cs.LG
+910.1294,Visual object categorization with new keypoint-based adaBoost features,8,2009-10-08,cs.CV cs.LG
+910.165,"Local and global approaches of affinity propagation clustering for large
+  scale data",7,2009-10-12,cs.LG cs.CV
+910.2034,"Strategies for online inference of model-based clustering in large and
+  growing networks",7,2010-11-11,stat.AP cs.LG
+910.224,"Repeated Auctions with Learning for Spectrum Access in Cognitive Radio
+  Networks",-1,2009-10-14,cs.IT cs.LG math.IT math.OC
+910.2279,Positive Semidefinite Metric Learning with Boosting,5,2009-10-14,cs.CV cs.LG
+910.254,Effectiveness and Limitations of Statistical Spam Filters,9,2009-10-15,cs.LG
+910.3713,On Learning Finite-State Quantum Sources,-1,2009-10-21,quant-ph cs.LG
+910.4627,Self-concordant analysis for logistic regression,6,2009-10-27,cs.LG math.ST stat.TH
+910.4683,Competing with Gaussian linear experts,3,2010-05-12,cs.LG
+910.5454,"The Cyborg Astrobiologist: Testing a Novelty-Detection Algorithm on Two
+  Mobile Exploration Systems at Rivas Vaciamadrid in Spain and at the Mars
+  Desert Research Station in Utah",8,2010-01-08,cs.CV astro-ph.EP astro-ph.IM cs.LG stat.ML
+910.5461,Anomaly Detection with Score functions based on Nearest Neighbor Graphs,0,2009-10-29,cs.LG
+910.5761,Which graphical models are difficult to learn?,0,2009-11-07,stat.ML cond-mat.stat-mech cs.LG
+910.5932,Metric and Kernel Learning using a Linear Transformation,5,2009-11-02,cs.LG cs.CV cs.IR
+911.0225,"A Mirroring Theorem and its Application to a New Method of Unsupervised
+  Hierarchical Pattern Classification",1,2009-11-03,cs.LG
+911.046,Feature-Weighted Linear Stacking,2,2009-11-04,cs.LG cs.AI
+911.0485,"Novel Intrusion Detection using Probabilistic Neural Network and
+  Adaptive Boosting",9,2009-11-04,cs.NE cs.LG
+911.0645,Bayes estimators for phylogenetic reconstruction,0,2009-11-22,q-bio.PE cs.LG q-bio.QM
+911.1174,Sharp Dichotomies for Regret Minimization in Metric Spaces,3,2009-11-09,cs.DS cs.LG
+911.1386,Machine Learning: When and Where the Horses Went Astray?,1,2009-11-10,cs.AI cs.LG
+911.2381,Analytical Determination of Fractal Structure in Stochastic Time Series,0,2009-11-13,physics.data-an cond-mat.stat-mech cs.LG nlin.CD stat.ME
+911.3298,"Understanding the Principles of Recursive Neural networks: A Generative
+  Approach to Tackle Model Complexity",1,2009-11-18,cs.NE cs.LG
+911.3304,Keystroke Dynamics Authentication For Collaborative Systems,8,2009-11-18,cs.LG
+911.4262,Towards Industrialized Conception and Production of Serious Games,4,2009-11-24,cs.LG cs.HC
+911.5104,A Bayesian Rule for Adaptive Control based on Causal Interventions,4,2009-12-31,cs.AI cs.LG
+911.5372,Maximin affinity learning of image segmentation,0,2009-12-01,cs.CV cs.AI cs.LG cs.NE
+911.5703,Hierarchies in Dictionary Definition Space,1,2009-12-01,cs.CL cs.LG
+911.5708,"Learning in a Large Function Space: Privacy-Preserving Mechanisms for
+  SVM Learning",9,2009-12-01,cs.LG cs.CR cs.DB
+912.0086,Learning Mixtures of Gaussians using the k-means Algorithm,0,2009-12-02,cs.LG
+912.0572,Isometric Multi-Manifolds Learning,5,2009-12-04,cs.LG cs.CV
+912.0779,Training a Large Scale Classifier with the Quantum Adiabatic Algorithm,-1,2009-12-07,quant-ph cs.LG
+912.1007,Designing Kernel Scheme for Classifiers Fusion,2,2009-12-08,cs.LG cs.NE
+912.1009,Biogeography based Satellite Image Classification,8,2009-12-08,cs.CV cs.LG
+912.1014,An ensemble approach for feature selection of Cyber Attack Dataset,9,2009-12-08,cs.CR cs.LG
+912.1128,How to Explain Individual Classification Decisions,0,2009-12-08,stat.ML cs.LG
+912.1198,"Delay-Optimal Power and Subcarrier Allocation for OFDMA Systems via
+  Stochastic Approximation",-1,2009-12-08,cs.LG
+912.1822,"Association Rule Pruning based on Interestingness Measures with
+  Clustering",0,2009-12-10,cs.LG
+912.183,"Gesture Recognition with a Focus on Important Actions by Using a Path
+  Searching Method in Weighted Graph",8,2009-12-10,cs.CV cs.LG
+912.2302,"Synthesis of supervised classification algorithm using intelligent and
+  statistical tools",8,2009-12-14,cs.CV cs.LG
+912.2314,Early Detection of Breast Cancer using SVM Classifier Technique,0,2009-12-14,cs.LG
+912.2385,Closing the Learning-Planning Loop with Predictive State Representations,4,2009-12-15,cs.LG cs.AI
+912.2709,"The Gaussian Surface Area and Noise Sensitivity of Degree-$d$
+  Polynomials",6,2009-12-15,cs.CC cs.LG
+912.2843,"Intrusion Detection In Mobile Ad Hoc Networks Using GA Based Feature
+  Selection",9,2010-06-01,cs.NE cs.CR cs.LG
+912.3983,"Performance Analysis of AIM-K-means & K-means in Quality Cluster
+  Generation",7,2009-12-22,cs.LG
+912.4473,Learning to Predict Combinatorial Structures,2,2010-06-29,cs.LG cs.AI
+912.5029,"Complexity of stochastic branch and bound methods for belief tree search
+  in Bayesian reinforcement learning",4,2009-12-31,cs.LG cs.AI
+912.541,A survey of statistical network models,7,2009-12-31,stat.ME cs.LG physics.soc-ph q-bio.MN stat.ML
+1001.0405,Optimal Query Complexity for Reconstructing Hypergraphs,7,2010-01-05,cs.LG
+1001.07,Vandalism Detection in Wikipedia: a Bag-of-Words Classifier Approach,1,2010-01-06,cs.LG cs.CY cs.IR
+1001.0879,Linear Probability Forecasting,2,2010-01-07,cs.LG
+1001.1009,"Multi-path Probabilistic Available Bandwidth Estimation through Bayesian
+  Active Learning",-1,2010-01-08,cs.NI cs.LG
+1001.102,"An Empirical Evaluation of Four Algorithms for Multi-Class
+  Classification: Mart, ABC-Mart, Robust LogitBoost, and ABC-LogitBoost",2,2010-01-08,cs.LG cs.AI cs.CV
+1001.1079,Measuring Latent Causal Structure,0,2010-01-08,cs.LG
+1001.2605,An Explicit Nonlinear Mapping for Manifold Learning,5,2010-01-18,cs.CV cs.LG
+1001.2709,Kernel machines with two layers and multiple kernel learning,5,2010-01-18,cs.LG cs.AI
+1001.2813,"A Monte Carlo Algorithm for Universally Optimal Bayesian Sequence
+  Prediction and Planning",4,2010-01-19,nlin.AO cond-mat.dis-nn cs.AI cs.LG stat.ML
+1001.3478,"Role of Interestingness Measures in CAR Rule Ordering for Associative
+  Classifier: An Empirical Approach",0,2010-03-25,cs.LG
+1001.414,"SVM-based Multiview Face Recognition by Generalization of Discriminant
+  Analysis",5,2010-01-26,cs.CV cs.LG
+1001.4301,"Probabilistic Approach to Neural Networks Computation Based on Quantum
+  Probability Model Probabilistic Principal Subspace Analysis Example",-1,2010-01-26,cs.NE cs.LG
+1002.0383,Feature Level Clustering of Large Biometric Database,8,2010-02-03,cs.CV cs.DB cs.LG
+1002.0416,"Fusion of Multiple Matchers using SVM for Offline Signature
+  Identification",8,2010-02-04,cs.CV cs.LG
+1002.0709,Aggregating Algorithm competing with Banach lattices,6,2010-02-04,cs.LG
+1002.0757,"Prequential Plug-In Codes that Achieve Optimal Redundancy Rates even if
+  the Model is Wrong",2,2010-02-04,cs.IT cs.LG math.IT math.ST stat.TH
+1002.1144,A CHAID Based Performance Prediction Model in Educational Data Mining,1,2010-02-08,cs.LG
+1002.1156,"Dimensionality Reduction: An Empirical Study on the Usability of IFE-CF
+  (Independent Feature Elimination- by C-Correlation and F-Correlation)
+  Measures",5,2010-02-10,cs.LG
+1002.148,"A Minimum Relative Entropy Controller for Undiscounted Markov Decision
+  Processes",4,2010-02-09,cs.AI cs.LG cs.RO
+1002.1782,Online Distributed Sensor Selection,9,2010-05-14,cs.LG
+1002.2044,"On the Stability of Empirical Risk Minimization in the Presence of
+  Multiple Risk Minimizers",2,2010-02-11,cs.LG
+1002.205,Intrinsic dimension estimation of data by principal component analysis,5,2010-02-11,cs.CV cs.LG
+1002.2171,"Reverse Engineering Financial Markets with Majority and Minority Games
+  using Genetic Algorithms",0,2010-02-11,q-fin.TR cs.LG cs.MA
+1002.224,"A Generalization of the Chow-Liu Algorithm and its Application to
+  Statistical Learning",0,2010-02-12,cs.IT cs.AI cs.LG math.IT
+1002.2425,"Application of k Means Clustering algorithm for prediction of Students
+  Academic Performance",7,2010-02-12,cs.LG cs.CY
+1002.278,"Collaborative Filtering in a Non-Uniform World: Learning with the
+  Weighted Trace Norm",1,2010-02-16,cs.LG
+1002.3086,Convergence of Bayesian Control Rule,4,2010-02-17,cs.AI cs.LG
+1002.3345,Interactive Submodular Set Cover,6,2010-05-24,cs.LG
+1002.4007,"Word level Script Identification from Bangla and Devanagri Handwritten
+  Texts mixed with Roman Script",8,2010-03-25,cs.LG
+1002.404,"Handwritten Bangla Basic and Compound character recognition using MLP
+  and SVM classifier",8,2010-03-25,cs.CV cs.LG
+1002.4046,Supervised Classification Performance of Multispectral Images,8,2010-03-23,cs.LG cs.CV
+1002.4658,"Principal Component Analysis with Contaminated Data: The High
+  Dimensional Case",-1,2010-05-14,stat.ML cs.LG stat.ME
+1002.4802,Gaussian Process Structural Equation Models with Latent Variables,0,2010-03-15,cs.LG stat.ML
+1002.4862,Less Regret via Online Conditioning,3,2010-02-26,cs.LG cs.AI
+1002.4908,Adaptive Bound Optimization for Online Convex Optimization,3,2010-07-08,cs.LG
+1003.0024,Asymptotic Analysis of Generative Semi-Supervised Learning,-1,2010-03-02,cs.LG
+1003.0034,A New Understanding of Prediction Markets Via No-Regret Learning,3,2010-03-02,cs.AI cs.LG
+1003.0079,Non-Sparse Regularization for Multiple Kernel Learning,5,2010-10-28,cs.LG stat.ML
+1003.012,Learning from Logged Implicit Exploration Data,3,2010-06-15,cs.LG cs.AI
+1003.0205,Detecting Weak but Hierarchically-Structured Patterns in Networks,7,2010-03-02,cs.IT cs.LG math.IT math.ST stat.TH
+1003.047,"Unsupervised Supervised Learning II: Training Margin Based Classifiers
+  without Labels",-1,2010-07-23,cs.LG
+1003.0516,Model Selection with the Loss Rank Principle,2,2010-10-04,cs.LG
+1003.0529,A Unified Algorithmic Framework for Multi-Dimensional Scaling,5,2010-03-31,cs.LG cs.CG cs.CV
+1003.0691,"Statistical and Computational Tradeoffs in Stochastic Composite
+  Likelihood",1,2010-03-04,cs.LG
+1003.0696,Exponential Family Hybrid Semi-Supervised Learning,-1,2010-03-04,cs.LG
+1003.102,Learning by random walks in the weight space of the Ising perceptron,1,2010-08-13,cond-mat.dis-nn cond-mat.stat-mech cs.LG q-bio.NC
+1003.1141,From Frequency to Meaning: Vector Space Models of Semantics,1,2010-03-08,cs.CL cs.IR cs.LG
+1003.1354,Faster Rates for training Max-Margin Markov Networks,6,2010-03-09,cs.LG cs.CC
+1003.145,"A New Clustering Approach based on Page's Path Similarity for Navigation
+  Patterns Mining",1,2010-04-28,cs.LG
+1003.1499,"Evaluation of E-Learners Behaviour using Different Fuzzy Clustering
+  Models: A Comparative Study",7,2010-03-09,cs.CY cs.LG
+1003.151,"Hierarchical Web Page Classification Based on a Topic Model and
+  Neighboring Pages Integration",1,2010-04-28,cs.LG
+1003.1795,"A Survey of Na\""ive Bayes Machine Learning approach in Text Document
+  Classification",1,2010-03-10,cs.LG cs.IR
+1003.2218,Supermartingales in Prediction with Expert Advice,3,2010-03-12,cs.LG
+1003.2471,Structure-Aware Stochastic Control for Transmission Scheduling,-1,2010-03-15,cs.LG cs.IT cs.MM math.IT
+1003.2586,Inductive Logic Programming in Databases: from Datalog to DL+log,1,2010-03-15,cs.LO cs.AI cs.DB cs.LG
+1003.2751,Near-Optimal Evasion of Convex-Inducing Classifiers,9,2010-03-16,cs.LG cs.CR
+1003.3279,A New Heuristic for Feature Selection by Consistent Biclustering,7,2010-03-18,cs.LG cs.DM math.CO
+1003.3821,A Formal Approach to Modeling the Memory of a Living Organism,1,2010-03-22,cs.AI cs.DS cs.LG q-bio.NC
+1003.4079,"Gene Expression Data Knowledge Discovery using Global and Local
+  Clustering",7,2010-03-28,cs.CE cs.LG q-bio.GN
+1003.4781,Large Margin Boltzmann Machines and Large Margin Sigmoid Belief Networks,7,2010-03-26,cs.LG cs.AI cs.CV
+1003.4944,"Incorporating Side Information in Probabilistic Matrix Factorization
+  with Gaussian Processes",1,2010-03-26,stat.ML cs.LG
+1003.5623,Spoken Language Identification Using Hybrid Feature Extraction Methods,8,2010-03-31,cs.SD cs.LG
+1003.5627,"Wavelet-Based Mel-Frequency Cepstral Coefficients for Speaker
+  Identification using Hidden Markov Models",8,2010-03-31,cs.SD cs.LG
+1003.5749,"Etiqueter un corpus oral par apprentissage automatique \`a l'aide de
+  connaissances linguistiques",1,2010-03-31,cs.LG cs.CL
+1003.5865,"Offline Signature Identification by Fusion of Multiple Classifiers using
+  Statistical Learning Theory",8,2010-03-31,cs.CV cs.LG
+1004.0456,"Exploratory Analysis of Functional Data via Clustering and Optimal
+  Segmentation",0,2010-04-06,stat.ML cs.LG
+1004.0515,"Recognizing Combinations of Facial Action Units with Different Intensity
+  Using a Mixture of Hidden Markov Models and Neural Network",8,2010-04-06,cs.CV cs.LG
+1004.0517,"Multilinear Biased Discriminant Analysis: A Novel Method for Facial
+  Action Unit Representation",5,2010-04-06,cs.CV cs.LG
+1004.0567,"Using Rough Set and Support Vector Machine for Network Intrusion
+  Detection",9,2010-07-15,cs.LG cs.CR cs.NI
+1004.0755,"Extended Two-Dimensional PCA for Efficient Face Representation and
+  Recognition",5,2010-04-07,cs.CV cs.LG
+1004.1003,Message-Passing Inference on a Factor Graph for Collaborative Filtering,1,2010-04-08,cs.IT cs.LG math.IT
+1004.1061,On Tsallis Entropy Bias and Generalized Maximum Entropy Models,3,2010-04-08,cs.LG cond-mat.stat-mech cs.AI cs.IT math.IT
+1004.123,"Ontology-supported processing of clinical text using medical knowledge
+  integration for multi-label classification of diagnosis coding",0,2010-04-09,cs.LG cs.AI
+1004.1743,"An Analytical Study on Behavior of Clusters Using K Means, EM and K*
+  Means Algorithm",7,2010-04-13,cs.LG cs.IR
+1004.1982,State-Space Dynamics Distance for Clustering Sequential Data,0,2010-04-13,cs.LG
+1004.2316,"Asymptotic Equivalence of Bayes Cross Validation and Widely Applicable
+  Information Criterion in Singular Learning Theory",2,2010-10-15,cs.LG
+1004.3334,Generation and Interpretation of Temporal Decision Rules,0,2010-04-21,cs.LG
+1004.3814,Bregman Distance to L1 Regularized Logistic Regression,6,2010-04-23,cs.LG
+1004.4223,Settling the Polynomial Learnability of Mixtures of Gaussians,0,2010-04-27,cs.LG cs.DS
+1004.4421,Efficient Learning with Partially Observed Attributes,0,2010-04-29,cs.LG
+1004.4864,Polynomial Learning of Distribution Families,0,2010-05-13,cs.LG cs.DS
+1004.5194,Clustering processes,0,2010-05-31,cs.LG cs.IT math.IT stat.ML
+1004.5326,Designing neural networks that process mean values of random variables,0,2010-04-30,cond-mat.dis-nn cs.AI cs.LG
+1005.0047,A Geometric View of Conjugate Priors,0,2010-05-04,cs.LG
+1005.0125,Adaptive Bases for Reinforcement Learning,4,2010-05-04,cs.LG cs.AI
+1005.0188,Generative and Latent Mean Map Kernels,5,2010-05-04,cs.LG stat.ML
+1005.039,Machine Learning for Galaxy Morphology Classification,8,2010-06-02,astro-ph.GA cs.LG
+1005.0437,A Unifying View of Multiple Kernel Learning,5,2010-05-05,stat.ML cs.LG
+1005.053,"Feature Selection with Conjunctions of Decision Stumps and Learning from
+  Microarray Data",0,2010-05-05,cs.LG cs.AI stat.ML
+1005.0794,Active Learning for Hidden Attributes in Networks,5,2010-05-25,stat.ML cond-mat.stat-mech cs.IT cs.LG math.IT physics.soc-ph
+1005.0897,The Complex Gaussian Kernel LMS algorithm,5,2010-05-07,cs.LG
+1005.0902,Extension of Wirtinger Calculus in RKH Spaces and the Complex Kernel LMS,5,2010-05-26,cs.LG
+1005.112,Estimating small moments of data stream in nearly optimal space-time,6,2010-06-21,cs.DS cs.LG
+1005.1918,Prediction with Expert Advice under Discounted Loss,3,2010-06-07,cs.LG
+1005.2364,"A Short Introduction to Model Selection, Kolmogorov Complexity and
+  Minimum Description Length (MDL)",2,2010-05-17,cs.LG cs.CC
+1005.2603,"Eigenvectors for clustering: Unipartite, bipartite, and directed graph
+  cases",7,2010-07-13,cs.LG math.SP
+1005.3579,"Graph-Structured Multi-task Regression and an Efficient Optimization
+  Method for General Fused Lasso",6,2010-05-21,stat.ML cs.LG math.OC
+1005.3681,Learning Kernel-Based Halfspaces with the Zero-One Loss,6,2010-08-03,cs.LG
+1005.517,Wirtinger's Calculus in general Hilbert Spaces,5,2010-06-02,cs.LG math.CV
+1005.5253,"Using Soft Constraints To Learn Semantic Models Of Descriptions Of
+  Shapes",1,2010-05-31,cs.CL cs.AI cs.HC cs.LG
+1005.5337,Using a Kernel Adatron for Object Classification with RCS Data,8,2010-05-31,cs.LG stat.ML
+1005.5462,On the clustering aspect of nonnegative matrix factorization,-1,2010-06-15,cs.LG
+1005.5556,"Empirical learning aided by weak domain knowledge in the form of feature
+  importance",0,2010-06-04,cs.LG cs.AI cs.NE
+1005.5581,Multi-View Active Learning in the Non-Realizable Case,-1,2010-11-01,cs.LG
+1006.0375,Information theoretic model validation for clustering,7,2010-06-03,cs.IT cs.LG math.IT stat.ML
+1006.1328,Uncovering the Riffled Independence Structure of Rankings,1,2010-06-08,cs.LG cs.AI stat.AP stat.ML
+1006.1746,Calibration and Internal no-Regret with Partial Monitoring,3,2010-07-28,cs.GT cs.LG stat.ML
+1006.2156,Dyadic Prediction Using a Latent Feature Log-Linear Model,1,2010-06-14,cs.LG
+1006.2588,Agnostic Active Learning Without Constraints,-1,2010-06-15,cs.LG
+1006.3679,Segmentation of Natural Images by Texture and Boundary Compression,0,2010-06-21,cs.CV cs.IT cs.LG math.IT
+1006.378,"Least Squares Superposition Codes of Moderate Dictionary Size, Reliable
+  at Rates up to Capacity",-1,2010-06-21,cs.IT cs.LG math.IT math.ST stat.TH
+1006.387,"Toward Fast Reliable Communication at Rates Near Capacity with Gaussian
+  Noise",-1,2010-06-22,cs.IT cs.LG math.IT math.ST stat.TH
+1006.454,"A Novel Rough Set Reduct Algorithm for Medical Domain Based on Bee
+  Colony Optimization",7,2010-06-24,cs.LG cs.AI cs.NE
+1006.4832,MINLIP for the Identification of Monotone Wiener Systems,0,2010-06-25,cs.LG
+1006.499,GraphLab: A New Framework for Parallel Machine Learning,7,2010-06-28,cs.LG cs.DC
+1006.5051,Fast ABC-Boost for Multi-Class Classification,2,2010-06-28,cs.LG stat.ML
+1006.506,Learning sparse gradients for variable selection and dimension reduction,5,2010-07-02,stat.ML cs.LG stat.ME
+1006.5086,Split Bregman method for large scale fused Lasso,6,2010-06-29,stat.CO cs.LG math.OC
+1006.509,"PAC learnability of a concept class under non-atomic measures: a problem
+  by Vidyasagar",2,2010-11-08,cs.LG
+1006.5188,Feature Construction for Relational Sequence Learning,1,2010-06-29,cs.AI cs.LG
+1006.5261,Data Stream Clustering: Challenges and Issues,2,2010-06-29,cs.DB cs.LG
+1006.5367,The Link Prediction Problem in Bipartite Networks,7,2010-07-27,cs.LG physics.soc-ph
+1007.038,Additive Non-negative Matrix Factorization for Missing Data,-1,2010-07-05,cs.NA cs.LG
+1007.0481,IMP: A Message-Passing Algorithmfor Matrix Completion,1,2010-07-06,cs.IT cs.LG math.IT
+1007.0484,Query Strategies for Evading Convex-Inducing Classifiers,9,2010-07-06,cs.LG cs.CR cs.GT
+1007.066,The Latent Bernoulli-Gauss Model for Data Analysis,0,2010-07-06,cs.LG
+1007.0824,"Filtrage vaste marge pour l'\'etiquetage s\'equentiel \`a noyaux de
+  signaux",0,2010-07-26,cs.LG
+1007.2049,Reinforcement Learning via AIXI Approximation,4,2010-10-04,cs.LG
+1007.2449,A Brief Introduction to Temporality and Causality,0,2010-07-16,cs.LG cs.AI
+1007.2958,A Machine Learning Approach to Recovery of Scene Geometry from Images,8,2010-07-20,cs.CV cs.LG
+1007.3564,Manifold Elastic Net: A Unified Framework for Sparse Dimension Reduction,5,2010-07-28,cs.LG stat.ML
+1007.3799,Adapting to the Shifting Intent of Search Queries,1,2010-07-23,cs.LG
+1007.3858,CHR(PRISM)-based Probabilistic Logic Learning,1,2010-07-23,cs.PL cs.AI cs.LG cs.LO
+1007.5133,"Comparison of Support Vector Machine and Back Propagation Neural Network
+  in Evaluating the Enterprise Financial Distress",0,2010-07-30,cs.LG
+1008.0336,Close Clustering Based Automated Color Image Annotation,1,2010-08-03,cs.LG
+1008.0528,"Bounded Coordinate-Descent for Biological Sequence Classification in
+  High Dimensional Predictor Space",0,2010-08-04,cs.LG
+1008.1398,Semi-Supervised Kernel PCA,5,2010-08-10,cs.LG
+1008.1643,A Learning Algorithm based on High School Teaching Wisdom,1,2010-12-14,cs.AI cs.LG
+1008.3187,"Polynomial-Time Approximation Schemes for Knapsack and Related Counting
+  Problems using Branching Programs",6,2010-08-20,cs.DS cs.CC cs.LG
+1008.3585,"Ultrametric and Generalized Ultrametric in Computational Logic and in
+  Data Analysis",1,2010-08-24,cs.LO cs.LG stat.ML
+1008.422,Structured sparsity-inducing norms through submodular functions,6,2010-11-15,cs.LG math.OC stat.ML
+1008.4232,"Online Learning in Case of Unbounded Losses Using the Follow Perturbed
+  Leader Algorithm",3,2010-08-26,cs.LG
+1008.4406,"Structural Solutions to Dynamic Scheduling for Multimedia Transmission
+  in Unknown Wireless Environments",-1,2010-08-27,cs.MM cs.LG cs.SY
+1008.4532,Switching between Hidden Markov Models using Fixed Share,3,2010-08-27,cs.LG
+1008.4654,"Freezing and Sleeping: Tracking Experts that Learn by Evolving Past
+  Posteriors",3,2010-08-30,cs.LG
+1008.4669,"An Architecture of Active Learning SVMs with Relevance Feedback for
+  Classifying E-mail",9,2010-08-30,cs.IR cs.LG
+1008.5078,Prediction by Compression,1,2010-08-31,cs.IT cs.AI cs.LG math.IT
+1008.5209,Network Flow Algorithms for Structured Sparsity,6,2010-09-02,cs.LG stat.ML
+1008.5386,Mixed Cumulative Distribution Networks,0,2010-09-01,stat.ML cs.LG
+1008.539,"Applications of Machine Learning Methods to Quantifying Phenotypic
+  Traits that Distinguish the Wild Type from the Mutant Arabidopsis Thaliana
+  Seedlings during Root Gravitropism",8,2010-09-06,q-bio.QM cs.CE cs.LG q-bio.GN
+1009.0117,"Exploring Language-Independent Emotional Acoustic Features via Feature
+  Selection",8,2010-09-02,cs.LG
+1009.0306,Fast Overlapping Group Lasso,6,2010-09-03,cs.LG
+1009.0499,A PAC-Bayesian Analysis of Graph Clustering and Pairwise Clustering,7,2010-09-03,cs.LG cs.DS stat.ML
+1009.0861,On the Estimation of Coherence,-1,2010-09-07,stat.ML cs.AI cs.LG
+1009.2566,Reinforcement Learning by Comparing Immediate Reward,4,2010-09-15,cs.LG
+1009.3346,Conditional Random Fields and Support Vector Machines: A Hybrid Approach,2,2010-09-20,cs.LG
+1009.3515,Safe Feature Elimination in Sparse Supervised Learning,6,2010-10-28,cs.LG math.OC
+1009.3589,Deep Self-Taught Learning for Handwritten Character Recognition,1,2010-09-21,cs.LG cs.CV cs.NE
+1009.3702,Totally Corrective Multiclass Boosting with Binary Weak Learners,2,2010-09-21,cs.LG
+1009.3711,Structural Learning of Attack Vectors for Generating Mutated XSS Attacks,9,2010-09-21,cs.SE cs.CR cs.LG
+1009.3802,Robust Low-Rank Subspace Segmentation with Semidefinite Guarantees,7,2010-10-11,cs.CV cs.IT cs.LG math.IT
+1009.3958,Approximate Inference and Stochastic Optimal Control,4,2010-09-22,cs.LG stat.ML
+1009.4574,A hybrid learning algorithm for text classification,1,2010-09-27,cs.NE cs.IR cs.LG
+1009.4582,Text Classification using the Concept of Association Rule of Data Mining,1,2010-09-27,cs.LG cs.DB cs.IR
+1009.4719,"A Fast Audio Clustering Using Vector Quantization and Second Order
+  Statistics",8,2010-09-27,cs.SD cs.LG
+1009.4766,Efficient L1/Lq Norm Regularization,6,2010-09-27,cs.LG
+1009.4791,"Multi-parametric Solution-path Algorithm for Instance-weighted Support
+  Vector Machines",2,2010-11-02,cs.LG
+1009.4972,Speaker Identification using MFCC-Domain Support Vector Machine,8,2010-09-28,cs.LG cs.SD
+1009.4976,"Text Classification using Association Rule with a Hybrid Concept of
+  Naive Bayes Classifier and Genetic Algorithm",1,2010-09-28,cs.IR cs.DB cs.LG
+1009.5761,Approximate Maximum A Posteriori Inference with Entropic Priors,0,2010-09-30,cs.SD cs.LG
+1009.5972,The Attentive Perceptron,1,2010-09-30,cs.LG
+1010.0056,"Online Learning in Opportunistic Spectrum Access: A Restless Bandit
+  Approach",3,2010-10-04,math.OC cs.LG
+1010.1888,"Multi-Objective Genetic Programming Projection Pursuit for Exploratory
+  Data Modeling",2,2010-10-12,cs.LG cs.NE
+1010.3467,"Fast Inference in Sparse Coding Algorithms with Applications to Object
+  Recognition",5,2010-10-19,cs.CV cs.LG
+1010.3484,"Hardness Results for Agnostically Learning Low-Degree Polynomial
+  Threshold Functions",6,2010-10-19,cs.LG
+1010.405,Efficient Matrix Completion with Gaussian Models,-1,2010-10-21,cs.LG
+1010.4207,Convex Analysis and Optimization with Submodular Functions: a Tutorial,6,2010-11-17,cs.LG math.OC stat.ML
+1010.4253,Large-Scale Clustering Based on Data Compression,9,2010-12-10,cs.LG
+1010.4408,Sublinear Optimization for Machine Learning,6,2010-10-22,cs.LG
+1010.4466,On the Foundations of Adversarial Single-Class Classification,9,2010-10-22,cs.LG cs.AI
+1010.6234,"Analysing the behaviour of robot teams through relational sequential
+  pattern mining",4,2010-11-01,cs.AI cs.LG cs.MA
+1011.0097,"Sparse Inverse Covariance Selection via Alternating Linearization
+  Methods",0,2010-11-02,cs.LG math.OC stat.ML
+1011.035,"Developing courses with HoloRena, a framework for scenario- and game
+  based e-learning environments",1,2010-11-02,cs.LG cs.HC cs.SE
+1011.0472,"Regularized Risk Minimization by Nesterov's Accelerated Gradient
+  Methods: Algorithmic Extensions and Empirical Studies",6,2010-11-03,cs.LG
+1011.1518,Robust Matrix Decomposition with Outliers,-1,2010-12-07,stat.ML cs.LG math.NA
+1011.1936,Blackwell Approachability and Low-Regret Learning are Equivalent,3,2010-11-10,cs.LG cs.GT
+1011.3728,PADDLE: Proximal Algorithm for Dual Dictionaries LEarning,5,2010-11-17,cs.LG cs.IT math.IT stat.ML
+1011.4748,"Combinatorial Network Optimization with Unknown Variables: Multi-Armed
+  Bandits with Linear Rewards",3,2010-11-23,math.OC cs.LG cs.NI math.PR
+1011.4752,"The Non-Bayesian Restless Multi-Armed Bandit: a Case of Near-Logarithmic
+  Regret",3,2010-11-23,math.OC cs.LG cs.NI math.PR
+1011.527,Classifying Clustering Schemes,7,2010-12-01,stat.ML cs.LG
+1011.5668,"On Theorem 2.3 in ""Prediction, Learning, and Games"" by Cesa-Bianchi and
+  Lugosi",3,2010-11-29,cs.LG
+1012.0498,Estimating Probabilities in Recommendation Systems,1,2010-12-03,cs.LG
+1012.0729,Agnostic Learning of Monomials by Halfspaces is Hard,6,2010-12-06,cs.CC cs.AI cs.LG
+1012.0742,Border Algorithms for Computing Hasse Diagrams of Arbitrary Lattices,1,2010-12-06,cs.AI cs.LG math.LO
+1012.137,Robust Distributed Online Prediction,9,2010-12-08,cs.LG math.OC
+1012.1552,"Bridging the Gap between Reinforcement Learning and Knowledge
+  Representation: A Logical Off- and On-Policy Framework",4,2010-12-08,cs.AI cs.LG cs.LO
+1012.2599,"A Tutorial on Bayesian Optimization of Expensive Cost Functions, with
+  Application to Active User Modeling and Hierarchical Reinforcement Learning",3,2010-12-14,cs.LG
+1012.4051,Survey & Experiment: Towards the Learning Accuracy,2,2010-12-21,cs.LG
+1012.4249,Travel Time Estimation Using Floating Car Data,8,2010-12-21,cs.LG
+astro-ph/0605042,How accurate are the time delay estimates in gravitational lensing?,8,2009-11-11,astro-ph cs.LG
+cond-mat/0511159,Learning by message-passing in networks of discrete synapses,1,2009-11-11,cond-mat.dis-nn cs.LG q-bio.NC
+cond-mat/0602183,Nonlinear parametric model for Granger causality of time series,0,2009-11-11,cond-mat.dis-nn cond-mat.stat-mech cs.LG physics.med-ph q-bio.QM
+cs/0010003,"Torque Ripple Minimization in a Switched Reluctance Drive by Neuro-Fuzzy
+  Compensation",8,2009-10-31,cs.RO cs.LG
+cs/0104007,Bootstrapping Syntax and Recursion using Alignment-Based Learning,1,2009-09-25,cs.LG cs.CL
+cs/0201005,Sharpening Occam's Razor,2,2009-09-29,cs.LG cond-mat.dis-nn cs.AI cs.CC math.PR physics.data-an
+cs/0205072,Unsupervised Learning of Morphology without Morphemes,1,2009-09-29,cs.CL cs.LG
+cs/0206006,Robust Feature Selection by Mutual Information Distributions,2,2008-06-26,cs.AI cs.LG
+cs/0307002,"AWESOME: A General Multiagent Learning Algorithm that Converges in
+  Self-Play and Learns a Best Response Against Stationary Opponents",4,2009-09-29,cs.GT cs.LG cs.MA
+cs/0307006,BL-WoLF: A Framework For Loss-Bounded Learnability In Zero-Sum Games,4,2009-09-29,cs.GT cs.LG cs.MA
+cs/0312018,Mapping Subsets of Scholarly Information,1,2009-11-10,cs.IR cs.LG
+cs/0312060,Part-of-Speech Tagging with Minimal Lexicalization,1,2009-09-29,cs.CL cs.LG
+cs/0402032,Fitness inheritance in the Bayesian optimization algorithm,3,2009-09-29,cs.NE cs.AI cs.LG
+cs/0503026,On Generalized Computable Universal Priors and their Convergence,3,2008-06-26,cs.LG cs.CC math.PR
+cs/0504001,Probabilistic and Team PFIN-type Learning: General Properties,2,2008-05-12,cs.LG
+cs/0507039,"Distributed Regression in Sensor Networks: Training Distributively with
+  Alternating Projections",9,2009-11-11,cs.LG cs.AI cs.CV cs.DC cs.IT math.IT
+cs/0508007,Regularity of Position Sequences,1,2010-12-30,cs.CV cs.AI cs.LG q-bio.NC
+cs/0510038,Learning Unions of $\omega(1)$-Dimensional Rectangles,6,2008-09-12,cs.LG
+cs/0606077,On Sequence Prediction for Arbitrary Measures,3,2008-06-26,cs.LG
+cs/0607085,"Using Pseudo-Stochastic Rational Languages in Probabilistic Grammatical
+  Inference",1,2008-12-19,cs.LG
+cs/0608033,A Study on Learnability for Rigid Lambek Grammars,1,2009-09-29,cs.LG
+cs/0609140,Motion Primitives for Robotic Flight Control,4,2008-10-15,cs.RO cs.LG
+cs/0610033,A kernel for time series based on global alignments,0,2009-11-27,cs.CV cs.LG
+cs/0612095,Approximation of the Two-Part MDL Code,2,2008-09-15,cs.LG cs.AI cs.IT math.IT
+cs/0612096,"Using state space differential geometry for nonlinear blind source
+  separation",0,2009-11-11,cs.LG cs.SD
+cs/0612117,"Statistical Mechanics of On-line Learning when a Moving Teacher Goes
+  around an Unlearnable True Teacher",1,2009-11-11,cs.LG cond-mat.dis-nn
+cs/9908013,Collective Intelligence for Control of Distributed Dynamical Systems,4,2009-10-31,cs.LG adap-org cond-mat cs.AI cs.DC cs.MA nlin.AO
+math/0701419,Strategies for prediction under imperfect monitoring,3,2008-01-07,math.ST cs.LG stat.TH
+physics/0610051,Structural Inference of Hierarchies in Networks,7,2008-04-12,physics.soc-ph cs.LG physics.data-an
+q-bio/0401033,Parametric Inference for Biological Sequence Analysis,0,2009-11-10,q-bio.GN cs.LG math.ST stat.TH

@@ -1,0 +1,674 @@
+{
+  "0": [
+    [
+      "domain knowledge",
+      0.4191988706588745
+    ],
+    [
+      "generalization",
+      0.40628179907798767
+    ],
+    [
+      "discovering",
+      0.4032016694545746
+    ],
+    [
+      "recognition",
+      0.3910547196865082
+    ],
+    [
+      "neural networks",
+      0.3842245638370514
+    ],
+    [
+      "neural",
+      0.3792366683483124
+    ],
+    [
+      "empirical",
+      0.37775930762290955
+    ],
+    [
+      "ensemble",
+      0.3730159103870392
+    ],
+    [
+      "semantics",
+      0.37054359912872314
+    ],
+    [
+      "networks",
+      0.36916622519493103
+    ]
+  ],
+  "1": [
+    [
+      "recognition",
+      0.5121322274208069
+    ],
+    [
+      "classifiers",
+      0.4950551986694336
+    ],
+    [
+      "feature extraction",
+      0.4518537223339081
+    ],
+    [
+      "supervised",
+      0.4446623623371124
+    ],
+    [
+      "features",
+      0.43777719140052795
+    ],
+    [
+      "detection",
+      0.4353720247745514
+    ],
+    [
+      "anomaly detection",
+      0.4082563817501068
+    ],
+    [
+      "svm",
+      0.4011104702949524
+    ],
+    [
+      "feature",
+      0.39642390608787537
+    ],
+    [
+      "temporal mining",
+      0.3904358744621277
+    ]
+  ],
+  "2": [
+    [
+      "svm",
+      0.5565869212150574
+    ],
+    [
+      "support vector machines",
+      0.5457883477210999
+    ],
+    [
+      "svms",
+      0.5221222043037415
+    ],
+    [
+      "classifiers",
+      0.5037158727645874
+    ],
+    [
+      "vector machines",
+      0.49515917897224426
+    ],
+    [
+      "minwise hashing",
+      0.4804054796695709
+    ],
+    [
+      "classifier",
+      0.4574410319328308
+    ],
+    [
+      "bit minwise hashing",
+      0.45530715584754944
+    ],
+    [
+      "hashing",
+      0.45144787430763245
+    ],
+    [
+      "boosting",
+      0.43024539947509766
+    ]
+  ],
+  "3": [
+    [
+      "markov decision processes",
+      0.5758242607116699
+    ],
+    [
+      "markov decision",
+      0.5170416831970215
+    ],
+    [
+      "bayesian control",
+      0.5147075057029724
+    ],
+    [
+      "bayesian control rule",
+      0.4486793875694275
+    ],
+    [
+      "reinforcement",
+      0.44225388765335083
+    ],
+    [
+      "adaptive",
+      0.38886916637420654
+    ],
+    [
+      "decision processes",
+      0.37239840626716614
+    ],
+    [
+      "markov",
+      0.3689345419406891
+    ],
+    [
+      "planning",
+      0.3685900866985321
+    ],
+    [
+      "mdps",
+      0.3425772190093994
+    ]
+  ],
+  "4": [
+    [
+      "multi armed bandits",
+      0.6059849262237549
+    ],
+    [
+      "multi armed bandit",
+      0.6031415462493896
+    ],
+    [
+      "bandit",
+      0.5165305137634277
+    ],
+    [
+      "bandits",
+      0.4836612343788147
+    ],
+    [
+      "armed bandits",
+      0.47833487391471863
+    ],
+    [
+      "armed bandit",
+      0.47372040152549744
+    ],
+    [
+      "regret bounds",
+      0.4539039731025696
+    ],
+    [
+      "logarithmic regret",
+      0.44440925121307373
+    ],
+    [
+      "reward",
+      0.3880224823951721
+    ],
+    [
+      "optimal",
+      0.37975019216537476
+    ]
+  ],
+  "5": [
+    [
+      "graphical models",
+      0.4880654215812683
+    ],
+    [
+      "gaussian mixture",
+      0.451448529958725
+    ],
+    [
+      "belief propagation",
+      0.4446921944618225
+    ],
+    [
+      "markov random fields",
+      0.435412734746933
+    ],
+    [
+      "approximate inference",
+      0.43301326036453247
+    ],
+    [
+      "probabilistic",
+      0.3985285460948944
+    ],
+    [
+      "gaussians",
+      0.3730369806289673
+    ],
+    [
+      "algorithms",
+      0.3728841543197632
+    ],
+    [
+      "clustering",
+      0.36228564381599426
+    ],
+    [
+      "gaussian",
+      0.3376389741897583
+    ]
+  ],
+  "6": [
+    [
+      "fused lasso",
+      0.6352187395095825
+    ],
+    [
+      "group lasso",
+      0.61983722448349
+    ],
+    [
+      "lasso",
+      0.5966624021530151
+    ],
+    [
+      "regularization",
+      0.4986363351345062
+    ],
+    [
+      "regularized",
+      0.42578911781311035
+    ],
+    [
+      "structured sparsity",
+      0.41414526104927063
+    ],
+    [
+      "sparse",
+      0.41242074966430664
+    ],
+    [
+      "penalized",
+      0.33810102939605713
+    ],
+    [
+      "convex",
+      0.30206382274627686
+    ],
+    [
+      "gradient",
+      0.2899176776409149
+    ]
+  ],
+  "7": [
+    [
+      "graph clustering",
+      0.7148903608322144
+    ],
+    [
+      "clusterings",
+      0.70329350233078
+    ],
+    [
+      "clustering algorithms",
+      0.6452955007553101
+    ],
+    [
+      "clustering",
+      0.6371281147003174
+    ],
+    [
+      "clustering schemes",
+      0.6336223483085632
+    ],
+    [
+      "cluster",
+      0.5799002647399902
+    ],
+    [
+      "co clustering",
+      0.5764539837837219
+    ],
+    [
+      "clusters",
+      0.5313456058502197
+    ],
+    [
+      "graph kernels",
+      0.39873576164245605
+    ],
+    [
+      "algorithms",
+      0.3723742365837097
+    ]
+  ],
+  "8": [
+    [
+      "hidden markov models",
+      0.5440819263458252
+    ],
+    [
+      "hidden markov",
+      0.48570114374160767
+    ],
+    [
+      "markov models",
+      0.44567373394966125
+    ],
+    [
+      "markov",
+      0.35797420144081116
+    ],
+    [
+      "priors",
+      0.34661102294921875
+    ],
+    [
+      "models",
+      0.3350871503353119
+    ],
+    [
+      "probabilistic",
+      0.3285612463951111
+    ],
+    [
+      "sampling",
+      0.31431034207344055
+    ],
+    [
+      "prior",
+      0.2889067530632019
+    ],
+    [
+      "inference",
+      0.28744620084762573
+    ]
+  ],
+  "9": [
+    [
+      "topic models",
+      0.5235428810119629
+    ],
+    [
+      "latent dirichlet allocation",
+      0.48516884446144104
+    ],
+    [
+      "naive bayes classifier",
+      0.4836937487125397
+    ],
+    [
+      "bayes classifier",
+      0.4583975076675415
+    ],
+    [
+      "tagged documents",
+      0.4377959668636322
+    ],
+    [
+      "naive bayes",
+      0.4207759499549866
+    ],
+    [
+      "classifiers",
+      0.42077407240867615
+    ],
+    [
+      "classifier",
+      0.41490742564201355
+    ],
+    [
+      "dirichlet allocation",
+      0.4005580246448517
+    ],
+    [
+      "labeling",
+      0.40021491050720215
+    ]
+  ],
+  "10": [
+    [
+      "structured prediction",
+      0.44035470485687256
+    ],
+    [
+      "feature",
+      0.4226545989513397
+    ],
+    [
+      "features",
+      0.42006611824035645
+    ],
+    [
+      "collaborative filtering",
+      0.4159645140171051
+    ],
+    [
+      "ranking",
+      0.3865549564361572
+    ],
+    [
+      "rankings",
+      0.34449371695518494
+    ],
+    [
+      "prediction",
+      0.34440040588378906
+    ],
+    [
+      "multitask",
+      0.34199830889701843
+    ],
+    [
+      "algorithms",
+      0.32354027032852173
+    ],
+    [
+      "pairwise comparisons",
+      0.32202428579330444
+    ]
+  ],
+  "11": [
+    [
+      "generalization bounds",
+      0.48849448561668396
+    ],
+    [
+      "information criterion",
+      0.4495246410369873
+    ],
+    [
+      "learnability",
+      0.4191184937953949
+    ],
+    [
+      "pac learnability",
+      0.41726139187812805
+    ],
+    [
+      "applicable information criterion",
+      0.3933877646923065
+    ],
+    [
+      "bayes generalization",
+      0.386514812707901
+    ],
+    [
+      "generalization",
+      0.38546374440193176
+    ],
+    [
+      "classifiers",
+      0.3809230625629425
+    ],
+    [
+      "vc dimension",
+      0.38027817010879517
+    ],
+    [
+      "complexity",
+      0.3670109510421753
+    ]
+  ],
+  "12": [
+    [
+      "dimensionality reduction",
+      0.6486820578575134
+    ],
+    [
+      "dimension reduction",
+      0.5382744669914246
+    ],
+    [
+      "low dimensional",
+      0.5117551684379578
+    ],
+    [
+      "manifolds",
+      0.5020211935043335
+    ],
+    [
+      "manifold",
+      0.5011085867881775
+    ],
+    [
+      "embedding",
+      0.48483917117118835
+    ],
+    [
+      "multi manifolds",
+      0.4837435781955719
+    ],
+    [
+      "dimensionality",
+      0.4600246846675873
+    ],
+    [
+      "supervised",
+      0.4326632618904114
+    ],
+    [
+      "high dimensional",
+      0.43229833245277405
+    ]
+  ],
+  "13": [
+    [
+      "rank matrix completion",
+      0.7710665464401245
+    ],
+    [
+      "matrix completion",
+      0.7385545969009399
+    ],
+    [
+      "low rank matrix",
+      0.6024528741836548
+    ],
+    [
+      "sparse principal component",
+      0.5380654335021973
+    ],
+    [
+      "sparse principal",
+      0.5347838401794434
+    ],
+    [
+      "matrix factorization",
+      0.5281556844711304
+    ],
+    [
+      "nonnegative matrix factorization",
+      0.5150440335273743
+    ],
+    [
+      "rank matrix",
+      0.5008715987205505
+    ],
+    [
+      "matrix factorization nmf",
+      0.4565887451171875
+    ],
+    [
+      "sparse",
+      0.4178168475627899
+    ]
+  ],
+  "14": [
+    [
+      "feature selection techniques",
+      0.5143008828163147
+    ],
+    [
+      "feature selection",
+      0.5080721974372864
+    ],
+    [
+      "classifier",
+      0.44472190737724304
+    ],
+    [
+      "microarray",
+      0.44416412711143494
+    ],
+    [
+      "gene expression",
+      0.36810535192489624
+    ],
+    [
+      "svm",
+      0.36683014035224915
+    ],
+    [
+      "selection techniques",
+      0.3516712188720703
+    ],
+    [
+      "datasets",
+      0.3442130386829376
+    ],
+    [
+      "feature",
+      0.3270825743675232
+    ],
+    [
+      "signal sequence labeling",
+      0.3228830397129059
+    ]
+  ],
+  "15": [
+    [
+      "complex kernel lms",
+      0.642211377620697
+    ],
+    [
+      "valued reproducing kernels",
+      0.6385146379470825
+    ],
+    [
+      "kernel machines",
+      0.6253664493560791
+    ],
+    [
+      "valued reproducing kernel",
+      0.6171180009841919
+    ],
+    [
+      "kernel methods",
+      0.6147942543029785
+    ],
+    [
+      "reproducing kernels",
+      0.5972112417221069
+    ],
+    [
+      "refinement kernel",
+      0.5968737602233887
+    ],
+    [
+      "reproducing kernel",
+      0.5570322275161743
+    ],
+    [
+      "kernel machines two",
+      0.5562635064125061
+    ],
+    [
+      "kernel weights",
+      0.5537568926811218
+    ]
+  ]
+}

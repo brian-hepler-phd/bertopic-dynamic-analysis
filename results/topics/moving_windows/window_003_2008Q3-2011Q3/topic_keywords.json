@@ -1,0 +1,422 @@
+{
+  "0": [
+    [
+      "classifier",
+      0.5176694989204407
+    ],
+    [
+      "feature",
+      0.3931117057800293
+    ],
+    [
+      "features",
+      0.38863226771354675
+    ],
+    [
+      "corpus",
+      0.37545841932296753
+    ],
+    [
+      "recognition",
+      0.36582040786743164
+    ],
+    [
+      "collaborative filtering",
+      0.3483445644378662
+    ],
+    [
+      "generalization",
+      0.33532658219337463
+    ],
+    [
+      "algorithms",
+      0.32627907395362854
+    ],
+    [
+      "semantic",
+      0.3242165148258209
+    ],
+    [
+      "neural networks",
+      0.31799501180648804
+    ]
+  ],
+  "1": [
+    [
+      "dimensionality reduction",
+      0.531697154045105
+    ],
+    [
+      "kernels",
+      0.4710850715637207
+    ],
+    [
+      "regularization",
+      0.46110427379608154
+    ],
+    [
+      "supervised",
+      0.46087121963500977
+    ],
+    [
+      "reproducing kernel",
+      0.44966620206832886
+    ],
+    [
+      "clustering",
+      0.4429936408996582
+    ],
+    [
+      "clustering algorithms",
+      0.43891441822052
+    ],
+    [
+      "multiple kernel",
+      0.43328535556793213
+    ],
+    [
+      "recognition",
+      0.41147932410240173
+    ],
+    [
+      "kernel",
+      0.4043659269809723
+    ]
+  ],
+  "2": [
+    [
+      "hidden markov",
+      0.45323121547698975
+    ],
+    [
+      "belief propagation",
+      0.43939369916915894
+    ],
+    [
+      "graphical models",
+      0.4341171681880951
+    ],
+    [
+      "clustering",
+      0.34994739294052124
+    ],
+    [
+      "algorithms",
+      0.3485603630542755
+    ],
+    [
+      "markov",
+      0.34602439403533936
+    ],
+    [
+      "random fields",
+      0.33298590779304504
+    ],
+    [
+      "models",
+      0.32539233565330505
+    ],
+    [
+      "markov random",
+      0.32536253333091736
+    ],
+    [
+      "clusters",
+      0.32158327102661133
+    ]
+  ],
+  "3": [
+    [
+      "bandit problems",
+      0.6969606876373291
+    ],
+    [
+      "optimal regret",
+      0.603743314743042
+    ],
+    [
+      "multi armed bandit",
+      0.6009305715560913
+    ],
+    [
+      "bandits",
+      0.5419794321060181
+    ],
+    [
+      "bandit",
+      0.5415830016136169
+    ],
+    [
+      "regret bounds",
+      0.5232384204864502
+    ],
+    [
+      "armed bandit",
+      0.4677947163581848
+    ],
+    [
+      "optimal",
+      0.4414171278476715
+    ],
+    [
+      "optimality",
+      0.44053414463996887
+    ],
+    [
+      "reward",
+      0.4238675534725189
+    ]
+  ],
+  "4": [
+    [
+      "markov decision processes",
+      0.5290552973747253
+    ],
+    [
+      "bayesian control",
+      0.5269564390182495
+    ],
+    [
+      "markov decision",
+      0.47153884172439575
+    ],
+    [
+      "bayesian control rule",
+      0.4582107663154602
+    ],
+    [
+      "reinforcement",
+      0.4576564431190491
+    ],
+    [
+      "adaptive control",
+      0.45565101504325867
+    ],
+    [
+      "adaptive",
+      0.40243780612945557
+    ],
+    [
+      "planning",
+      0.36819344758987427
+    ],
+    [
+      "decision processes",
+      0.3518455922603607
+    ],
+    [
+      "markov",
+      0.32872822880744934
+    ]
+  ],
+  "5": [
+    [
+      "classifiers",
+      0.6348613500595093
+    ],
+    [
+      "boosting algorithms",
+      0.6184840202331543
+    ],
+    [
+      "classifier",
+      0.6147574186325073
+    ],
+    [
+      "support vector machines",
+      0.6044517159461975
+    ],
+    [
+      "support vector machine",
+      0.5975314378738403
+    ],
+    [
+      "svm",
+      0.5715562701225281
+    ],
+    [
+      "boosting",
+      0.5527170896530151
+    ],
+    [
+      "svms",
+      0.5267224907875061
+    ],
+    [
+      "vector machines",
+      0.4988052248954773
+    ],
+    [
+      "vector machine",
+      0.48525649309158325
+    ]
+  ],
+  "6": [
+    [
+      "lasso",
+      0.6698163747787476
+    ],
+    [
+      "fused lasso",
+      0.6692875623703003
+    ],
+    [
+      "group lasso",
+      0.6174113154411316
+    ],
+    [
+      "regularization",
+      0.510737955570221
+    ],
+    [
+      "sparse",
+      0.45551952719688416
+    ],
+    [
+      "regularized",
+      0.4481697380542755
+    ],
+    [
+      "optimal",
+      0.29829907417297363
+    ],
+    [
+      "submodular functions",
+      0.28199973702430725
+    ],
+    [
+      "accelerated gradient",
+      0.27613627910614014
+    ],
+    [
+      "convex",
+      0.27362048625946045
+    ]
+  ],
+  "7": [
+    [
+      "classifiers",
+      0.5545938611030579
+    ],
+    [
+      "recognition",
+      0.5248847007751465
+    ],
+    [
+      "feature extraction",
+      0.47524094581604004
+    ],
+    [
+      "features",
+      0.4352714717388153
+    ],
+    [
+      "svm",
+      0.42998823523521423
+    ],
+    [
+      "feature",
+      0.397409588098526
+    ],
+    [
+      "computer vision",
+      0.3857859969139099
+    ],
+    [
+      "detection",
+      0.3725322484970093
+    ],
+    [
+      "speaker identification",
+      0.3414141833782196
+    ],
+    [
+      "keypoints",
+      0.3186083137989044
+    ]
+  ],
+  "8": [
+    [
+      "generalization bounds",
+      0.5720041990280151
+    ],
+    [
+      "bayes generalization",
+      0.503070592880249
+    ],
+    [
+      "generalization",
+      0.4558190107345581
+    ],
+    [
+      "classifiers",
+      0.44556406140327454
+    ],
+    [
+      "information criterion",
+      0.43198779225349426
+    ],
+    [
+      "kolmogorov complexity",
+      0.3836599290370941
+    ],
+    [
+      "applicable information criterion",
+      0.3766678273677826
+    ],
+    [
+      "learnability",
+      0.3617788255214691
+    ],
+    [
+      "singular statistical",
+      0.344533771276474
+    ],
+    [
+      "models",
+      0.30890223383903503
+    ]
+  ],
+  "9": [
+    [
+      "rank matrix completion",
+      0.7366195321083069
+    ],
+    [
+      "matrix completion",
+      0.7314595580101013
+    ],
+    [
+      "sparse pca",
+      0.5612361431121826
+    ],
+    [
+      "low rank matrix",
+      0.5537527203559875
+    ],
+    [
+      "sparse principal",
+      0.5427864193916321
+    ],
+    [
+      "matrix factorization",
+      0.5427460074424744
+    ],
+    [
+      "sparse principal component",
+      0.5388806462287903
+    ],
+    [
+      "nonnegative matrix factorization",
+      0.527597963809967
+    ],
+    [
+      "rank matrix",
+      0.4521726965904236
+    ],
+    [
+      "sparse",
+      0.40954089164733887
+    ]
+  ]
+}

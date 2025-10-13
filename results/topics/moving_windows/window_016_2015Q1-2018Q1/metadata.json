@@ -1,0 +1,13 @@
+{
+  "window_id": 16,
+  "window_label": "2015Q1-2018Q1",
+  "start_date": "2015-01-01",
+  "end_date": "2018-01-01",
+  "num_documents": 9927,
+  "num_topics": 180,
+  "outlier_percentage": 11.846479298881837,
+  "date_range": {
+    "min": "2015-01-05",
+    "max": "2017-12-29"
+  }
+}

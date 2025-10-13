@@ -1,0 +1,13 @@
+{
+  "window_id": 2,
+  "window_label": "2008Q1-2011Q1",
+  "start_date": "2008-01-01",
+  "end_date": "2011-01-01",
+  "num_documents": 539,
+  "num_topics": 10,
+  "outlier_percentage": 8.905380333951761,
+  "date_range": {
+    "min": "2008-01-03",
+    "max": "2010-12-30"
+  }
+}

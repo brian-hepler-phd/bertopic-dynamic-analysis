@@ -1,0 +1,13 @@
+{
+  "window_id": 22,
+  "window_label": "2018Q1-2021Q1",
+  "start_date": "2018-01-01",
+  "end_date": "2021-01-01",
+  "num_documents": 8938,
+  "num_topics": 153,
+  "outlier_percentage": 13.302752293577983,
+  "date_range": {
+    "min": "2018-01-01",
+    "max": "2020-12-30"
+  }
+}

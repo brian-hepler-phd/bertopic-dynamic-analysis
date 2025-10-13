@@ -1,0 +1,5126 @@
+{
+  "0": [
+    [
+      "k3 surfaces",
+      0.7292076349258423
+    ],
+    [
+      "elliptic k3",
+      0.6642978191375732
+    ],
+    [
+      "k3 surface",
+      0.6441048383712769
+    ],
+    [
+      "elliptic surfaces",
+      0.6416085362434387
+    ],
+    [
+      "algebraic surfaces",
+      0.6259098052978516
+    ],
+    [
+      "elliptic fibrations",
+      0.6027415990829468
+    ],
+    [
+      "kummer surface",
+      0.5772138833999634
+    ],
+    [
+      "surfaces general type",
+      0.5034130215644836
+    ],
+    [
+      "surfaces general",
+      0.5013254284858704
+    ],
+    [
+      "surfaces p_g",
+      0.4804140329360962
+    ]
+  ],
+  "1": [
+    [
+      "schubert varieties",
+      0.7722476720809937
+    ],
+    [
+      "schubert polynomials",
+      0.765296220779419
+    ],
+    [
+      "schubert variety",
+      0.7372948527336121
+    ],
+    [
+      "schubert calculus",
+      0.6946491003036499
+    ],
+    [
+      "schubert classes",
+      0.6468843817710876
+    ],
+    [
+      "grassmannians",
+      0.6394143104553223
+    ],
+    [
+      "affine grassmannian",
+      0.6275491714477539
+    ],
+    [
+      "grassmannian",
+      0.6178110241889954
+    ],
+    [
+      "hessenberg varieties",
+      0.6028259992599487
+    ],
+    [
+      "schubert",
+      0.5357576608657837
+    ]
+  ],
+  "2": [
+    [
+      "affine spherical varieties",
+      0.6018475294113159
+    ],
+    [
+      "algebraic groups",
+      0.5715135931968689
+    ],
+    [
+      "algebraic tori",
+      0.5630372166633606
+    ],
+    [
+      "algebraic group",
+      0.5434634685516357
+    ],
+    [
+      "spherical varieties",
+      0.531620442867279
+    ],
+    [
+      "reductive group",
+      0.4125780463218689
+    ],
+    [
+      "affine spherical",
+      0.4100262224674225
+    ],
+    [
+      "affine space",
+      0.4023205637931824
+    ],
+    [
+      "varieties",
+      0.39136236906051636
+    ],
+    [
+      "equivariant",
+      0.3833237290382385
+    ]
+  ],
+  "3": [
+    [
+      "algebraic curves",
+      0.5197522640228271
+    ],
+    [
+      "complex projective plane",
+      0.49187779426574707
+    ],
+    [
+      "projective plane",
+      0.479763388633728
+    ],
+    [
+      "plane curves",
+      0.46057263016700745
+    ],
+    [
+      "surfaces",
+      0.4286961257457733
+    ],
+    [
+      "complex projective",
+      0.42272502183914185
+    ],
+    [
+      "algebraic curve",
+      0.4175194203853607
+    ],
+    [
+      "hypersurfaces",
+      0.4090210795402527
+    ],
+    [
+      "curves",
+      0.40837734937667847
+    ],
+    [
+      "real projective",
+      0.40801817178726196
+    ]
+  ],
+  "4": [
+    [
+      "lie algebras",
+      0.569037675857544
+    ],
+    [
+      "lie algebra",
+      0.4935253858566284
+    ],
+    [
+      "nilpotent orbits",
+      0.48388996720314026
+    ],
+    [
+      "algebraic group",
+      0.4360242486000061
+    ],
+    [
+      "hecke algebras",
+      0.4301823377609253
+    ],
+    [
+      "orbit closures",
+      0.41248562932014465
+    ],
+    [
+      "nilpotent orbit",
+      0.406280517578125
+    ],
+    [
+      "flag variety",
+      0.38003072142601013
+    ],
+    [
+      "formal affine",
+      0.3743036687374115
+    ],
+    [
+      "varieties",
+      0.3630543053150177
+    ]
+  ],
+  "5": [
+    [
+      "cohomology",
+      0.4813641309738159
+    ],
+    [
+      "abelian varieties",
+      0.4720782935619354
+    ],
+    [
+      "algebraic varieties",
+      0.46911799907684326
+    ],
+    [
+      "polarized abelian varieties",
+      0.46895039081573486
+    ],
+    [
+      "abelian variety",
+      0.45545774698257446
+    ],
+    [
+      "sheaves",
+      0.41458067297935486
+    ],
+    [
+      "smooth projective",
+      0.40133628249168396
+    ],
+    [
+      "sheaf",
+      0.39552226662635803
+    ],
+    [
+      "intersection space",
+      0.3751137852668762
+    ],
+    [
+      "mixed hodge",
+      0.36414635181427
+    ]
+  ],
+  "6": [
+    [
+      "moduli spaces curves",
+      0.7295358777046204
+    ],
+    [
+      "moduli space curves",
+      0.7179083824157715
+    ],
+    [
+      "moduli spaces",
+      0.6311962008476257
+    ],
+    [
+      "moduli space stable",
+      0.6150481104850769
+    ],
+    [
+      "coarse moduli space",
+      0.5996477603912354
+    ],
+    [
+      "moduli space",
+      0.597253680229187
+    ],
+    [
+      "curves genus",
+      0.5765278935432434
+    ],
+    [
+      "coarse moduli",
+      0.5198574066162109
+    ],
+    [
+      "stable curves",
+      0.48053300380706787
+    ],
+    [
+      "space stable curves",
+      0.46833714842796326
+    ]
+  ],
+  "7": [
+    [
+      "projective toric varieties",
+      0.7711739540100098
+    ],
+    [
+      "toric varieties",
+      0.7649812698364258
+    ],
+    [
+      "projective toric variety",
+      0.7579652667045593
+    ],
+    [
+      "simplicial toric varieties",
+      0.7542479038238525
+    ],
+    [
+      "toric difference varieties",
+      0.7513778209686279
+    ],
+    [
+      "toric manifolds",
+      0.7506089210510254
+    ],
+    [
+      "varieties toric",
+      0.7498985528945923
+    ],
+    [
+      "projective toric",
+      0.7358192801475525
+    ],
+    [
+      "smooth projective toric",
+      0.7330138683319092
+    ],
+    [
+      "toric variety",
+      0.7207377552986145
+    ]
+  ],
+  "8": [
+    [
+      "moduli spaces sheaves",
+      0.7018426060676575
+    ],
+    [
+      "moduli space stable",
+      0.6528027653694153
+    ],
+    [
+      "moduli spaces",
+      0.6415992975234985
+    ],
+    [
+      "stable sheaves",
+      0.6203091144561768
+    ],
+    [
+      "moduli space",
+      0.6058404445648193
+    ],
+    [
+      "space stable sheaves",
+      0.5964342951774597
+    ],
+    [
+      "surface moduli",
+      0.5583277940750122
+    ],
+    [
+      "torsion free sheaves",
+      0.5434431433677673
+    ],
+    [
+      "dimensional sheaves",
+      0.5424651503562927
+    ],
+    [
+      "semistable sheaves",
+      0.515483021736145
+    ]
+  ],
+  "9": [
+    [
+      "elliptic curves",
+      0.6075754761695862
+    ],
+    [
+      "families elliptic curves",
+      0.6051921248435974
+    ],
+    [
+      "hyperelliptic curves",
+      0.5716022253036499
+    ],
+    [
+      "mordell weil rank",
+      0.5338208675384521
+    ],
+    [
+      "elliptic curve",
+      0.5148438811302185
+    ],
+    [
+      "torsion points",
+      0.460032194852829
+    ],
+    [
+      "number rational points",
+      0.4586792290210724
+    ],
+    [
+      "curves finite",
+      0.4471990764141083
+    ],
+    [
+      "points elliptic",
+      0.44557711482048035
+    ],
+    [
+      "families elliptic",
+      0.4428923726081848
+    ]
+  ],
+  "10": [
+    [
+      "quiver grassmannians",
+      0.6582809686660767
+    ],
+    [
+      "quiver gauge theories",
+      0.6131846308708191
+    ],
+    [
+      "quiver varieties",
+      0.5913573503494263
+    ],
+    [
+      "hall algebras",
+      0.5617995858192444
+    ],
+    [
+      "vertex algebras",
+      0.5493683815002441
+    ],
+    [
+      "enveloping algebras",
+      0.5348090529441833
+    ],
+    [
+      "dynkin quivers",
+      0.5038295984268188
+    ],
+    [
+      "lie algebras",
+      0.49004828929901123
+    ],
+    [
+      "hall algebra",
+      0.4739709794521332
+    ],
+    [
+      "quivers",
+      0.47320476174354553
+    ]
+  ],
+  "11": [
+    [
+      "monomial ideals",
+      0.626873791217804
+    ],
+    [
+      "rees algebras",
+      0.6022461652755737
+    ],
+    [
+      "monomial ideal",
+      0.5670285820960999
+    ],
+    [
+      "hilbert kunz multiplicity",
+      0.5087948441505432
+    ],
+    [
+      "vanishing ideal",
+      0.4844870865345001
+    ],
+    [
+      "ideal generated",
+      0.4623607397079468
+    ],
+    [
+      "kunz multiplicity",
+      0.446617066860199
+    ],
+    [
+      "ideals",
+      0.4450506567955017
+    ],
+    [
+      "ideal mathfrak",
+      0.4418408274650574
+    ],
+    [
+      "primary ideal",
+      0.4235057830810547
+    ]
+  ],
+  "12": [
+    [
+      "frobenius manifolds",
+      0.4442274570465088
+    ],
+    [
+      "topological recursion",
+      0.4375899136066437
+    ],
+    [
+      "symplectic structure",
+      0.42768537998199463
+    ],
+    [
+      "quantum curves",
+      0.41088253259658813
+    ],
+    [
+      "spectral curves",
+      0.4038786292076111
+    ],
+    [
+      "double ramification hierarchy",
+      0.3990503251552582
+    ],
+    [
+      "hurwitz numbers",
+      0.39138346910476685
+    ],
+    [
+      "riemann surfaces",
+      0.35966750979423523
+    ],
+    [
+      "symplectic",
+      0.35568761825561523
+    ],
+    [
+      "ramification hierarchy",
+      0.3513015806674957
+    ]
+  ],
+  "13": [
+    [
+      "dynamical mordell lang",
+      0.5501839518547058
+    ],
+    [
+      "mordell lang conjecture",
+      0.5446909070014954
+    ],
+    [
+      "rational maps",
+      0.5414726138114929
+    ],
+    [
+      "dynamical mordell",
+      0.5334411263465881
+    ],
+    [
+      "smooth projective",
+      0.44297289848327637
+    ],
+    [
+      "dynamical degree",
+      0.43463924527168274
+    ],
+    [
+      "lang conjecture",
+      0.3924783766269684
+    ],
+    [
+      "projective",
+      0.3822632431983948
+    ],
+    [
+      "arithmetic degree",
+      0.3821333646774292
+    ],
+    [
+      "arithmetic degrees",
+      0.37878453731536865
+    ]
+  ],
+  "14": [
+    [
+      "tropical moduli spaces",
+      0.7249011397361755
+    ],
+    [
+      "tropical curves",
+      0.6822983026504517
+    ],
+    [
+      "curves tropical",
+      0.6789923310279846
+    ],
+    [
+      "tropical plane curves",
+      0.6568106412887573
+    ],
+    [
+      "tropical geometry",
+      0.6345493197441101
+    ],
+    [
+      "tropical curve",
+      0.611862301826477
+    ],
+    [
+      "tropicalization map",
+      0.6073867082595825
+    ],
+    [
+      "tropical moduli",
+      0.577055811882019
+    ],
+    [
+      "tropicalizations",
+      0.5750812292098999
+    ],
+    [
+      "tropicalization",
+      0.5386660099029541
+    ]
+  ],
+  "15": [
+    [
+      "grothendieck serre conjecture",
+      0.5656975507736206
+    ],
+    [
+      "schemes",
+      0.5355011224746704
+    ],
+    [
+      "local rings",
+      0.5298764705657959
+    ],
+    [
+      "group schemes",
+      0.5197607278823853
+    ],
+    [
+      "fundamental group scheme",
+      0.4335530698299408
+    ],
+    [
+      "sheaf",
+      0.4217531681060791
+    ],
+    [
+      "ringed finite",
+      0.40964430570602417
+    ],
+    [
+      "principal bundles",
+      0.406206876039505
+    ],
+    [
+      "semi local regular",
+      0.3991386294364929
+    ],
+    [
+      "grothendieck",
+      0.39312246441841125
+    ]
+  ],
+  "16": [
+    [
+      "gromov witten invariants",
+      0.7882863283157349
+    ],
+    [
+      "gromov witten theory",
+      0.702690839767456
+    ],
+    [
+      "witten invariants",
+      0.6732853055000305
+    ],
+    [
+      "genus gromov witten",
+      0.6302015781402588
+    ],
+    [
+      "witten invariants mathbb",
+      0.6252470016479492
+    ],
+    [
+      "orbifold gromov witten",
+      0.6200829148292542
+    ],
+    [
+      "formula gromov witten",
+      0.5468524098396301
+    ],
+    [
+      "witten theory",
+      0.5441755652427673
+    ],
+    [
+      "zero gromov witten",
+      0.5401115417480469
+    ],
+    [
+      "real gromov witten",
+      0.5374056100845337
+    ]
+  ],
+  "17": [
+    [
+      "fano manifolds",
+      0.7221030592918396
+    ],
+    [
+      "fano hypersurfaces",
+      0.7098410129547119
+    ],
+    [
+      "fano manifold",
+      0.6903322339057922
+    ],
+    [
+      "fano varieties",
+      0.6521846055984497
+    ],
+    [
+      "fano threefolds",
+      0.6440693736076355
+    ],
+    [
+      "fano threefold",
+      0.5956115126609802
+    ],
+    [
+      "fano variety lines",
+      0.5850673317909241
+    ],
+    [
+      "mathbb fano fold",
+      0.581835925579071
+    ],
+    [
+      "fano variety",
+      0.5755375623703003
+    ],
+    [
+      "fano folds",
+      0.5623884201049805
+    ]
+  ],
+  "18": [
+    [
+      "analytic sets",
+      0.6945587396621704
+    ],
+    [
+      "semianalytic sets",
+      0.6787590384483337
+    ],
+    [
+      "subanalytic sets",
+      0.611125648021698
+    ],
+    [
+      "analytic functions",
+      0.4911854863166809
+    ],
+    [
+      "real analytic",
+      0.47656527161598206
+    ],
+    [
+      "bi lipschitz homeomorphic",
+      0.4616338610649109
+    ],
+    [
+      "analytic",
+      0.45254531502723694
+    ],
+    [
+      "complex analytic",
+      0.45131659507751465
+    ],
+    [
+      "semianalytic",
+      0.4292547404766083
+    ],
+    [
+      "lipschitz homeomorphic",
+      0.41406238079071045
+    ]
+  ],
+  "19": [
+    [
+      "archimedean analytic spaces",
+      0.43973174691200256
+    ],
+    [
+      "local fields",
+      0.3822525441646576
+    ],
+    [
+      "non archimedean analytic",
+      0.3794858157634735
+    ],
+    [
+      "archimedean analytic",
+      0.35866817831993103
+    ],
+    [
+      "derived non archimedean",
+      0.35633665323257446
+    ],
+    [
+      "berkovich spaces",
+      0.35425516963005066
+    ],
+    [
+      "section conjecture",
+      0.35224461555480957
+    ],
+    [
+      "analytic spaces",
+      0.3421999514102936
+    ],
+    [
+      "algebraically closed",
+      0.34044983983039856
+    ],
+    [
+      "residue field",
+      0.33054590225219727
+    ]
+  ],
+  "20": [
+    [
+      "higgs bundle moduli",
+      0.7651466727256775
+    ],
+    [
+      "moduli spaces higgs",
+      0.7324429154396057
+    ],
+    [
+      "higgs bundles",
+      0.7160038352012634
+    ],
+    [
+      "higgs bundles elliptic",
+      0.710301399230957
+    ],
+    [
+      "moduli space higgs",
+      0.7027761936187744
+    ],
+    [
+      "spaces higgs bundles",
+      0.6958397626876831
+    ],
+    [
+      "higgs bundle",
+      0.6936333775520325
+    ],
+    [
+      "bundle moduli space",
+      0.6852220892906189
+    ],
+    [
+      "space higgs bundles",
+      0.6817242503166199
+    ],
+    [
+      "twisted higgs bundles",
+      0.6620561480522156
+    ]
+  ],
+  "21": [
+    [
+      "projective variety",
+      0.5362933278083801
+    ],
+    [
+      "smooth hypersurfaces",
+      0.5281885266304016
+    ],
+    [
+      "general hypersurface",
+      0.5227766036987305
+    ],
+    [
+      "hypersurfaces",
+      0.5169875025749207
+    ],
+    [
+      "non singular hypersurface",
+      0.49408528208732605
+    ],
+    [
+      "singular hypersurface",
+      0.4940592050552368
+    ],
+    [
+      "projective space",
+      0.46443450450897217
+    ],
+    [
+      "hypersurface",
+      0.4578894078731537
+    ],
+    [
+      "projective",
+      0.4499170780181885
+    ],
+    [
+      "varieties minimal",
+      0.41986533999443054
+    ]
+  ],
+  "22": [
+    [
+      "ahler manifolds",
+      0.6896284222602844
+    ],
+    [
+      "compact ahler manifolds",
+      0.6887251138687134
+    ],
+    [
+      "ahler einstein metrics",
+      0.6753805875778198
+    ],
+    [
+      "hyperk ahler manifolds",
+      0.6750946044921875
+    ],
+    [
+      "kahler metrics",
+      0.6716477870941162
+    ],
+    [
+      "ahler manifold",
+      0.6588559746742249
+    ],
+    [
+      "ahler metrics",
+      0.6325480937957764
+    ],
+    [
+      "kahler manifolds",
+      0.6270732879638672
+    ],
+    [
+      "ricci flat kahler",
+      0.6099483966827393
+    ],
+    [
+      "ahler metric",
+      0.6011427044868469
+    ]
+  ],
+  "23": [
+    [
+      "topological string theory",
+      0.5090486407279968
+    ],
+    [
+      "string theory",
+      0.456497460603714
+    ],
+    [
+      "vafa invariants",
+      0.42879483103752136
+    ],
+    [
+      "ooguri vafa invariants",
+      0.4251690208911896
+    ],
+    [
+      "branes",
+      0.42442798614501953
+    ],
+    [
+      "calabi yau threefolds",
+      0.3918983042240143
+    ],
+    [
+      "topological strings",
+      0.38868701457977295
+    ],
+    [
+      "brane",
+      0.3777068257331848
+    ],
+    [
+      "yau threefolds",
+      0.35649651288986206
+    ],
+    [
+      "topological string",
+      0.3527972996234894
+    ]
+  ],
+  "24": [
+    [
+      "log canonical folds",
+      0.7050647139549255
+    ],
+    [
+      "conjecture log canonical",
+      0.6921261548995972
+    ],
+    [
+      "log canonical singularities",
+      0.6687706112861633
+    ],
+    [
+      "semi log canonical",
+      0.6469424366950989
+    ],
+    [
+      "log canonical pairs",
+      0.6401142477989197
+    ],
+    [
+      "log canonical pair",
+      0.6353873610496521
+    ],
+    [
+      "log canonical",
+      0.6060845255851746
+    ],
+    [
+      "log varieties",
+      0.5600731372833252
+    ],
+    [
+      "log surfaces",
+      0.5477468967437744
+    ],
+    [
+      "program log canonical",
+      0.49657052755355835
+    ]
+  ],
+  "25": [
+    [
+      "ample vector bundles",
+      0.7276245355606079
+    ],
+    [
+      "ample line bundle",
+      0.709763765335083
+    ],
+    [
+      "ample normal bundle",
+      0.6657970547676086
+    ],
+    [
+      "bundles smooth projective",
+      0.6092119812965393
+    ],
+    [
+      "ample subvarieties",
+      0.6059631705284119
+    ],
+    [
+      "ampleness",
+      0.5870274305343628
+    ],
+    [
+      "ample vector",
+      0.5788910984992981
+    ],
+    [
+      "projective varieties",
+      0.5728350877761841
+    ],
+    [
+      "partially ample",
+      0.566278874874115
+    ],
+    [
+      "projective variety",
+      0.5601571202278137
+    ]
+  ],
+  "26": [
+    [
+      "toroidal compactifications",
+      0.6203071475028992
+    ],
+    [
+      "riemann surfaces",
+      0.6063133478164673
+    ],
+    [
+      "toroidal compactification",
+      0.5801011323928833
+    ],
+    [
+      "klein surfaces",
+      0.5759708881378174
+    ],
+    [
+      "moduli spaces",
+      0.5569868087768555
+    ],
+    [
+      "riemann surface",
+      0.5531767010688782
+    ],
+    [
+      "moduli space",
+      0.5240719318389893
+    ],
+    [
+      "klein surface",
+      0.50686115026474
+    ],
+    [
+      "compactifications",
+      0.4686034321784973
+    ],
+    [
+      "bundles",
+      0.42905935645103455
+    ]
+  ],
+  "27": [
+    [
+      "motivic cohomology",
+      0.6745090484619141
+    ],
+    [
+      "stable motivic homotopy",
+      0.6195387244224548
+    ],
+    [
+      "motivic homotopy theory",
+      0.6143523454666138
+    ],
+    [
+      "motivic homotopy",
+      0.6058778762817383
+    ],
+    [
+      "motivic stable homotopy",
+      0.6038554906845093
+    ],
+    [
+      "motivic homotopy category",
+      0.6030740141868591
+    ],
+    [
+      "cohomology theories",
+      0.5639610886573792
+    ],
+    [
+      "cohomology theory",
+      0.5354289412498474
+    ],
+    [
+      "noncommutative motives",
+      0.4819567799568176
+    ],
+    [
+      "cohomology",
+      0.4736831784248352
+    ]
+  ],
+  "28": [
+    [
+      "hyperelliptic curves",
+      0.6225232481956482
+    ],
+    [
+      "hyperelliptic riemann",
+      0.6114592552185059
+    ],
+    [
+      "hyperelliptic curve",
+      0.5534734725952148
+    ],
+    [
+      "jacobian variety",
+      0.5371113419532776
+    ],
+    [
+      "elliptic curves",
+      0.5159939527511597
+    ],
+    [
+      "genus curves",
+      0.5151210427284241
+    ],
+    [
+      "curves genus",
+      0.5012591481208801
+    ],
+    [
+      "curve genus",
+      0.4883255362510681
+    ],
+    [
+      "genus curve",
+      0.47535383701324463
+    ],
+    [
+      "riemann surfaces",
+      0.4604448080062866
+    ]
+  ],
+  "29": [
+    [
+      "log canonical singularities",
+      0.5792629718780518
+    ],
+    [
+      "canonical singularities",
+      0.5353687405586243
+    ],
+    [
+      "projective hypersurfaces",
+      0.4722766876220703
+    ],
+    [
+      "singularities",
+      0.4474056363105774
+    ],
+    [
+      "zariski decompositions",
+      0.4216468334197998
+    ],
+    [
+      "hyperbolic hypersurfaces",
+      0.4109092354774475
+    ],
+    [
+      "jacobian minimal log",
+      0.4103057384490967
+    ],
+    [
+      "complex projective",
+      0.39093291759490967
+    ],
+    [
+      "zariski decomposition",
+      0.3888948857784271
+    ],
+    [
+      "jacobian minimal",
+      0.38435837626457214
+    ]
+  ],
+  "30": [
+    [
+      "del pezzo surfaces",
+      0.6246534585952759
+    ],
+    [
+      "pezzo surfaces",
+      0.608837902545929
+    ],
+    [
+      "pezzo surfaces degree",
+      0.5963561534881592
+    ],
+    [
+      "del pezzo surface",
+      0.5595914125442505
+    ],
+    [
+      "pezzo surface",
+      0.549232542514801
+    ],
+    [
+      "quartic surfaces",
+      0.4781460464000702
+    ],
+    [
+      "gizatullin surfaces",
+      0.45742690563201904
+    ],
+    [
+      "minimal del pezzo",
+      0.4360644221305847
+    ],
+    [
+      "surfaces mathbb",
+      0.4212459623813629
+    ],
+    [
+      "cubic fourfolds",
+      0.3852025270462036
+    ]
+  ],
+  "31": [
+    [
+      "donaldson thomas invariants",
+      0.7710465788841248
+    ],
+    [
+      "donaldson thomas theory",
+      0.6722650527954102
+    ],
+    [
+      "theoretic donaldson",
+      0.6283842325210571
+    ],
+    [
+      "invariants calabi",
+      0.6092925667762756
+    ],
+    [
+      "invariants calabi yau",
+      0.6067444682121277
+    ],
+    [
+      "motivic donaldson",
+      0.5371153950691223
+    ],
+    [
+      "thomas invariants",
+      0.5091471076011658
+    ],
+    [
+      "calabi yau folds",
+      0.5069876909255981
+    ],
+    [
+      "motivic donaldson thomas",
+      0.48809605836868286
+    ],
+    [
+      "calabi yau threefold",
+      0.48277992010116577
+    ]
+  ],
+  "32": [
+    [
+      "jacobian conjecture",
+      0.5887202620506287
+    ],
+    [
+      "plane jacobian conjecture",
+      0.5530781745910645
+    ],
+    [
+      "polynomial maps",
+      0.5258996486663818
+    ],
+    [
+      "birkhoff conjecture",
+      0.5182310938835144
+    ],
+    [
+      "polynomial map",
+      0.4872247874736786
+    ],
+    [
+      "irreducible polynomials",
+      0.4452102482318878
+    ],
+    [
+      "conjecture",
+      0.4385375678539276
+    ],
+    [
+      "conjecture called",
+      0.39323481917381287
+    ],
+    [
+      "irreducible",
+      0.39050087332725525
+    ],
+    [
+      "irreducibility",
+      0.38400113582611084
+    ]
+  ],
+  "33": [
+    [
+      "rank tensors",
+      0.7177731394767761
+    ],
+    [
+      "tensor rank",
+      0.6949393153190613
+    ],
+    [
+      "rank one tensors",
+      0.6867207288742065
+    ],
+    [
+      "symmetric border rank",
+      0.6201900839805603
+    ],
+    [
+      "symmetric tensors",
+      0.609673023223877
+    ],
+    [
+      "rank symmetric",
+      0.5770283937454224
+    ],
+    [
+      "symmetric rank",
+      0.5737953186035156
+    ],
+    [
+      "symmetric tensor",
+      0.5629708766937256
+    ],
+    [
+      "tensors",
+      0.5517692565917969
+    ],
+    [
+      "tensor decomposition",
+      0.5199042558670044
+    ]
+  ],
+  "34": [
+    [
+      "motivic zeta functions",
+      0.6389355063438416
+    ],
+    [
+      "motivic zeta",
+      0.5993350744247437
+    ],
+    [
+      "multiple zeta values",
+      0.5185171365737915
+    ],
+    [
+      "multiple zeta",
+      0.5171428918838501
+    ],
+    [
+      "zeta values",
+      0.4920257031917572
+    ],
+    [
+      "zeta functions",
+      0.4483901858329773
+    ],
+    [
+      "euler characteristic",
+      0.4481442868709564
+    ],
+    [
+      "zeta",
+      0.43496182560920715
+    ],
+    [
+      "motivic exponential class",
+      0.39963194727897644
+    ],
+    [
+      "ring varieties",
+      0.3693326413631439
+    ]
+  ],
+  "35": [
+    [
+      "calabi yau manifolds",
+      0.6784310340881348
+    ],
+    [
+      "complex manifolds",
+      0.5947359800338745
+    ],
+    [
+      "symplectic manifolds",
+      0.5662102103233337
+    ],
+    [
+      "yau manifolds",
+      0.554399847984314
+    ],
+    [
+      "hodge metric completion",
+      0.5473672747612
+    ],
+    [
+      "hypercomplex manifold",
+      0.5467909574508667
+    ],
+    [
+      "moduli space",
+      0.5208420753479004
+    ],
+    [
+      "hodge metric",
+      0.5182636380195618
+    ],
+    [
+      "smooth toroidal compactifications",
+      0.5064674615859985
+    ],
+    [
+      "complex symplectic",
+      0.5049380660057068
+    ]
+  ],
+  "36": [
+    [
+      "siegel modular forms",
+      0.8062812685966492
+    ],
+    [
+      "valued modular forms",
+      0.7577199935913086
+    ],
+    [
+      "modular forms",
+      0.7531862854957581
+    ],
+    [
+      "valued siegel modular",
+      0.712660551071167
+    ],
+    [
+      "modular form",
+      0.6747297644615173
+    ],
+    [
+      "vector valued modular",
+      0.6634833812713623
+    ],
+    [
+      "siegel modular",
+      0.633819580078125
+    ],
+    [
+      "vector valued siegel",
+      0.6287536025047302
+    ],
+    [
+      "valued modular",
+      0.598356306552887
+    ],
+    [
+      "valued siegel",
+      0.5401051044464111
+    ]
+  ],
+  "37": [
+    [
+      "geometric complexity theory",
+      0.49891456961631775
+    ],
+    [
+      "gr obner basis",
+      0.4543065130710602
+    ],
+    [
+      "obner basis",
+      0.4500184655189514
+    ],
+    [
+      "geometric complexity",
+      0.4281388223171234
+    ],
+    [
+      "canonical form",
+      0.41731056571006775
+    ],
+    [
+      "decomposition",
+      0.40117907524108887
+    ],
+    [
+      "monomials",
+      0.3998781144618988
+    ],
+    [
+      "algebraic",
+      0.3620467185974121
+    ],
+    [
+      "gr obner bases",
+      0.33696576952934265
+    ],
+    [
+      "quadratic modules",
+      0.3244563937187195
+    ]
+  ],
+  "38": [
+    [
+      "bundles hilbert schemes",
+      0.6834165453910828
+    ],
+    [
+      "algebraic vector bundles",
+      0.6162515878677368
+    ],
+    [
+      "bundles hilbert",
+      0.6004549264907837
+    ],
+    [
+      "tautological bundles hilbert",
+      0.5933508276939392
+    ],
+    [
+      "tautological bundles",
+      0.5898202061653137
+    ],
+    [
+      "algebraic vector bundle",
+      0.58278888463974
+    ],
+    [
+      "bundles",
+      0.5537556409835815
+    ],
+    [
+      "line bundles",
+      0.5311188101768494
+    ],
+    [
+      "vector bundles projective",
+      0.5300859808921814
+    ],
+    [
+      "syzygy bundles",
+      0.5295799970626831
+    ]
+  ],
+  "39": [
+    [
+      "valuated matroids",
+      0.4904309809207916
+    ],
+    [
+      "matroids hyperfields",
+      0.4798738360404968
+    ],
+    [
+      "spanning trees",
+      0.44672244787216187
+    ],
+    [
+      "matroids",
+      0.4072171747684479
+    ],
+    [
+      "matroid",
+      0.3872719407081604
+    ],
+    [
+      "intersection pairings",
+      0.3655838966369629
+    ],
+    [
+      "hyperfields",
+      0.36529573798179626
+    ],
+    [
+      "metric graphs",
+      0.35584843158721924
+    ],
+    [
+      "grassmann",
+      0.3388770818710327
+    ],
+    [
+      "graphs",
+      0.33375057578086853
+    ]
+  ],
+  "40": [
+    [
+      "ulrich bundles rank",
+      0.7794392108917236
+    ],
+    [
+      "special ulrich bundles",
+      0.7742801308631897
+    ],
+    [
+      "stable ulrich bundles",
+      0.7707677483558655
+    ],
+    [
+      "ulrich bundles arbitrary",
+      0.7635762095451355
+    ],
+    [
+      "ulrich bundles",
+      0.7501635551452637
+    ],
+    [
+      "rank ulrich bundle",
+      0.7406344413757324
+    ],
+    [
+      "ulrich bundle",
+      0.6714081168174744
+    ],
+    [
+      "vector bundles projective",
+      0.6358309388160706
+    ],
+    [
+      "bundles rank",
+      0.6296165585517883
+    ],
+    [
+      "bundles projective",
+      0.6265722513198853
+    ]
+  ],
+  "41": [
+    [
+      "secant varieties veronese",
+      0.7355443835258484
+    ],
+    [
+      "segre veronese varieties",
+      0.7215662598609924
+    ],
+    [
+      "secant varieties",
+      0.712153971195221
+    ],
+    [
+      "secant variety",
+      0.6578459143638611
+    ],
+    [
+      "varieties secant",
+      0.6543623208999634
+    ],
+    [
+      "veronese varieties",
+      0.638816773891449
+    ],
+    [
+      "varieties segre",
+      0.6203033328056335
+    ],
+    [
+      "varieties veronese",
+      0.6153334379196167
+    ],
+    [
+      "variety segre",
+      0.5585321187973022
+    ],
+    [
+      "grassmannian",
+      0.5181732177734375
+    ]
+  ],
+  "42": [
+    [
+      "tilting bundles",
+      0.5445632338523865
+    ],
+    [
+      "relative singularity categories",
+      0.5351462960243225
+    ],
+    [
+      "categorical resolution singularities",
+      0.5169793963432312
+    ],
+    [
+      "noncommutative deformations",
+      0.5128566026687622
+    ],
+    [
+      "categories coherent sheaves",
+      0.5040915608406067
+    ],
+    [
+      "singularity categories",
+      0.5024973750114441
+    ],
+    [
+      "coherent sheaves",
+      0.5018409490585327
+    ],
+    [
+      "homological projective duality",
+      0.46825745701789856
+    ],
+    [
+      "tilting bundle",
+      0.4668557047843933
+    ],
+    [
+      "projective duality",
+      0.46134838461875916
+    ]
+  ],
+  "43": [
+    [
+      "hypergeometric differential equations",
+      0.6690744757652283
+    ],
+    [
+      "classical hypergeometric",
+      0.6615561842918396
+    ],
+    [
+      "hypergeometric functions",
+      0.6577531099319458
+    ],
+    [
+      "hypergeometric systems",
+      0.6564599871635437
+    ],
+    [
+      "generalized hypergeometric",
+      0.6554783582687378
+    ],
+    [
+      "hypergeometric differential",
+      0.6522019505500793
+    ],
+    [
+      "hypergeometric integrals associated",
+      0.642932653427124
+    ],
+    [
+      "hypergeometric equations",
+      0.6306279897689819
+    ],
+    [
+      "hypergeometric integrals",
+      0.6107667088508606
+    ],
+    [
+      "hypergeometric functions _3f_2",
+      0.6075757145881653
+    ]
+  ],
+  "44": [
+    [
+      "mirror symmetry toric",
+      0.7103687524795532
+    ],
+    [
+      "syz mirror symmetry",
+      0.6950887441635132
+    ],
+    [
+      "ginzburg mirror symmetry",
+      0.662121593952179
+    ],
+    [
+      "symmetry toric",
+      0.6333746910095215
+    ],
+    [
+      "homological mirror symmetry",
+      0.6082578301429749
+    ],
+    [
+      "mirror symmetry conjecture",
+      0.5850223302841187
+    ],
+    [
+      "witten invariants",
+      0.5746716260910034
+    ],
+    [
+      "gromov witten invariants",
+      0.5671054124832153
+    ],
+    [
+      "syz mirror",
+      0.5582808256149292
+    ],
+    [
+      "toric hypersurfaces",
+      0.5578601360321045
+    ]
+  ],
+  "45": [
+    [
+      "polynomial systems",
+      0.6272103786468506
+    ],
+    [
+      "polynomial size",
+      0.484923779964447
+    ],
+    [
+      "semi algebraic",
+      0.4583318829536438
+    ],
+    [
+      "polynomials",
+      0.4381832182407379
+    ],
+    [
+      "polynomials degree",
+      0.41810116171836853
+    ],
+    [
+      "multiplicity structure",
+      0.41375991702079773
+    ],
+    [
+      "polynomial",
+      0.3707664906978607
+    ],
+    [
+      "algebraic geometry",
+      0.3642662763595581
+    ],
+    [
+      "real algebraic geometry",
+      0.35932350158691406
+    ],
+    [
+      "algebraic",
+      0.3540651202201843
+    ]
+  ],
+  "46": [
+    [
+      "surface singularities",
+      0.542763888835907
+    ],
+    [
+      "line singularities",
+      0.5214723348617554
+    ],
+    [
+      "curve singularities",
+      0.5123869776725769
+    ],
+    [
+      "isolated singularity",
+      0.5084671378135681
+    ],
+    [
+      "plane curve singularities",
+      0.5080142617225647
+    ],
+    [
+      "singularities",
+      0.48569363355636597
+    ],
+    [
+      "curve singularity",
+      0.4462243914604187
+    ],
+    [
+      "plane curve singularity",
+      0.4376452565193176
+    ],
+    [
+      "singularity",
+      0.38876473903656006
+    ],
+    [
+      "analytic plane curves",
+      0.38143062591552734
+    ]
+  ],
+  "47": [
+    [
+      "unramified brauer group",
+      0.5019928812980652
+    ],
+    [
+      "brauer group homogeneous",
+      0.47853004932403564
+    ],
+    [
+      "des espaces homog",
+      0.47669488191604614
+    ],
+    [
+      "compactification algebraic",
+      0.46994689106941223
+    ],
+    [
+      "compactification algebraic spaces",
+      0.46957382559776306
+    ],
+    [
+      "espaces homog enes",
+      0.46457791328430176
+    ],
+    [
+      "nagata compactification algebraic",
+      0.445012629032135
+    ],
+    [
+      "algebraic spaces",
+      0.427462637424469
+    ],
+    [
+      "groupe de brauer",
+      0.41731828451156616
+    ],
+    [
+      "finite stabilizer",
+      0.4154498875141144
+    ]
+  ],
+  "48": [
+    [
+      "shimura varieties hodge",
+      0.7618171572685242
+    ],
+    [
+      "models shimura varieties",
+      0.7551071643829346
+    ],
+    [
+      "certain shimura varieties",
+      0.745221734046936
+    ],
+    [
+      "shimura varieties abelian",
+      0.7377151846885681
+    ],
+    [
+      "shimura varieties",
+      0.7372143268585205
+    ],
+    [
+      "shimura varieties pel",
+      0.7286308407783508
+    ],
+    [
+      "shimura varieties parahoric",
+      0.7251196503639221
+    ],
+    [
+      "shimura variety",
+      0.7009366750717163
+    ],
+    [
+      "hodge type shimura",
+      0.6799314022064209
+    ],
+    [
+      "unitary shimura varieties",
+      0.6565311551094055
+    ]
+  ],
+  "49": [
+    [
+      "triangulated categories motives",
+      0.7148864269256592
+    ],
+    [
+      "derived category motives",
+      0.6791597008705139
+    ],
+    [
+      "motivic sheaves",
+      0.6533123254776001
+    ],
+    [
+      "mixed tate motives",
+      0.6449171304702759
+    ],
+    [
+      "category mixed motives",
+      0.6369453072547913
+    ],
+    [
+      "tate motives",
+      0.6109469532966614
+    ],
+    [
+      "motives mixed",
+      0.5983191132545471
+    ],
+    [
+      "category motives",
+      0.596566379070282
+    ],
+    [
+      "categories motives",
+      0.5965148210525513
+    ],
+    [
+      "artin tate motives",
+      0.5888012051582336
+    ]
+  ],
+  "50": [
+    [
+      "hodge conjecture",
+      0.7553780674934387
+    ],
+    [
+      "possible hodge groups",
+      0.6969056129455566
+    ],
+    [
+      "hodge groups",
+      0.6526715755462646
+    ],
+    [
+      "hodge numbers",
+      0.6447327733039856
+    ],
+    [
+      "hodge cycles",
+      0.6353899240493774
+    ],
+    [
+      "integral hodge classes",
+      0.6302074193954468
+    ],
+    [
+      "hodge structures",
+      0.6293603777885437
+    ],
+    [
+      "hodge structure",
+      0.6116502285003662
+    ],
+    [
+      "hodge classes",
+      0.602575421333313
+    ],
+    [
+      "hodge witt reduction",
+      0.5757400989532471
+    ]
+  ],
+  "51": [
+    [
+      "numbers abelian varieties",
+      0.7337636947631836
+    ],
+    [
+      "abelian varieties dimension",
+      0.7193942666053772
+    ],
+    [
+      "abelian varieties",
+      0.7186233401298523
+    ],
+    [
+      "abelian variety dimension",
+      0.7108184099197388
+    ],
+    [
+      "abelian variety",
+      0.6892870664596558
+    ],
+    [
+      "points abelian varieties",
+      0.6743102669715881
+    ],
+    [
+      "holds abelian variety",
+      0.6739046573638916
+    ],
+    [
+      "cm abelian varieties",
+      0.6191176772117615
+    ],
+    [
+      "polarized abelian variety",
+      0.5808930397033691
+    ],
+    [
+      "varieties dimension",
+      0.5567753314971924
+    ]
+  ],
+  "52": [
+    [
+      "adic hodge theory",
+      0.5662263035774231
+    ],
+    [
+      "adic sheaves",
+      0.5255226492881775
+    ],
+    [
+      "adic etale cohomology",
+      0.5161754488945007
+    ],
+    [
+      "adic cohomology",
+      0.4999065697193146
+    ],
+    [
+      "arithmetic mathcal modules",
+      0.4802485406398773
+    ],
+    [
+      "etale cohomology",
+      0.44899845123291016
+    ],
+    [
+      "hodge theory",
+      0.4384987950325012
+    ],
+    [
+      "arithmetic modules",
+      0.4265559911727905
+    ],
+    [
+      "adic etale",
+      0.42138245701789856
+    ],
+    [
+      "mathcal modules",
+      0.4090694487094879
+    ]
+  ],
+  "53": [
+    [
+      "mathcal gauge theories",
+      0.6643739342689514
+    ],
+    [
+      "gauge theories",
+      0.6556093096733093
+    ],
+    [
+      "supersymmetric gauge theories",
+      0.6476205587387085
+    ],
+    [
+      "gauge theory",
+      0.5972207188606262
+    ],
+    [
+      "mathcal supersymmetric gauge",
+      0.5708549618721008
+    ],
+    [
+      "supersymmetric gauge",
+      0.5452346205711365
+    ],
+    [
+      "dimensional gauge",
+      0.5023916363716125
+    ],
+    [
+      "mathcal gauge",
+      0.47465017437934875
+    ],
+    [
+      "mathcal supersymmetric",
+      0.4591325521469116
+    ],
+    [
+      "branches dimensional mathcal",
+      0.43899020552635193
+    ]
+  ],
+  "54": [
+    [
+      "chow group cycles",
+      0.6262814402580261
+    ],
+    [
+      "hyperk ahler fourfolds",
+      0.5824499130249023
+    ],
+    [
+      "hyperk ahler varieties",
+      0.5590208768844604
+    ],
+    [
+      "chow group zero",
+      0.5495128035545349
+    ],
+    [
+      "chow theoretic",
+      0.5393473505973816
+    ],
+    [
+      "hyperk ahler variety",
+      0.5353193283081055
+    ],
+    [
+      "chow groups",
+      0.5314753651618958
+    ],
+    [
+      "bloch beilinson conjectures",
+      0.5235350131988525
+    ],
+    [
+      "chow group",
+      0.49823978543281555
+    ],
+    [
+      "ahler fourfolds",
+      0.4925793409347534
+    ]
+  ],
+  "55": [
+    [
+      "tropical varieties",
+      0.6611551642417908
+    ],
+    [
+      "tropical scheme",
+      0.6404217481613159
+    ],
+    [
+      "tropical variety",
+      0.6401312351226807
+    ],
+    [
+      "tropical geometry",
+      0.6322024464607239
+    ],
+    [
+      "tropical dual numbers",
+      0.6308258771896362
+    ],
+    [
+      "tropical curves",
+      0.6176170706748962
+    ],
+    [
+      "plane tropical curves",
+      0.6129879355430603
+    ],
+    [
+      "tropical complex",
+      0.6084070205688477
+    ],
+    [
+      "divisors tropical",
+      0.595178484916687
+    ],
+    [
+      "tropical hypersurfaces",
+      0.5898510217666626
+    ]
+  ],
+  "56": [
+    [
+      "mixed hodge structures",
+      0.8052297830581665
+    ],
+    [
+      "hodge structures mixed",
+      0.786011815071106
+    ],
+    [
+      "mixed hodge structure",
+      0.7763609886169434
+    ],
+    [
+      "hodge structures",
+      0.7756975889205933
+    ],
+    [
+      "mixed hodge complexes",
+      0.7702217102050781
+    ],
+    [
+      "structures mixed hodge",
+      0.768706202507019
+    ],
+    [
+      "hodge structure associated",
+      0.7653977274894714
+    ],
+    [
+      "hodge complexes",
+      0.7651734352111816
+    ],
+    [
+      "hodge theory",
+      0.7599414587020874
+    ],
+    [
+      "variations hodge structures",
+      0.7532914876937866
+    ]
+  ],
+  "57": [
+    [
+      "holomorphic symplectic varieties",
+      0.6050738096237183
+    ],
+    [
+      "symplectic varieties",
+      0.5666799545288086
+    ],
+    [
+      "irreducible holomorphic symplectic",
+      0.5389052033424377
+    ],
+    [
+      "holomorphic symplectic manifolds",
+      0.5325148701667786
+    ],
+    [
+      "k3 surfaces",
+      0.5300012230873108
+    ],
+    [
+      "symplectic variety",
+      0.5271041989326477
+    ],
+    [
+      "moduli spaces",
+      0.5244803428649902
+    ],
+    [
+      "moduli space",
+      0.4894517660140991
+    ],
+    [
+      "irreducible symplectic",
+      0.48934829235076904
+    ],
+    [
+      "irreducible symplectic manifold",
+      0.48030784726142883
+    ]
+  ],
+  "58": [
+    [
+      "chern fulton classes",
+      0.5371327996253967
+    ],
+    [
+      "determinantal varieties",
+      0.5348058342933655
+    ],
+    [
+      "algebraic varieties",
+      0.531085729598999
+    ],
+    [
+      "chern mather classes",
+      0.5260670781135559
+    ],
+    [
+      "class euler characteristic",
+      0.5246520042419434
+    ],
+    [
+      "compute chern",
+      0.48500221967697144
+    ],
+    [
+      "class projective",
+      0.45088499784469604
+    ],
+    [
+      "euler characteristic",
+      0.4455302059650421
+    ],
+    [
+      "abelian varieties",
+      0.43073800206184387
+    ],
+    [
+      "fulton classes",
+      0.41175392270088196
+    ]
+  ],
+  "59": [
+    [
+      "quasi coherent sheaves",
+      0.5657886862754822
+    ],
+    [
+      "coherent sheaves",
+      0.5365050435066223
+    ],
+    [
+      "quasi coherent sheaf",
+      0.5326379537582397
+    ],
+    [
+      "schemes",
+      0.5155430436134338
+    ],
+    [
+      "category quasi coherent",
+      0.5098289847373962
+    ],
+    [
+      "coherent sheaf",
+      0.4948608875274658
+    ],
+    [
+      "sheaves",
+      0.4911253750324249
+    ],
+    [
+      "sheaf",
+      0.4830041527748108
+    ],
+    [
+      "algebraic stacks",
+      0.4632534980773926
+    ],
+    [
+      "tensor triangular chow",
+      0.44688764214515686
+    ]
+  ],
+  "60": [
+    [
+      "symplectic poisson structures",
+      0.7884472012519836
+    ],
+    [
+      "poisson manifolds",
+      0.7062423229217529
+    ],
+    [
+      "shifted poisson structures",
+      0.6848006248474121
+    ],
+    [
+      "holomorphic poisson deformations",
+      0.6793017983436584
+    ],
+    [
+      "symplectic structures derived",
+      0.6749546527862549
+    ],
+    [
+      "shifted symplectic poisson",
+      0.6725888252258301
+    ],
+    [
+      "symplectic structures",
+      0.6669159531593323
+    ],
+    [
+      "deformations holomorphic poisson",
+      0.6647564172744751
+    ],
+    [
+      "holomorphic poisson submanifolds",
+      0.6584732532501221
+    ],
+    [
+      "poisson structures",
+      0.6563708186149597
+    ]
+  ],
+  "61": [
+    [
+      "chow groups modulus",
+      0.6338651776313782
+    ],
+    [
+      "higher chow groups",
+      0.6258448362350464
+    ],
+    [
+      "chow group modulus",
+      0.5946745276451111
+    ],
+    [
+      "higher chow group",
+      0.5750093460083008
+    ],
+    [
+      "modulus higher chow",
+      0.5609010457992554
+    ],
+    [
+      "chow groups",
+      0.5332561135292053
+    ],
+    [
+      "chow group",
+      0.4722016453742981
+    ],
+    [
+      "higher chow",
+      0.462616890668869
+    ],
+    [
+      "algebraic cycles",
+      0.42445340752601624
+    ],
+    [
+      "chow",
+      0.41848084330558777
+    ]
+  ],
+  "62": [
+    [
+      "rational surfaces",
+      0.6011630296707153
+    ],
+    [
+      "smooth cubic hypersurfaces",
+      0.5639030933380127
+    ],
+    [
+      "cubic hypersurfaces",
+      0.5554739236831665
+    ],
+    [
+      "cubic surfaces",
+      0.533162534236908
+    ],
+    [
+      "del pezzo surfaces",
+      0.5305847525596619
+    ],
+    [
+      "pezzo surfaces degree",
+      0.5137744545936584
+    ],
+    [
+      "pezzo surfaces",
+      0.491075724363327
+    ],
+    [
+      "rational distance plane",
+      0.4790040850639343
+    ],
+    [
+      "hypersurfaces dimension least",
+      0.4744298458099365
+    ],
+    [
+      "hypersurfaces",
+      0.4633399546146393
+    ]
+  ],
+  "63": [
+    [
+      "cohen macaulay algebra",
+      0.5836477875709534
+    ],
+    [
+      "maximal cohen macaulay",
+      0.5731968879699707
+    ],
+    [
+      "macaulay algebra",
+      0.5630092024803162
+    ],
+    [
+      "local noetherian",
+      0.5393604636192322
+    ],
+    [
+      "noetherian local",
+      0.534349262714386
+    ],
+    [
+      "local rings",
+      0.5322191119194031
+    ],
+    [
+      "local cohomology modules",
+      0.5200910568237305
+    ],
+    [
+      "cohen macaulay local",
+      0.5183154344558716
+    ],
+    [
+      "local ring",
+      0.5040194988250732
+    ],
+    [
+      "macaulay local",
+      0.4662220776081085
+    ]
+  ],
+  "64": [
+    [
+      "galois covered hermitian",
+      0.5360134243965149
+    ],
+    [
+      "maximal hermitian curve",
+      0.5171456336975098
+    ],
+    [
+      "maximal curves",
+      0.5021159648895264
+    ],
+    [
+      "galois covered",
+      0.49145352840423584
+    ],
+    [
+      "mumford curves",
+      0.43739256262779236
+    ],
+    [
+      "covered hermitian curve",
+      0.4365236163139343
+    ],
+    [
+      "galois",
+      0.41530439257621765
+    ],
+    [
+      "hermitian curve mathcal",
+      0.41356921195983887
+    ],
+    [
+      "mathcal h_q",
+      0.4117744266986847
+    ],
+    [
+      "maximal curve",
+      0.40407291054725647
+    ]
+  ],
+  "65": [
+    [
+      "langlands correspondence",
+      0.6618215441703796
+    ],
+    [
+      "langlands theory",
+      0.644328773021698
+    ],
+    [
+      "langlands parameters proof",
+      0.6341789960861206
+    ],
+    [
+      "langlands conjecture",
+      0.6079345345497131
+    ],
+    [
+      "local langlands correspondence",
+      0.606365978717804
+    ],
+    [
+      "geometric langlands",
+      0.5880545377731323
+    ],
+    [
+      "global langlands parameters",
+      0.5780693292617798
+    ],
+    [
+      "langlands parameters",
+      0.5596662163734436
+    ],
+    [
+      "global langlands",
+      0.5445131063461304
+    ],
+    [
+      "cuspidal automorphic forms",
+      0.5415330529212952
+    ]
+  ],
+  "66": [
+    [
+      "nonnegative polynomials sums",
+      0.6332147717475891
+    ],
+    [
+      "cone nonnegative polynomials",
+      0.6302469372749329
+    ],
+    [
+      "nonnegative circuit polynomials",
+      0.6124647855758667
+    ],
+    [
+      "nonnegative polynomials",
+      0.6082241535186768
+    ],
+    [
+      "polynomials sums squares",
+      0.5532416105270386
+    ],
+    [
+      "polynomials sums",
+      0.4688536822795868
+    ],
+    [
+      "sums nonnegative circuit",
+      0.4665069282054901
+    ],
+    [
+      "sum squares representations",
+      0.4531903564929962
+    ],
+    [
+      "sums nonnegative",
+      0.4501078724861145
+    ],
+    [
+      "circuit polynomials",
+      0.43584927916526794
+    ]
+  ],
+  "67": [
+    [
+      "rings symplectic resolutions",
+      0.7230765223503113
+    ],
+    [
+      "symplectic resolutions",
+      0.6674482822418213
+    ],
+    [
+      "cox rings symplectic",
+      0.6623882055282593
+    ],
+    [
+      "commutative crepant resolutions",
+      0.6269984841346741
+    ],
+    [
+      "resolutions quotient singularities",
+      0.6238276958465576
+    ],
+    [
+      "resolutions dimensional quotient",
+      0.5348404049873352
+    ],
+    [
+      "symplectic geometry",
+      0.5271435976028442
+    ],
+    [
+      "symplectic quotient",
+      0.5256383419036865
+    ],
+    [
+      "non commutative resolutions",
+      0.5143355131149292
+    ],
+    [
+      "symplectic reduction",
+      0.4885729253292084
+    ]
+  ],
+  "68": [
+    [
+      "algebraic monodromy",
+      0.6527636647224426
+    ],
+    [
+      "cohomology milnor",
+      0.5154825448989868
+    ],
+    [
+      "bimodal singularities",
+      0.48493146896362305
+    ],
+    [
+      "hypersurfaces",
+      0.4614982306957245
+    ],
+    [
+      "twisted alexander polynomials",
+      0.46037185192108154
+    ],
+    [
+      "non isolated singularities",
+      0.45779526233673096
+    ],
+    [
+      "isolated singularities",
+      0.45308685302734375
+    ],
+    [
+      "meromorphic",
+      0.45278388261795044
+    ],
+    [
+      "milnor fiber complex",
+      0.4493005573749542
+    ],
+    [
+      "motivic milnor fibers",
+      0.44900834560394287
+    ]
+  ],
+  "69": [
+    [
+      "witt vectors",
+      0.5135056972503662
+    ],
+    [
+      "hochschild homology",
+      0.4879840314388275
+    ],
+    [
+      "typical witt vectors",
+      0.47330570220947266
+    ],
+    [
+      "hodge tate structures",
+      0.4507315456867218
+    ],
+    [
+      "cyclic homology",
+      0.4300595223903656
+    ],
+    [
+      "cohomology",
+      0.4161311388015747
+    ],
+    [
+      "periodic cyclic homology",
+      0.4071548879146576
+    ],
+    [
+      "geometric syntomic cohomology",
+      0.40564000606536865
+    ],
+    [
+      "typical witt",
+      0.4028394818305969
+    ],
+    [
+      "deligne cohomology",
+      0.396990031003952
+    ]
+  ],
+  "70": [
+    [
+      "feynman amplitudes",
+      0.4867819547653198
+    ],
+    [
+      "elliptic dilogarithm",
+      0.45512938499450684
+    ],
+    [
+      "sunset feynman integral",
+      0.45212122797966003
+    ],
+    [
+      "invariants riemann",
+      0.43300285935401917
+    ],
+    [
+      "feynman integrals",
+      0.4214060604572296
+    ],
+    [
+      "invariants riemann sphere",
+      0.41543707251548767
+    ],
+    [
+      "motivic cohomology",
+      0.402054101228714
+    ],
+    [
+      "class motivic cohomology",
+      0.3972384035587311
+    ],
+    [
+      "symanzik polynomials",
+      0.3848009705543518
+    ],
+    [
+      "hurwitz schemes",
+      0.3819827139377594
+    ]
+  ],
+  "71": [
+    [
+      "category theory higher",
+      0.6344686150550842
+    ],
+    [
+      "higher category theory",
+      0.6334450840950012
+    ],
+    [
+      "category theory",
+      0.5948612689971924
+    ],
+    [
+      "abelian categories",
+      0.5747829675674438
+    ],
+    [
+      "functors",
+      0.5195982456207275
+    ],
+    [
+      "parametrized higher category",
+      0.5195114016532898
+    ],
+    [
+      "homological algebra",
+      0.5185425281524658
+    ],
+    [
+      "algebraic structures",
+      0.5087735056877136
+    ],
+    [
+      "infty categories",
+      0.5050312876701355
+    ],
+    [
+      "functor",
+      0.5008146166801453
+    ]
+  ],
+  "72": [
+    [
+      "meromorphic connections",
+      0.5462623238563538
+    ],
+    [
+      "meromorphic connection",
+      0.5320168733596802
+    ],
+    [
+      "moduli spaces",
+      0.5264418125152588
+    ],
+    [
+      "moduli space",
+      0.48305901885032654
+    ],
+    [
+      "isomonodromic deformations",
+      0.47834986448287964
+    ],
+    [
+      "monodromy representation",
+      0.47202765941619873
+    ],
+    [
+      "equivariant principal bundles",
+      0.46001535654067993
+    ],
+    [
+      "projective connections",
+      0.445295512676239
+    ],
+    [
+      "isomonodromic deformation",
+      0.44223877787590027
+    ],
+    [
+      "line bundles",
+      0.43420708179473877
+    ]
+  ],
+  "73": [
+    [
+      "phylogenetic networks",
+      0.6218957304954529
+    ],
+    [
+      "phylogenetic invariants",
+      0.5727719664573669
+    ],
+    [
+      "reaction networks",
+      0.5712581276893616
+    ],
+    [
+      "phylogenetic complexity",
+      0.5346828699111938
+    ],
+    [
+      "phylogenetic trees",
+      0.5251013040542603
+    ],
+    [
+      "trees networks",
+      0.5168303847312927
+    ],
+    [
+      "models phylogenetic",
+      0.5067096948623657
+    ],
+    [
+      "phylogenetic tensors",
+      0.48017439246177673
+    ],
+    [
+      "phylogenetic",
+      0.47450774908065796
+    ],
+    [
+      "markov invariants",
+      0.46073511242866516
+    ]
+  ],
+  "74": [
+    [
+      "pluricanonical bundles",
+      0.6112869381904602
+    ],
+    [
+      "log pluricanonical bundles",
+      0.5498605966567993
+    ],
+    [
+      "multiplier ideal sheaves",
+      0.5184421539306641
+    ],
+    [
+      "conjecture surfaces",
+      0.47208818793296814
+    ],
+    [
+      "sheaves",
+      0.46823951601982117
+    ],
+    [
+      "direct images pluricanonical",
+      0.46219220757484436
+    ],
+    [
+      "ideal sheaves",
+      0.4613245725631714
+    ],
+    [
+      "bundles",
+      0.45069798827171326
+    ],
+    [
+      "holomorphic sections",
+      0.446627676486969
+    ],
+    [
+      "bloch conjecture surfaces",
+      0.43129491806030273
+    ]
+  ],
+  "75": [
+    [
+      "resolution singularities",
+      0.6173595190048218
+    ],
+    [
+      "classes singularities",
+      0.5210639238357544
+    ],
+    [
+      "point singularities",
+      0.4944123327732086
+    ],
+    [
+      "isolated singularities",
+      0.488532155752182
+    ],
+    [
+      "double point singularities",
+      0.48291444778442383
+    ],
+    [
+      "algebraic varieties",
+      0.47670772671699524
+    ],
+    [
+      "singularities",
+      0.4692225158214569
+    ],
+    [
+      "complex algebraic varieties",
+      0.46224892139434814
+    ],
+    [
+      "multiplicity",
+      0.4544694423675537
+    ],
+    [
+      "singularities positive",
+      0.41240307688713074
+    ]
+  ],
+  "76": [
+    [
+      "reed muller codes",
+      0.6896786093711853
+    ],
+    [
+      "algebraic geometry codes",
+      0.631289541721344
+    ],
+    [
+      "linear codes",
+      0.6292430758476257
+    ],
+    [
+      "muller codes",
+      0.6029545068740845
+    ],
+    [
+      "codes constructed",
+      0.5952584743499756
+    ],
+    [
+      "codes defined",
+      0.5667203068733215
+    ],
+    [
+      "generalized hamming weights",
+      0.5323367714881897
+    ],
+    [
+      "toric codes",
+      0.5270029306411743
+    ],
+    [
+      "codes associated",
+      0.5268145203590393
+    ],
+    [
+      "projective reed muller",
+      0.5165850520133972
+    ]
+  ],
+  "77": [
+    [
+      "fine compactified jacobians",
+      0.6751629114151001
+    ],
+    [
+      "compactified jacobians",
+      0.6638284921646118
+    ],
+    [
+      "universal compactified jacobian",
+      0.6288070678710938
+    ],
+    [
+      "compactified jacobian",
+      0.6228407621383667
+    ],
+    [
+      "affine line bundles",
+      0.6133477091789246
+    ],
+    [
+      "line bundles",
+      0.567387044429779
+    ],
+    [
+      "moduli spaces",
+      0.5507626533508301
+    ],
+    [
+      "compactifications",
+      0.5455644130706787
+    ],
+    [
+      "bundles",
+      0.5446773171424866
+    ],
+    [
+      "formal orbifolds",
+      0.49794143438339233
+    ]
+  ],
+  "78": [
+    [
+      "toric varieties",
+      0.647155225276947
+    ],
+    [
+      "del pezzo surfaces",
+      0.5073760747909546
+    ],
+    [
+      "calabi yau hypersurfaces",
+      0.5047166347503662
+    ],
+    [
+      "pezzo surfaces",
+      0.4967229962348938
+    ],
+    [
+      "yau hypersurfaces",
+      0.4780755639076233
+    ],
+    [
+      "welschinger invariants",
+      0.47765234112739563
+    ],
+    [
+      "calabi yau surfaces",
+      0.47534072399139404
+    ],
+    [
+      "complete intersections grassmannians",
+      0.4719025194644928
+    ],
+    [
+      "welschinger invariants real",
+      0.46098020672798157
+    ],
+    [
+      "invariants",
+      0.45311328768730164
+    ]
+  ],
+  "79": [
+    [
+      "syzygies line bundles",
+      0.6735767126083374
+    ],
+    [
+      "projective varieties",
+      0.6033247113227844
+    ],
+    [
+      "smooth projective varieties",
+      0.5970991253852844
+    ],
+    [
+      "segre veronese varieties",
+      0.5780750513076782
+    ],
+    [
+      "veronese varieties",
+      0.5663356184959412
+    ],
+    [
+      "projective varieties regular",
+      0.5245279669761658
+    ],
+    [
+      "asymptotic syzygies",
+      0.5220118165016174
+    ],
+    [
+      "line bundles",
+      0.5137957334518433
+    ],
+    [
+      "line bundles segre",
+      0.5112450122833252
+    ],
+    [
+      "smooth projective",
+      0.5055173635482788
+    ]
+  ],
+  "80": [
+    [
+      "one foliations projective",
+      0.7326927185058594
+    ],
+    [
+      "codimension one foliations",
+      0.7308478951454163
+    ],
+    [
+      "foliations projective",
+      0.7170952558517456
+    ],
+    [
+      "foliations numerically trivial",
+      0.7004050612449646
+    ],
+    [
+      "holomorphic foliations",
+      0.6601149439811707
+    ],
+    [
+      "dimensional foliation",
+      0.6396886706352234
+    ],
+    [
+      "characteristic foliation",
+      0.6204245686531067
+    ],
+    [
+      "foliations curves",
+      0.6141958236694336
+    ],
+    [
+      "foliations mathbb",
+      0.6093679070472717
+    ],
+    [
+      "holomorphic foliation",
+      0.603888750076294
+    ]
+  ],
+  "81": [
+    [
+      "weakly tannakian categories",
+      0.56043541431427
+    ],
+    [
+      "etale homotopy type",
+      0.5452855229377747
+    ],
+    [
+      "fiber functors",
+      0.5352246165275574
+    ],
+    [
+      "rational homotopy types",
+      0.5341191291809082
+    ],
+    [
+      "homotopy types",
+      0.5183230042457581
+    ],
+    [
+      "etale homotopy",
+      0.517708420753479
+    ],
+    [
+      "functor formalisms",
+      0.5169822573661804
+    ],
+    [
+      "fiber functors tannakian",
+      0.5084781646728516
+    ],
+    [
+      "six functor formalisms",
+      0.48642662167549133
+    ],
+    [
+      "functors tannakian",
+      0.48527488112449646
+    ]
+  ],
+  "82": [
+    [
+      "algebraic knots",
+      0.5932852625846863
+    ],
+    [
+      "fundamental groups",
+      0.5378600358963013
+    ],
+    [
+      "compute fundamental groups",
+      0.5291399955749512
+    ],
+    [
+      "braid group",
+      0.5287736654281616
+    ],
+    [
+      "fundamental groups complements",
+      0.5203216671943665
+    ],
+    [
+      "fundamental group",
+      0.4935671091079712
+    ],
+    [
+      "braid monodromy",
+      0.48938170075416565
+    ],
+    [
+      "fundamental group complement",
+      0.4861774444580078
+    ],
+    [
+      "curve complements",
+      0.4780822992324829
+    ],
+    [
+      "topological invariant",
+      0.45489010214805603
+    ]
+  ],
+  "83": [
+    [
+      "hilbert schemes points",
+      0.6516530513763428
+    ],
+    [
+      "hilbert scheme points",
+      0.6467571258544922
+    ],
+    [
+      "hilbert schemes",
+      0.6305696964263916
+    ],
+    [
+      "commutative hilbert schemes",
+      0.5915940999984741
+    ],
+    [
+      "hilbert scheme",
+      0.5878557562828064
+    ],
+    [
+      "relative hilbert scheme",
+      0.5793288946151733
+    ],
+    [
+      "schemes points",
+      0.553365170955658
+    ],
+    [
+      "scheme points",
+      0.49486085772514343
+    ],
+    [
+      "schemes",
+      0.4847918450832367
+    ],
+    [
+      "locally planar curve",
+      0.4534781277179718
+    ]
+  ],
+  "84": [
+    [
+      "stable sheaves",
+      0.48635634779930115
+    ],
+    [
+      "bogomolov gieseker inequality",
+      0.4495490789413452
+    ],
+    [
+      "stable sheaves enriques",
+      0.44061478972435
+    ],
+    [
+      "generalized bogomolov gieseker",
+      0.4366373121738434
+    ],
+    [
+      "moduli spaces",
+      0.4316408038139343
+    ],
+    [
+      "objects smooth projective",
+      0.43025150895118713
+    ],
+    [
+      "stability conditions",
+      0.42459553480148315
+    ],
+    [
+      "generalized bogomolov",
+      0.42283231019973755
+    ],
+    [
+      "smooth projective",
+      0.40938687324523926
+    ],
+    [
+      "moduli space",
+      0.4083405137062073
+    ]
+  ],
+  "85": [
+    [
+      "graded lie algebras",
+      0.6097424030303955
+    ],
+    [
+      "graded lie algebra",
+      0.5727771520614624
+    ],
+    [
+      "post lie algebras",
+      0.5378031134605408
+    ],
+    [
+      "commutative courant algebroids",
+      0.5289639830589294
+    ],
+    [
+      "lie algebras",
+      0.5276798605918884
+    ],
+    [
+      "differential graded lie",
+      0.4878003001213074
+    ],
+    [
+      "hopf algebras",
+      0.47121214866638184
+    ],
+    [
+      "lie algebroids",
+      0.4601888358592987
+    ],
+    [
+      "lie algebra object",
+      0.45789995789527893
+    ],
+    [
+      "lie algebra",
+      0.45078983902931213
+    ]
+  ],
+  "86": [
+    [
+      "curve genus rank",
+      0.608415424823761
+    ],
+    [
+      "prym varieties",
+      0.5675091743469238
+    ],
+    [
+      "curve genus",
+      0.549683690071106
+    ],
+    [
+      "etale cyclic coverings",
+      0.5424427390098572
+    ],
+    [
+      "hyperelliptic torelli group",
+      0.5272505879402161
+    ],
+    [
+      "genus rank",
+      0.5029852390289307
+    ],
+    [
+      "jacobian varieties",
+      0.5027684569358826
+    ],
+    [
+      "prym variety",
+      0.5015106201171875
+    ],
+    [
+      "decomposition jacobian variety",
+      0.47920310497283936
+    ],
+    [
+      "jacobian variety",
+      0.47600942850112915
+    ]
+  ],
+  "87": [
+    [
+      "newton okounkov bodies",
+      0.7013574838638306
+    ],
+    [
+      "limiting okounkov bodies",
+      0.6480057835578918
+    ],
+    [
+      "okounkov bodies associated",
+      0.6369132995605469
+    ],
+    [
+      "newton okounkov body",
+      0.6264707446098328
+    ],
+    [
+      "okounkov bodies",
+      0.6000580787658691
+    ],
+    [
+      "slices okounkov bodies",
+      0.5843455791473389
+    ],
+    [
+      "okounkov bodies big",
+      0.5643481016159058
+    ],
+    [
+      "global okounkov body",
+      0.5448796153068542
+    ],
+    [
+      "okounkov body",
+      0.5306428074836731
+    ],
+    [
+      "numerical newton okounkov",
+      0.5067280530929565
+    ]
+  ],
+  "88": [
+    [
+      "isolated determinantal singularities",
+      0.6864708065986633
+    ],
+    [
+      "determinantal singularities",
+      0.6810376644134521
+    ],
+    [
+      "codimension singularities",
+      0.6558996438980103
+    ],
+    [
+      "isolated hypersurface singularities",
+      0.653476893901825
+    ],
+    [
+      "hypersurface singularities",
+      0.6498829126358032
+    ],
+    [
+      "bimodal singularities",
+      0.6398062705993652
+    ],
+    [
+      "macaulay codimension singularities",
+      0.6364135146141052
+    ],
+    [
+      "unimodal bimodal singularities",
+      0.6253621578216553
+    ],
+    [
+      "singularities positive characteristic",
+      0.6095438599586487
+    ],
+    [
+      "surface singularities",
+      0.6060285568237305
+    ]
+  ],
+  "89": [
+    [
+      "power flow solutions",
+      0.6064079403877258
+    ],
+    [
+      "power flow equations",
+      0.6018299460411072
+    ],
+    [
+      "solutions power flow",
+      0.5875214338302612
+    ],
+    [
+      "power flow",
+      0.47890493273735046
+    ],
+    [
+      "numerical polynomial homotopy",
+      0.4725910425186157
+    ],
+    [
+      "polynomial systems",
+      0.46638232469558716
+    ],
+    [
+      "polynomial homotopy continuation",
+      0.41521838307380676
+    ],
+    [
+      "flow equations",
+      0.40130695700645447
+    ],
+    [
+      "flow solutions",
+      0.3965497612953186
+    ],
+    [
+      "solutions power",
+      0.37590187788009644
+    ]
+  ],
+  "90": [
+    [
+      "projective varieties",
+      0.636011004447937
+    ],
+    [
+      "algebraic varieties",
+      0.5987340807914734
+    ],
+    [
+      "symmetric projective varieties",
+      0.5815988779067993
+    ],
+    [
+      "computing segre classes",
+      0.5341635346412659
+    ],
+    [
+      "classes projective",
+      0.5269766449928284
+    ],
+    [
+      "euler symmetric projective",
+      0.49802806973457336
+    ],
+    [
+      "splitting varieties",
+      0.4840945601463318
+    ],
+    [
+      "symmetric projective",
+      0.4809904396533966
+    ],
+    [
+      "projective",
+      0.4807714521884918
+    ],
+    [
+      "varieties",
+      0.4574793577194214
+    ]
+  ],
+  "91": [
+    [
+      "rings partial differential",
+      0.517953634262085
+    ],
+    [
+      "ordinary differential operators",
+      0.5024554133415222
+    ],
+    [
+      "differential operators",
+      0.5011551976203918
+    ],
+    [
+      "geometric properties commutative",
+      0.48780375719070435
+    ],
+    [
+      "commuting ordinary differential",
+      0.480711430311203
+    ],
+    [
+      "partial differential operators",
+      0.46009084582328796
+    ],
+    [
+      "commutative rings partial",
+      0.45732778310775757
+    ],
+    [
+      "operators polynomial coefficients",
+      0.4439834952354431
+    ],
+    [
+      "operatorname gal",
+      0.4407293498516083
+    ],
+    [
+      "operators polynomial",
+      0.4280182719230652
+    ]
+  ],
+  "92": [
+    [
+      "gauge theories",
+      0.580415666103363
+    ],
+    [
+      "gauge groups",
+      0.5347220301628113
+    ],
+    [
+      "gauge theory",
+      0.5286037921905518
+    ],
+    [
+      "abelian gauge",
+      0.501151442527771
+    ],
+    [
+      "elliptic fibrations",
+      0.4876217544078827
+    ],
+    [
+      "heterotic compactifications torsion",
+      0.4527118504047394
+    ],
+    [
+      "higgsable",
+      0.4432424008846283
+    ],
+    [
+      "non higgsable",
+      0.43839773535728455
+    ],
+    [
+      "elliptic fibration",
+      0.4323190450668335
+    ],
+    [
+      "string theories",
+      0.4261866509914398
+    ]
+  ],
+  "93": [
+    [
+      "deligne lusztig varieties",
+      0.7668622136116028
+    ],
+    [
+      "lusztig varieties affine",
+      0.7385756373405457
+    ],
+    [
+      "affine deligne lusztig",
+      0.7231165170669556
+    ],
+    [
+      "lusztig varieties",
+      0.707543134689331
+    ],
+    [
+      "lusztig varieties attached",
+      0.6986380219459534
+    ],
+    [
+      "deligne lusztig representations",
+      0.63114333152771
+    ],
+    [
+      "higher deligne lusztig",
+      0.6289365291595459
+    ],
+    [
+      "deligne lusztig",
+      0.6284449100494385
+    ],
+    [
+      "infinite deligne lusztig",
+      0.5739526748657227
+    ],
+    [
+      "varieties affine grassmannian",
+      0.5704305768013
+    ]
+  ],
+  "94": [
+    [
+      "hilbert schemes",
+      0.7043312191963196
+    ],
+    [
+      "hilbert scheme points",
+      0.6768059134483337
+    ],
+    [
+      "hilbert scheme",
+      0.6728412508964539
+    ],
+    [
+      "punctual hilbert scheme",
+      0.6548264026641846
+    ],
+    [
+      "opens hilbert scheme",
+      0.6344356536865234
+    ],
+    [
+      "locus hilbert scheme",
+      0.6336270570755005
+    ],
+    [
+      "marked schemes",
+      0.5763585567474365
+    ],
+    [
+      "schemes",
+      0.5574848055839539
+    ],
+    [
+      "arithmetically cohen macaulay",
+      0.538555920124054
+    ],
+    [
+      "locally closed subschemes",
+      0.5285936594009399
+    ]
+  ],
+  "95": [
+    [
+      "calabi yau threefolds",
+      0.6647096276283264
+    ],
+    [
+      "calabi yau fourfolds",
+      0.6533337235450745
+    ],
+    [
+      "hodge numbers calabi",
+      0.6366161108016968
+    ],
+    [
+      "calabi yau threefold",
+      0.6195611357688904
+    ],
+    [
+      "calabi yau folds",
+      0.6028297543525696
+    ],
+    [
+      "yau threefolds type",
+      0.6005784273147583
+    ],
+    [
+      "calabi yau fold",
+      0.5645018219947815
+    ],
+    [
+      "genera toric calabi",
+      0.5641750693321228
+    ],
+    [
+      "yau threefolds",
+      0.527346670627594
+    ],
+    [
+      "yau fourfolds",
+      0.5224381685256958
+    ]
+  ],
+  "96": [
+    [
+      "yau threefolds type",
+      0.6703141927719116
+    ],
+    [
+      "calabi yau threefolds",
+      0.6660465002059937
+    ],
+    [
+      "calabi yau varieties",
+      0.6070007681846619
+    ],
+    [
+      "calabi yau folds",
+      0.5877785086631775
+    ],
+    [
+      "yau threefolds positive",
+      0.5823333263397217
+    ],
+    [
+      "yau threefolds mathbb",
+      0.5806771516799927
+    ],
+    [
+      "yau varieties characteristic",
+      0.5773547291755676
+    ],
+    [
+      "yau threefolds",
+      0.5721038579940796
+    ],
+    [
+      "calabi yau fold",
+      0.5494318604469299
+    ],
+    [
+      "threefolds fibred",
+      0.5401909351348877
+    ]
+  ],
+  "97": [
+    [
+      "etale sheaves",
+      0.6441093683242798
+    ],
+    [
+      "etale sheaf",
+      0.610785961151123
+    ],
+    [
+      "etale cohomology",
+      0.6106018424034119
+    ],
+    [
+      "first etale cohomology",
+      0.5517918467521667
+    ],
+    [
+      "sheaves",
+      0.5319651365280151
+    ],
+    [
+      "sheaf",
+      0.5208980441093445
+    ],
+    [
+      "rank one sheaf",
+      0.5164527297019958
+    ],
+    [
+      "sheaf smooth",
+      0.4752085208892822
+    ],
+    [
+      "ramification theory",
+      0.4430138170719147
+    ],
+    [
+      "constructible sheaf",
+      0.43498414754867554
+    ]
+  ],
+  "98": [
+    [
+      "witt invariants",
+      0.5221300721168518
+    ],
+    [
+      "projective schemes",
+      0.5072929263114929
+    ],
+    [
+      "rigid analytic varieties",
+      0.5006742477416992
+    ],
+    [
+      "motivic homotopy theory",
+      0.48834311962127686
+    ],
+    [
+      "motivic homotopy",
+      0.4839511811733246
+    ],
+    [
+      "analytic varieties",
+      0.4759133756160736
+    ],
+    [
+      "algebraic theory",
+      0.46165940165519714
+    ],
+    [
+      "affine schemes",
+      0.44131314754486084
+    ],
+    [
+      "schemes",
+      0.434537410736084
+    ],
+    [
+      "equivariant theory",
+      0.4242572486400604
+    ]
+  ],
+  "99": [
+    [
+      "holomorphic morse inequalities",
+      0.6257063746452332
+    ],
+    [
+      "compact ahler manifold",
+      0.583389937877655
+    ],
+    [
+      "ahler manifold",
+      0.5616464614868164
+    ],
+    [
+      "holomorphic morse",
+      0.5596690773963928
+    ],
+    [
+      "holomorphic line bundle",
+      0.509266197681427
+    ],
+    [
+      "compact ahler",
+      0.48653361201286316
+    ],
+    [
+      "holomorphic sections",
+      0.452737033367157
+    ],
+    [
+      "vanishing theorems",
+      0.4335230588912964
+    ],
+    [
+      "morse inequalities",
+      0.4139663875102997
+    ],
+    [
+      "hler manifolds",
+      0.40721336007118225
+    ]
+  ],
+  "100": [
+    [
+      "permutation equivariant quantum",
+      0.649671733379364
+    ],
+    [
+      "permutation equivariant theory",
+      0.6365267038345337
+    ],
+    [
+      "genus permutation equivariant",
+      0.6336274743080139
+    ],
+    [
+      "equivariant quantum theory",
+      0.621291995048523
+    ],
+    [
+      "quantum theory toric",
+      0.6084569096565247
+    ],
+    [
+      "permutation equivariant theoretic",
+      0.5963439345359802
+    ],
+    [
+      "equivariant quantum",
+      0.5771511197090149
+    ],
+    [
+      "permutation equivariant",
+      0.5366629362106323
+    ],
+    [
+      "equivariant theoretic",
+      0.5321393609046936
+    ],
+    [
+      "quantum cohomology theory",
+      0.5283459424972534
+    ]
+  ],
+  "101": [
+    [
+      "principal bundles",
+      0.5560673475265503
+    ],
+    [
+      "harder narasimhan stratification",
+      0.5202183127403259
+    ],
+    [
+      "bundles",
+      0.501944899559021
+    ],
+    [
+      "harder narasimhan type",
+      0.4866890013217926
+    ],
+    [
+      "narasimhan stratification",
+      0.4574436843395233
+    ],
+    [
+      "moduli stacks",
+      0.446444571018219
+    ],
+    [
+      "narasimhan filtration rank",
+      0.445722371339798
+    ],
+    [
+      "harder narasimhan filtration",
+      0.44159314036369324
+    ],
+    [
+      "narasimhan type",
+      0.434142142534256
+    ],
+    [
+      "compactifications",
+      0.4323593080043793
+    ]
+  ],
+  "102": [
+    [
+      "mukai functors",
+      0.5894261002540588
+    ],
+    [
+      "derived categories coherent",
+      0.5885950326919556
+    ],
+    [
+      "categories coherent sheaves",
+      0.5881078839302063
+    ],
+    [
+      "dg quasi functor",
+      0.5583536624908447
+    ],
+    [
+      "derived categories",
+      0.5503859519958496
+    ],
+    [
+      "fourier mukai functors",
+      0.5428714752197266
+    ],
+    [
+      "quasi functor",
+      0.5345602631568909
+    ],
+    [
+      "coherent sheaves",
+      0.5282058715820312
+    ],
+    [
+      "realization functor",
+      0.5208407640457153
+    ],
+    [
+      "algebraic stacks",
+      0.5128932595252991
+    ]
+  ],
+  "103": [
+    [
+      "exceptional sheaves",
+      0.6272735595703125
+    ],
+    [
+      "curves genus higher",
+      0.5622756481170654
+    ],
+    [
+      "exceptional sheaves weak",
+      0.5621600151062012
+    ],
+    [
+      "theory curves genus",
+      0.5532490611076355
+    ],
+    [
+      "exceptional collection line",
+      0.5497918128967285
+    ],
+    [
+      "numerically exceptional collection",
+      0.5400905609130859
+    ],
+    [
+      "separable exceptional",
+      0.5308073163032532
+    ],
+    [
+      "severi varieties",
+      0.5279526710510254
+    ],
+    [
+      "exceptional collections line",
+      0.5277466177940369
+    ],
+    [
+      "exceptional collection maximal",
+      0.5261889100074768
+    ]
+  ],
+  "104": [
+    [
+      "adic motivic cohomology",
+      0.6885529160499573
+    ],
+    [
+      "motivic cohomology",
+      0.6649378538131714
+    ],
+    [
+      "etale motivic cohomology",
+      0.6365959048271179
+    ],
+    [
+      "hodge cohomology",
+      0.5624666810035706
+    ],
+    [
+      "logarithmic hodge witt",
+      0.5461908578872681
+    ],
+    [
+      "differential algebraic theory",
+      0.5288186073303223
+    ],
+    [
+      "absolute hodge cohomology",
+      0.5187050700187683
+    ],
+    [
+      "cohomology",
+      0.5155214071273804
+    ],
+    [
+      "logarithmic hodge",
+      0.4790423810482025
+    ],
+    [
+      "algebraic theory",
+      0.4711136817932129
+    ]
+  ],
+  "105": [
+    [
+      "bundle singular hermitian",
+      0.7223211526870728
+    ],
+    [
+      "singular hermitian metrics",
+      0.6799916625022888
+    ],
+    [
+      "singular hermitian metric",
+      0.6541430354118347
+    ],
+    [
+      "bundle singular",
+      0.6352934241294861
+    ],
+    [
+      "metrics vector bundles",
+      0.6231451034545898
+    ],
+    [
+      "hermitian metrics",
+      0.5931642651557922
+    ],
+    [
+      "hodge metrics",
+      0.581500768661499
+    ],
+    [
+      "hermitian metric",
+      0.5644733309745789
+    ],
+    [
+      "ahler manifolds",
+      0.5561900734901428
+    ],
+    [
+      "hermitian metric semi",
+      0.5279438495635986
+    ]
+  ],
+  "106": [
+    [
+      "sheaf logarithmic",
+      0.5624023079872131
+    ],
+    [
+      "chern classes logarithmic",
+      0.5524443984031677
+    ],
+    [
+      "characteristic free divisor",
+      0.48603391647338867
+    ],
+    [
+      "chern classes",
+      0.466022253036499
+    ],
+    [
+      "nonsingular variety defined",
+      0.44909554719924927
+    ],
+    [
+      "free divisors",
+      0.43447569012641907
+    ],
+    [
+      "chern class",
+      0.43293070793151855
+    ],
+    [
+      "splayed divisors",
+      0.42473605275154114
+    ],
+    [
+      "sheaves",
+      0.42397376894950867
+    ],
+    [
+      "sheaf",
+      0.41041260957717896
+    ]
+  ],
+  "107": [
+    [
+      "brieskorn great mathematician",
+      0.585723340511322
+    ],
+    [
+      "weierstrass semigroups",
+      0.5293976664543152
+    ],
+    [
+      "generalized weierstrass",
+      0.5292263627052307
+    ],
+    [
+      "weierstrass semigroup",
+      0.5080382227897644
+    ],
+    [
+      "egbert brieskorn",
+      0.44107314944267273
+    ],
+    [
+      "egbert brieskorn 1936",
+      0.4248674809932709
+    ],
+    [
+      "weierstrass points",
+      0.417030930519104
+    ],
+    [
+      "numerical semigroups",
+      0.4093520939350128
+    ],
+    [
+      "egbert brieskorn died",
+      0.3981086313724518
+    ],
+    [
+      "weierstrass gaps",
+      0.3908977508544922
+    ]
+  ],
+  "108": [
+    [
+      "shimura curves",
+      0.7876009345054626
+    ],
+    [
+      "shimura surfaces",
+      0.7854368090629578
+    ],
+    [
+      "shimura varieties",
+      0.779436469078064
+    ],
+    [
+      "curves shimura",
+      0.7661997079849243
+    ],
+    [
+      "shimura subvarieties",
+      0.731242299079895
+    ],
+    [
+      "shimura subvarieties mathsf",
+      0.7229119539260864
+    ],
+    [
+      "certain shimura",
+      0.6817341446876526
+    ],
+    [
+      "shimura",
+      0.6023690104484558
+    ],
+    [
+      "hilbert modular surfaces",
+      0.5747964382171631
+    ],
+    [
+      "hilbert modular variety",
+      0.5590943098068237
+    ]
+  ],
+  "109": [
+    [
+      "noncommutative algebraic geometry",
+      0.6901500225067139
+    ],
+    [
+      "sklyanin algebras",
+      0.6184357404708862
+    ],
+    [
+      "dimensional sklyanin algebras",
+      0.6159046292304993
+    ],
+    [
+      "noncommutative resolutions singularities",
+      0.6123374700546265
+    ],
+    [
+      "noncommutative blow",
+      0.6065133213996887
+    ],
+    [
+      "noncommutative algebraic",
+      0.5957478284835815
+    ],
+    [
+      "sklyanin algebra associated",
+      0.5909563302993774
+    ],
+    [
+      "noncommutative geometry",
+      0.5821278095245361
+    ],
+    [
+      "noncommutative projective",
+      0.5819495916366577
+    ],
+    [
+      "sklyanin algebra",
+      0.5642367005348206
+    ]
+  ],
+  "110": [
+    [
+      "powers homogeneous ideals",
+      0.5532605051994324
+    ],
+    [
+      "homogeneous ideals",
+      0.4849814474582672
+    ],
+    [
+      "arithmetically cohen macaulay",
+      0.47314080595970154
+    ],
+    [
+      "quasi star configurations",
+      0.44694218039512634
+    ],
+    [
+      "castelnuovo mumford regularity",
+      0.41197139024734497
+    ],
+    [
+      "fundamental scheme",
+      0.4016471207141876
+    ],
+    [
+      "ideals",
+      0.3659273087978363
+    ],
+    [
+      "mumford regularity",
+      0.3414739966392517
+    ],
+    [
+      "defining ideal",
+      0.33209049701690674
+    ],
+    [
+      "oczky configurations",
+      0.3302370011806488
+    ]
+  ],
+  "111": [
+    [
+      "pseudoreal riemann surfaces",
+      0.6645196080207825
+    ],
+    [
+      "riemann surfaces genus",
+      0.6392908692359924
+    ],
+    [
+      "riemann surface genus",
+      0.6178380846977234
+    ],
+    [
+      "riemann surfaces",
+      0.5819769501686096
+    ],
+    [
+      "real riemann surfaces",
+      0.5392805933952332
+    ],
+    [
+      "riemann surface",
+      0.5320944786071777
+    ],
+    [
+      "surfaces genus",
+      0.5268812775611877
+    ],
+    [
+      "riemann surface mathcal",
+      0.5198600888252258
+    ],
+    [
+      "riemann surfaces let",
+      0.508492648601532
+    ],
+    [
+      "surface genus",
+      0.485676646232605
+    ]
+  ],
+  "112": [
+    [
+      "generalized quivers",
+      0.6937170624732971
+    ],
+    [
+      "quiver representations",
+      0.650029182434082
+    ],
+    [
+      "quiver varieties",
+      0.6364453434944153
+    ],
+    [
+      "quiver moduli",
+      0.6112000346183777
+    ],
+    [
+      "moduli spaces representations",
+      0.6028672456741333
+    ],
+    [
+      "quiver sheaves",
+      0.5982522964477539
+    ],
+    [
+      "quivers q_ mathcal",
+      0.5717226266860962
+    ],
+    [
+      "quivers q_",
+      0.5412081480026245
+    ],
+    [
+      "quivers",
+      0.5201069116592407
+    ],
+    [
+      "two exceptional representations",
+      0.49897390604019165
+    ]
+  ],
+  "113": [
+    [
+      "surface singularities",
+      0.6401087641716003
+    ],
+    [
+      "normal surface singularities",
+      0.6117522716522217
+    ],
+    [
+      "elliptic singularities",
+      0.5813658833503723
+    ],
+    [
+      "sis singularities",
+      0.5697805285453796
+    ],
+    [
+      "simple elliptic singularities",
+      0.5647933483123779
+    ],
+    [
+      "complete intersection singularity",
+      0.5237977504730225
+    ],
+    [
+      "singularities",
+      0.5177109837532043
+    ],
+    [
+      "isolated singular point",
+      0.4599835276603699
+    ],
+    [
+      "complex plateau hypersurface",
+      0.45551538467407227
+    ],
+    [
+      "homology spheres",
+      0.41309261322021484
+    ]
+  ],
+  "114": [
+    [
+      "regular holonomic modules",
+      0.6489391326904297
+    ],
+    [
+      "irregular holonomic modules",
+      0.6383135318756104
+    ],
+    [
+      "holonomic modules",
+      0.6138936877250671
+    ],
+    [
+      "correspondence irregular holonomic",
+      0.5792995095252991
+    ],
+    [
+      "riemann hilbert correspondence",
+      0.5495198369026184
+    ],
+    [
+      "holonomic modules survey",
+      0.5390067100524902
+    ],
+    [
+      "relative holonomic",
+      0.5309591889381409
+    ],
+    [
+      "holonomic module",
+      0.515531063079834
+    ],
+    [
+      "regular holonomic",
+      0.5119522213935852
+    ],
+    [
+      "hilbert correspondence",
+      0.48346659541130066
+    ]
+  ],
+  "115": [
+    [
+      "projective variety",
+      0.5889987349510193
+    ],
+    [
+      "birational transformations projective",
+      0.5881072282791138
+    ],
+    [
+      "birational maps",
+      0.566900908946991
+    ],
+    [
+      "birational map",
+      0.5463599562644958
+    ],
+    [
+      "quadratic birational transformations",
+      0.5222095847129822
+    ],
+    [
+      "toric varieties",
+      0.48770785331726074
+    ],
+    [
+      "quadratic birational",
+      0.4866241216659546
+    ],
+    [
+      "linear variety",
+      0.4847157597541809
+    ],
+    [
+      "fiber gauss map",
+      0.4826514422893524
+    ],
+    [
+      "projective space",
+      0.46391570568084717
+    ]
+  ],
+  "116": [
+    [
+      "seiberg witten invariants",
+      0.5493299961090088
+    ],
+    [
+      "clifford varieties",
+      0.5016300678253174
+    ],
+    [
+      "stringy hodge numbers",
+      0.4768146276473999
+    ],
+    [
+      "hodge numbers",
+      0.4474465548992157
+    ],
+    [
+      "theorems griffiths steenbrink",
+      0.4413224160671234
+    ],
+    [
+      "theorems griffiths",
+      0.42719322443008423
+    ],
+    [
+      "relative monodromy variation",
+      0.42217275500297546
+    ],
+    [
+      "singularities",
+      0.4092080295085907
+    ],
+    [
+      "monodromy variation",
+      0.391364723443985
+    ],
+    [
+      "orbifold pencils",
+      0.3871237635612488
+    ]
+  ],
+  "117": [
+    [
+      "ahler manifolds",
+      0.7430806756019592
+    ],
+    [
+      "compact ahler manifolds",
+      0.7420907020568848
+    ],
+    [
+      "compact ahler threefolds",
+      0.7365552186965942
+    ],
+    [
+      "algebraic compact ahler",
+      0.7194198966026306
+    ],
+    [
+      "compact ahler manifold",
+      0.7114509344100952
+    ],
+    [
+      "compact ahler threefold",
+      0.7096858620643616
+    ],
+    [
+      "ahler manifold",
+      0.7050000429153442
+    ],
+    [
+      "ahler threefolds",
+      0.6496155261993408
+    ],
+    [
+      "ahler threefolds let",
+      0.6251155138015747
+    ],
+    [
+      "ahler threefold",
+      0.5994312167167664
+    ]
+  ],
+  "118": [
+    [
+      "gromov witten invariants",
+      0.7661975026130676
+    ],
+    [
+      "witten invariants",
+      0.711468517780304
+    ],
+    [
+      "gromov witten theory",
+      0.6898893713951111
+    ],
+    [
+      "toroidal orbifolds",
+      0.6529386043548584
+    ],
+    [
+      "witten invariants can",
+      0.6282731890678406
+    ],
+    [
+      "equivariant gromov witten",
+      0.6200938820838928
+    ],
+    [
+      "witten theory",
+      0.6034159660339355
+    ],
+    [
+      "genus gromov witten",
+      0.598158597946167
+    ],
+    [
+      "orbifold curve",
+      0.5937193632125854
+    ],
+    [
+      "calabi yau orbifolds",
+      0.5195477604866028
+    ]
+  ],
+  "119": [
+    [
+      "del pezzo surfaces",
+      0.8028925657272339
+    ],
+    [
+      "pezzo surfaces degree",
+      0.7846342921257019
+    ],
+    [
+      "pezzo surfaces",
+      0.7768592834472656
+    ],
+    [
+      "pezzo surfaces du",
+      0.769137978553772
+    ],
+    [
+      "del pezzo surface",
+      0.7296100854873657
+    ],
+    [
+      "pezzo surface degree",
+      0.7271041870117188
+    ],
+    [
+      "pezzo surface",
+      0.7066819667816162
+    ],
+    [
+      "del pezzo fibrations",
+      0.6559082865715027
+    ],
+    [
+      "fibrations del pezzo",
+      0.6433497667312622
+    ],
+    [
+      "del pezzo fibration",
+      0.6303800940513611
+    ]
+  ],
+  "120": [
+    [
+      "rings along valuation",
+      0.6628469228744507
+    ],
+    [
+      "associated graded rings",
+      0.6365039348602295
+    ],
+    [
+      "extensions associated graded",
+      0.6096045970916748
+    ],
+    [
+      "graded rings",
+      0.5941657423973083
+    ],
+    [
+      "extension associated graded",
+      0.5752691626548767
+    ],
+    [
+      "graded rings along",
+      0.5719693303108215
+    ],
+    [
+      "local rings",
+      0.5667979717254639
+    ],
+    [
+      "local ring",
+      0.5231738090515137
+    ],
+    [
+      "abhyankar valuations",
+      0.5120574235916138
+    ],
+    [
+      "valued monomial valuations",
+      0.5034441351890564
+    ]
+  ],
+  "121": [
+    [
+      "seshadri constants ample",
+      0.7786994576454163
+    ],
+    [
+      "seshadri constants projective",
+      0.748201847076416
+    ],
+    [
+      "seshadri constants algebraic",
+      0.7417395114898682
+    ],
+    [
+      "seshadri constants ruled",
+      0.7189652919769287
+    ],
+    [
+      "point seshadri constants",
+      0.6886369585990906
+    ],
+    [
+      "seshadri constants rational",
+      0.6851559281349182
+    ],
+    [
+      "seshadri constants",
+      0.6742357611656189
+    ],
+    [
+      "bounds seshadri constant",
+      0.6689472794532776
+    ],
+    [
+      "constants ruled surfaces",
+      0.6426767110824585
+    ],
+    [
+      "seshadri constant",
+      0.6227357387542725
+    ]
+  ]
+}
